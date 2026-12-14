@@ -1,0 +1,13 @@
+name = "tiered"
+filename = "Reforged-1.21.1-1.1.0-NeoForge.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/bca71b96-Reforged-1.21.1-1.1.0-NeoForge.jar"
+hash-format = "sha512"
+hash = "bca71b961d2316cf9cb731a0d9f8ef02c58097973d6fffe35fedcaeaecb30c5eadfc6550879ce6c83cc215d1f945fed3e828e29019dfd629f1273cb5750f88f0"
+
+[update]
+[update.modrinth]
+mod-id = "fQL9oTmq"
+version = "9oYWF1jr"

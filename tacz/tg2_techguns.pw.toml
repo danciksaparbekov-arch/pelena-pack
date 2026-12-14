@@ -1,0 +1,8 @@
+name = "tg2_techguns.zip"
+filename = "tg2_techguns.zip"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/d9d53a02-tg2_techguns.zip"
+hash-format = "sha512"
+hash = "d9d53a02d58390a39575a17671efa247084baf5257ac7e6ae0fffe477fea1ee2466f1d95048c94a10ced57a5e059034d6239b6c59acce4e0c8f39051df4a1c08"

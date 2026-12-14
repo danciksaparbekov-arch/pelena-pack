@@ -1,0 +1,8 @@
+name = "hbm-neoforge-1.0.7+1.21.1.jar"
+filename = "hbm-neoforge-1.0.7+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/6d36f4e0-hbm-neoforge-1.0.7_1.21.1.jar"
+hash-format = "sha512"
+hash = "6d36f4e0b232e1b629786b049d134fd59b924dd5ef1a44d8900c01036f26f8ae57958c32ffa06e23d16d56f62842f5aad60ff4ec1be5a5d065cfea7487e53f5e"

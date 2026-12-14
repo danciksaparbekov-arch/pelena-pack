@@ -1,0 +1,13 @@
+name = "create-plus-sable-server-spawnspawn-anchor-on-airshipsubspaces"
+filename = "worldspawn-0.2.1+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/f630adb3-worldspawn-0.2.1_mc1.21.1.jar"
+hash-format = "sha512"
+hash = "f630adb392a0c07ae6939e1949966cb11e7d9d54abeb3f809e153670c7c5931e06cba71fe9ac9559de762d941e457a50e139f50c1d6ceff6d02ea04abd660884"
+
+[update]
+[update.modrinth]
+mod-id = "Xlx7skO9"
+version = "wtoscIOG"

@@ -1,0 +1,392 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "paths"
+	group: ""
+	icon: {
+		id: "minecraft:nether_star"
+	}
+	id: "5319010A3AA8E62F"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "412341A6ED21B90B"
+			rewards: [
+				{
+					command: "/pelena reward {p} 1 Квест: Открой Пути"
+					feedback_message: "Ведущему предложено: +1 Искра"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "0112AD984D5D717A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "0C0ED8B4C67537DF"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"412341A6ED21B90B"
+			]
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "03762A8C233FA01B"
+			tasks: [
+				{
+					id: "4A0FDF6FA8CC8981"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"03762A8C233FA01B"
+			]
+			id: "6865B68CAFE49E0C"
+			tasks: [
+				{
+					id: "1D6576AD7F298B55"
+					item: {
+						count: 1
+						id: "spell_engine:spell_binding"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"6865B68CAFE49E0C"
+			]
+			id: "2F063ED9C12C57D7"
+			optional: true
+			tasks: [
+				{
+					id: "5AA957420085DB44"
+					item: {
+						count: 1
+						id: "wizards:wand_novice"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"6865B68CAFE49E0C"
+			]
+			id: "6953FDF0CE90BF85"
+			optional: true
+			tasks: [
+				{
+					id: "147B9C2E6764DF8E"
+					item: {
+						count: 1
+						id: "archers:archers_workbench"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"6865B68CAFE49E0C"
+			]
+			id: "55F8DC2AF5573D25"
+			optional: true
+			tasks: [
+				{
+					id: "47D15AC6E61C0773"
+					item: {
+						count: 1
+						id: "rogues:arms_workbench"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"6865B68CAFE49E0C"
+			]
+			id: "0A88A9C773F32572"
+			optional: true
+			tasks: [
+				{
+					id: "23BC74C8CC6FF11A"
+					item: {
+						count: 1
+						id: "paladins:monk_workbench"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"6865B68CAFE49E0C"
+			]
+			id: "490EF74D5ACA0659"
+			optional: true
+			tasks: [
+				{
+					id: "2B1243F30F65AFB7"
+					item: {
+						count: 1
+						id: "jewelry:jewelers_kit"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"03762A8C233FA01B"
+			]
+			icon: {
+				id: "irons_spellbooks:inscription_table"
+			}
+			id: "0819F7704E767825"
+			tasks: [
+				{
+					advancement: "irons_spellbooks:irons_spellbooks/make_inscription_table"
+					criterion: ""
+					id: "6656AA6EC58893B9"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"0819F7704E767825"
+			]
+			icon: {
+				id: "irons_spellbooks:iron_spell_book"
+			}
+			id: "154EC9EA31F9817F"
+			rewards: [
+				{
+					count: 4
+					id: "2C41D596992308B6"
+					item: {
+						count: 1
+						id: "irons_spellbooks:arcane_essence"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "irons_spellbooks:irons_spellbooks/spell_book_equip"
+					criterion: ""
+					id: "52005DE2C81033DE"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"154EC9EA31F9817F"
+			]
+			icon: {
+				id: "irons_spellbooks:common_ink"
+			}
+			id: "4B5B164C4EDF1D1F"
+			tasks: [
+				{
+					advancement: "irons_spellbooks:irons_spellbooks/ink_root"
+					criterion: ""
+					id: "7CEB6BFFFABAF8B9"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"4B5B164C4EDF1D1F"
+			]
+			icon: {
+				id: "irons_spellbooks:scroll_forge"
+			}
+			id: "0EA831E899CF92CC"
+			rewards: [
+				{
+					command: "/pelena reward {p} 1 Квест: Кузня свитков"
+					feedback_message: "Ведущему предложено: +1 Искра"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "15B148CF58A99A5B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "irons_spellbooks:irons_spellbooks/make_scroll_forge"
+					criterion: ""
+					id: "7DF1D018FAAF6D65"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"03762A8C233FA01B"
+			]
+			id: "47C4DCF458B1E752"
+			optional: true
+			tasks: [
+				{
+					id: "1395D0F0381F75D1"
+					item: {
+						count: 1
+						id: "ars_nouveau:novice_spell_book"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"03762A8C233FA01B"
+			]
+			icon: {
+				id: "apotheosis:gem"
+			}
+			id: "4907FA0D4D9CE628"
+			tasks: [
+				{
+					advancement: "apotheosis:progression/haven"
+					criterion: ""
+					id: "3A64E6094BD508E2"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4907FA0D4D9CE628"
+			]
+			icon: {
+				id: "apotheosis:gem"
+			}
+			id: "2C378F905CB24807"
+			rewards: [
+				{
+					command: "/pelena reward {p} 1 Квест: Мир крепнет"
+					feedback_message: "Ведущему предложено: +1 Искра"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "64FCCDEBDEC5803E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "apotheosis:progression/frontier"
+					criterion: ""
+					id: "3269165CD5A83086"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2C378F905CB24807"
+			]
+			id: "65980FBA37DA994A"
+			optional: true
+			tasks: [
+				{
+					id: "79D7DE0377BACF95"
+					item: {
+						count: 1
+						id: "apotheosis:salvaging_table"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2C378F905CB24807"
+			]
+			icon: {
+				id: "apotheosis:gem"
+			}
+			id: "37AC19B7B88E2CB8"
+			rewards: [
+				{
+					command: "/pelena reward {p} 1 Квест: Восхождение"
+					feedback_message: "Ведущему предложено: +1 Искра"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "18DBA8A8EAC67D8B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "apotheosis:progression/ascent"
+					criterion: ""
+					id: "7FFC0666817FBF89"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+	]
+}

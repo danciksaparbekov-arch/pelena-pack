@@ -1,0 +1,712 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "settlement"
+	group: ""
+	icon: {
+		id: "minecolonies:blockhuttownhall"
+	}
+	id: "799BC10AD35345B0"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecolonies:blockhuttownhall"
+			}
+			id: "020327F62A131BDE"
+			tasks: [
+				{
+					id: "3D393C68C4276286"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"020327F62A131BDE"
+			]
+			icon: {
+				id: "minecolonies:supplycampdeployer"
+			}
+			id: "137F9DE12781C04B"
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/root"
+					criterion: ""
+					id: "53A0F9C46A75923E"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"137F9DE12781C04B"
+			]
+			icon: {
+				id: "minecolonies:blockhuttownhall"
+			}
+			id: "06545815E585E851"
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/place_townhall"
+					criterion: ""
+					id: "4A29E4D0A3784AA1"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"06545815E585E851"
+			]
+			icon: {
+				id: "minecolonies:blockhutbuilder"
+			}
+			id: "48EE54F45A76B56B"
+			rewards: [
+				{
+					count: 16
+					id: "130BE2D73D38E9F8"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/build_builder"
+					criterion: ""
+					id: "3029F55629DA1174"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"48EE54F45A76B56B"
+			]
+			icon: {
+				id: "minecolonies:clipboard"
+			}
+			id: "55B65E36D4222EAF"
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/fulfill_request"
+					criterion: ""
+					id: "6C1BC7A6C7ED5211"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"48EE54F45A76B56B"
+			]
+			icon: {
+				id: "minecraft:bread"
+			}
+			id: "6E98A51E81764B6B"
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/citizen_eat_food_first"
+					criterion: ""
+					id: "45F9AAB2D57D4FA7"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"48EE54F45A76B56B"
+			]
+			icon: {
+				id: "minecolonies:blockhuttownhall"
+			}
+			id: "670C9E66B2A5856C"
+			rewards: [
+				{
+					command: "/pelena reward {p} 1 Квест: Ратуша построена"
+					feedback_message: "Ведущему предложено: +1 Искра"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "102234366F9FBB0B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/build_town_hall"
+					criterion: ""
+					id: "4B028F0470B74B04"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"670C9E66B2A5856C"
+			]
+			icon: {
+				id: "minecraft:glass"
+			}
+			id: "7FB1A260D32D53FE"
+			tasks: [
+				{
+					id: "59A250628365495E"
+					type: "checkmark"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"48EE54F45A76B56B"
+			]
+			icon: {
+				id: "minecolonies:blockhuttavern"
+			}
+			id: "65C384BBE0ED17AA"
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/build_tavern"
+					criterion: ""
+					id: "7B3C2F8B84513E82"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"65C384BBE0ED17AA"
+			]
+			icon: {
+				id: "minecolonies:blockhutcitizen"
+			}
+			id: "2DC7ACEB74435517"
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/build_citizen"
+					criterion: ""
+					id: "2C0C37CAA6FA5F93"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"2DC7ACEB74435517"
+			]
+			icon: {
+				id: "minecraft:player_head"
+			}
+			id: "2FCCDD3B3CBD23C8"
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/colony_population_5"
+					criterion: ""
+					id: "7FE104689D077906"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"48EE54F45A76B56B"
+			]
+			icon: {
+				id: "minecolonies:blockhutlumberjack"
+			}
+			id: "1AC1C37E94F46668"
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_lumberjack"
+					criterion: ""
+					id: "03076C099216CA2E"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"48EE54F45A76B56B"
+			]
+			icon: {
+				id: "minecolonies:blockhutfarmer"
+			}
+			id: "642F96849D027262"
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_farmer"
+					criterion: ""
+					id: "1CD441663D53E003"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"48EE54F45A76B56B"
+			]
+			icon: {
+				id: "minecolonies:blockhutminer"
+			}
+			id: "5ED6A245ED47B859"
+			optional: true
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_miner"
+					criterion: ""
+					id: "48E32FB4962BEBB6"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"55B65E36D4222EAF"
+			]
+			icon: {
+				id: "minecolonies:blockhutwarehouse"
+			}
+			id: "66B1376787F8556F"
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_warehouse"
+					criterion: ""
+					id: "220DAEFCA4FF6C9B"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"66B1376787F8556F"
+			]
+			id: "0860CEE05C9E0B4B"
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_delivery_person"
+					criterion: ""
+					id: "15789F6FE38F2CE1"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"66B1376787F8556F"
+				"7FB1A260D32D53FE"
+			]
+			id: "1BDB99742E2A099C"
+			tasks: [
+				{
+					id: "6918E8BF08E3094C"
+					item: {
+						count: 1
+						id: "minecolonies:blockhutuniversity"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"7FB1A260D32D53FE"
+			]
+			icon: {
+				id: "minecolonies:blockhutguardtower"
+			}
+			id: "0706EF725549ABBF"
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/build_guard_tower"
+					criterion: ""
+					id: "2635D48D34BF9EBB"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0706EF725549ABBF"
+			]
+			id: "3F45F0081A43DC9B"
+			rewards: [
+				{
+					count: 32
+					id: "76BFB6385547699E"
+					item: {
+						count: 1
+						id: "minecraft:arrow"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "minecraft:zombie"
+					id: "27A1FA98BE26D9FA"
+					type: "kill"
+					value: 20L
+				}
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3F45F0081A43DC9B"
+			]
+			icon: {
+				id: "minecraft:bell"
+			}
+			id: "68FC2688166BC028"
+			rewards: [
+				{
+					id: "27D9435A71C474D7"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2B39D0B1DB7C618B"
+					type: "checkmark"
+				}
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0706EF725549ABBF"
+			]
+			icon: {
+				id: "pelena:palisade"
+			}
+			id: "3737BD54896C3DFD"
+			tasks: [
+				{
+					count: 16L
+					id: "45596C1925E4028A"
+					item: {
+						count: 1
+						id: "pelena:palisade"
+					}
+					type: "item"
+				}
+				{
+					id: "428B9B76CD785647"
+					item: {
+						count: 1
+						id: "pelena:ward_gate"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"3737BD54896C3DFD"
+			]
+			icon: {
+				id: "pelena:signal_fire"
+			}
+			id: "24E63051155719DE"
+			tasks: [
+				{
+					id: "0E8C4DF17A5CD482"
+					item: {
+						count: 1
+						id: "pelena:signal_fire"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"24E63051155719DE"
+			]
+			icon: {
+				id: "pelena:purifying_brazier"
+			}
+			id: "70BBFD2F9F272896"
+			optional: true
+			rewards: [
+				{
+					command: "/pelena reward {p} 1 Квест: Застава"
+					feedback_message: "Ведущему предложено: +1 Искра"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "25A89D949CA3B0C8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "33A34CF1FFCD5CF9"
+					item: {
+						count: 1
+						id: "pelena:stone_rampart"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6A12AF1D9A8F90AC"
+					item: {
+						count: 1
+						id: "pelena:spikes"
+					}
+					type: "item"
+				}
+				{
+					id: "5FC2B92156B455A5"
+					item: {
+						count: 1
+						id: "pelena:purifying_brazier"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"0706EF725549ABBF"
+			]
+			icon: {
+				id: "minecolonies:blockhutbarracks"
+			}
+			id: "249CE8D4AF9BB10A"
+			optional: true
+			tasks: [
+				{
+					advancement: "minecolonies:military/build_barracks"
+					criterion: ""
+					id: "40DAA34595500469"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"249CE8D4AF9BB10A"
+			]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "21D212518A4F05FC"
+			optional: true
+			tasks: [
+				{
+					advancement: "minecolonies:military/army_8"
+					criterion: ""
+					id: "5E0BA7A2DD736F74"
+					type: "advancement"
+				}
+			]
+			x: 16.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"2FCCDD3B3CBD23C8"
+			]
+			icon: {
+				id: "minecraft:player_head"
+			}
+			id: "073DCF0E40A78A9C"
+			rewards: [
+				{
+					id: "12174AC22BC33038"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/colony_population_10"
+					criterion: ""
+					id: "7EF92D8EB32039EF"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"073DCF0E40A78A9C"
+			]
+			icon: {
+				id: "minecraft:player_head"
+			}
+			id: "53B60C55DD41C68D"
+			rewards: [
+				{
+					command: "/pelena reward {p} 1 Квест: Посёлок"
+					feedback_message: "Ведущему предложено: +1 Искра"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "511D17DC7350279B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/colony_population_25"
+					criterion: ""
+					id: "7CEFEDFB7847152B"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"53B60C55DD41C68D"
+			]
+			icon: {
+				id: "minecraft:player_head"
+			}
+			id: "5E5EB9200CC1943B"
+			rewards: [
+				{
+					command: "/pelena reward {p} 2 Квест: Город под куполом"
+					feedback_message: "Ведущему предложено: +2 Искры"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "70C8B10D37899B02"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/colony_population_50"
+					criterion: ""
+					id: "7C55840DE9BAEB3B"
+					type: "advancement"
+				}
+			]
+			x: 16.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"53B60C55DD41C68D"
+			]
+			icon: {
+				id: "minecolonies:blockhuttownhall"
+			}
+			id: "105C4EEF4ED63687"
+			rewards: [
+				{
+					command: "/pelena reward {p} 2 Квест: Великая ратуша"
+					feedback_message: "Ведущему предложено: +2 Искры"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "00DC6435C813136D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/build_town_hall_5"
+					criterion: ""
+					id: "583389B29BB01306"
+					type: "advancement"
+				}
+			]
+			x: 18.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"68FC2688166BC028"
+			]
+			id: "388D1413242DA325"
+			optional: true
+			tasks: [
+				{
+					id: "40023D2A6A93B27E"
+					item: {
+						count: 1
+						id: "pelena:siege_flag"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 0.0d
+		}
+	]
+}

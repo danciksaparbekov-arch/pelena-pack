@@ -1,0 +1,718 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "old_iron"
+	group: ""
+	icon: {
+		id: "hbm:machine_press"
+	}
+	id: "0B1D560DDCCF9850"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6FAD66A620D163AD"
+			tasks: [
+				{
+					id: "738ECB9D781365DA"
+					item: {
+						count: 1
+						id: "tacz:gun_smith_table"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6FAD66A620D163AD"
+			]
+			id: "6C1967604E65B2AE"
+			tasks: [
+				{
+					id: "74B2C4866C1711F1"
+					item: {
+						count: 1
+						id: "tacz:modern_kinetic_gun"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"6C1967604E65B2AE"
+			]
+			id: "7EF8F7FEFAC81F38"
+			rewards: [
+				{
+					count: 8
+					id: "5FA953E2741C03C1"
+					item: {
+						count: 1
+						id: "minecraft:gunpowder"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 60L
+					id: "04F9958E2CB10403"
+					item: {
+						count: 1
+						id: "tacz:ammo"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"6C1967604E65B2AE"
+			]
+			id: "7BBCB935A281CD47"
+			optional: true
+			tasks: [
+				{
+					id: "6A4BB2A5B9C3F344"
+					item: {
+						count: 1
+						id: "lrtactical:throwable"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"6FAD66A620D163AD"
+			]
+			id: "7801F8DAE848CEC6"
+			tasks: [
+				{
+					id: "2EFC3CAC2167B45C"
+					item: {
+						count: 1
+						id: "createbigcannons:cannon_mount"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "13ECDB2C8EB81A19"
+					item: {
+						count: 1
+						id: "createbigcannons:solid_shot"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "06A865278E94516E"
+					item: {
+						count: 1
+						id: "createbigcannons:powder_charge"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"7801F8DAE848CEC6"
+			]
+			icon: {
+				id: "aeronautics:mounted_potato_cannon"
+			}
+			id: "429D0DCF6C15A511"
+			optional: true
+			tasks: [
+				{
+					advancement: "aeronautics:heavier_artillery"
+					criterion: ""
+					id: "31FB27610CF378A4"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"7801F8DAE848CEC6"
+			]
+			id: "49CF808EB72B4D63"
+			tasks: [
+				{
+					id: "2FDBADC2141F0F07"
+					item: {
+						count: 1
+						id: "createbigcannons:he_shell"
+					}
+					type: "item"
+				}
+				{
+					id: "391DB8D311D70666"
+					item: {
+						count: 1
+						id: "createbigcannons:impact_fuze"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"6FAD66A620D163AD"
+			]
+			id: "02BE989125419E18"
+			tasks: [
+				{
+					id: "5AF5A83E32C13081"
+					item: {
+						count: 1
+						id: "droneworks:drone_core"
+					}
+					type: "item"
+				}
+				{
+					id: "4A0CFFBAD5942267"
+					item: {
+						count: 1
+						id: "droneworks:drone_remote_control"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"02BE989125419E18"
+			]
+			id: "459CD25CBB74EBA7"
+			tasks: [
+				{
+					id: "03AA68FC335D15D7"
+					item: {
+						count: 1
+						id: "pelena_warhead:warhead_explosive"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"459CD25CBB74EBA7"
+			]
+			id: "24246958C866C89C"
+			optional: true
+			tasks: [
+				{
+					id: "6A1FEE5A6F831633"
+					item: {
+						count: 1
+						id: "pelena_warhead:warhead_incendiary"
+					}
+					type: "item"
+				}
+				{
+					id: "3EFFDA3C210093ED"
+					item: {
+						count: 1
+						id: "pelena_warhead:warhead_fog"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"6FAD66A620D163AD"
+			]
+			icon: {
+				id: "hbm:machine_press"
+			}
+			id: "6ACFD44DF070B1C5"
+			tasks: [
+				{
+					advancement: "hbm:burner_press"
+					criterion: ""
+					id: "378F2A18B30036C2"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"6ACFD44DF070B1C5"
+			]
+			icon: {
+				id: "hbm:machine_blast_furnace"
+			}
+			id: "2F2BD79610247DE6"
+			tasks: [
+				{
+					advancement: "hbm:blast_furnace"
+					criterion: ""
+					id: "62E3B7899390D502"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"2F2BD79610247DE6"
+			]
+			id: "46140AB24DE241ED"
+			rewards: [
+				{
+					id: "78455A78733C7116"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "1D6371279D82031D"
+					item: {
+						count: 1
+						id: "hbm:ingot_steel"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"46140AB24DE241ED"
+			]
+			icon: {
+				id: "hbm:machine_assembly_machine"
+			}
+			id: "559D883400140952"
+			tasks: [
+				{
+					advancement: "hbm:assembly"
+					criterion: ""
+					id: "6C6AE4B05E295D38"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"46140AB24DE241ED"
+			]
+			id: "2E0F51CD54E806FD"
+			optional: true
+			tasks: [
+				{
+					id: "63456A4DF16AC996"
+					item: {
+						count: 1
+						id: "hbm:machine_diesel"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"46140AB24DE241ED"
+			]
+			id: "54AC4A9684FD66F6"
+			tasks: [
+				{
+					id: "7BD431BC36658BF8"
+					item: {
+						count: 1
+						id: "hbm:geiger_counter"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"54AC4A9684FD66F6"
+			]
+			id: "6BC801ADFC88F28C"
+			rewards: [
+				{
+					count: 2
+					id: "6B58B3C358B30986"
+					item: {
+						count: 1
+						id: "hbm:radaway"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0E33BD99BA47AAA6"
+					item: {
+						count: 1
+						id: "hbm:hazmat_helmet"
+					}
+					type: "item"
+				}
+				{
+					id: "59F28BA6F8372720"
+					item: {
+						count: 1
+						id: "hbm:hazmat_plate"
+					}
+					type: "item"
+				}
+				{
+					id: "66E57BAFCB885DDB"
+					item: {
+						count: 1
+						id: "hbm:hazmat_legs"
+					}
+					type: "item"
+				}
+				{
+					id: "726D1F4BD1885E00"
+					item: {
+						count: 1
+						id: "hbm:hazmat_boots"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"559D883400140952"
+			]
+			id: "003134C29547D942"
+			optional: true
+			tasks: [
+				{
+					id: "19E3562562AEBB5E"
+					item: {
+						count: 1
+						id: "hbm:turret_chekhov"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"559D883400140952"
+				"38ABBF23FE9E5A80"
+			]
+			icon: {
+				id: "hbm:machine_chemical_plant"
+			}
+			id: "51928861D2696043"
+			tasks: [
+				{
+					advancement: "hbm:chemplant"
+					criterion: ""
+					id: "3D4580168590BE6B"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"51928861D2696043"
+			]
+			icon: {
+				id: "hbm:ingot_polymer"
+			}
+			id: "76968108CBAA6F99"
+			tasks: [
+				{
+					advancement: "hbm:polymer"
+					criterion: ""
+					id: "3D6005B5FCF1B08B"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"51928861D2696043"
+			]
+			icon: {
+				id: "hbm:concrete_smooth"
+			}
+			id: "71AD374E1D7AF626"
+			tasks: [
+				{
+					advancement: "hbm:concrete"
+					criterion: ""
+					id: "64A8D5DC2165801B"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"51928861D2696043"
+			]
+			icon: {
+				id: "hbm:ingot_desh"
+			}
+			id: "62CE8ABD51C53EAB"
+			tasks: [
+				{
+					advancement: "hbm:desh"
+					criterion: ""
+					id: "7997DFBF4443016D"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"76968108CBAA6F99"
+				"6A6F7840040DEDC8"
+			]
+			id: "230067161A8A6C2C"
+			tasks: [
+				{
+					count: 16L
+					id: "4924EF4B21333D50"
+					item: {
+						count: 1
+						id: "hbm:ingot_uranium"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"76968108CBAA6F99"
+				"6A6F7840040DEDC8"
+			]
+			icon: {
+				id: "hbm:machine_centrifuge"
+			}
+			id: "3212983A55476F66"
+			tasks: [
+				{
+					advancement: "hbm:centrifuge"
+					criterion: ""
+					id: "376B6B9BE3A59B5A"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"3212983A55476F66"
+				"230067161A8A6C2C"
+			]
+			icon: {
+				id: "hbm:billet_pu_mix"
+			}
+			id: "6474339107C55DF0"
+			rewards: [
+				{
+					command: "/pelena reward {p} 1 Квест: Плутоний"
+					feedback_message: "Ведущему предложено: +1 Искра"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "66A61DDFADD55131"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "hbm:chicago_pile"
+					criterion: ""
+					id: "50EA93802010861A"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"6474339107C55DF0"
+				"71AD374E1D7AF626"
+				"7CA81873DEEF5FF8"
+			]
+			icon: {
+				id: "hbm:rbmk_console"
+			}
+			id: "65E993D177742DB0"
+			rewards: [
+				{
+					command: "/pelena reward {p} 2 Квест: Реактор"
+					feedback_message: "Ведущему предложено: +2 Искры"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "38B3A3C3B276626D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "hbm:rbmk"
+					criterion: ""
+					id: "6A9D15EA441FA5B3"
+					type: "advancement"
+				}
+			]
+			x: 16.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"6474339107C55DF0"
+				"7CA81873DEEF5FF8"
+			]
+			icon: {
+				id: "hbm:nuke_man"
+			}
+			id: "4C3CDC462F1EDC38"
+			rewards: [
+				{
+					command: "/pelena reward {p} 2 Квест: Солнце над Пеленой"
+					feedback_message: "Ведущему предложено: +2 Искры"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "6EB85D8090E48E31"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "hbm:manhattan"
+					criterion: ""
+					id: "4E68803A2D871E5A"
+					type: "advancement"
+				}
+			]
+			x: 18.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"62CE8ABD51C53EAB"
+				"3212983A55476F66"
+			]
+			icon: {
+				id: "hbm:ingot_schrabidium"
+			}
+			id: "10AFF0BE16A0B388"
+			tasks: [
+				{
+					advancement: "hbm:schrab"
+					criterion: ""
+					id: "7DDFAEB694606985"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"65E993D177742DB0"
+				"10AFF0BE16A0B388"
+				"7C472A7FFE437545"
+			]
+			icon: {
+				id: "hbm:fusion_core_block"
+			}
+			id: "54B2B078439D1765"
+			rewards: [
+				{
+					command: "/pelena reward {p} 3 Квест: Звезда в банке"
+					feedback_message: "Ведущему предложено: +3 Искры"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "5E5B8B616FC2AFF3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "hbm:fusion"
+					criterion: ""
+					id: "699FADC16D722EEC"
+					type: "advancement"
+				}
+			]
+			x: 18.0d
+			y: 8.0d
+		}
+	]
+}

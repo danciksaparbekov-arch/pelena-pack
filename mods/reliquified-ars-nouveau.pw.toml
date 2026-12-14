@@ -1,0 +1,13 @@
+name = "reliquified-ars-nouveau"
+filename = "reliquified_ars_nouveau-1.21.1-0.6.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/670fc306-reliquified_ars_nouveau-1.21.1-0.6.1.jar"
+hash-format = "sha512"
+hash = "670fc306ca5b6c9741908d35c11d5b471c4e0aa4a4379819024898f21c69cc7743ea4f13c4b9095cf1831597e5c5b559613c257cb1ccdcf09392c5ae9461fd16"
+
+[update]
+[update.modrinth]
+mod-id = "qNOCEdeg"
+version = "8L8DPUF0"

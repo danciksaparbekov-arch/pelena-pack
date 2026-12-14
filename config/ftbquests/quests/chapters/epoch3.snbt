@@ -1,0 +1,303 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "epoch3"
+	group: "0338A65463B6D0DB"
+	icon: {
+		id: "minecraft:sculk"
+	}
+	id: "6DE386E172EB0717"
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"38ABBF23FE9E5A80"
+			]
+			icon: {
+				id: "minecraft:sculk"
+			}
+			id: "6A6F7840040DEDC8"
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1CDEEFBFE7D0E75B"
+					stage: "pelena_epoch_3"
+					team_stage: false
+					type: "gamestage"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6A6F7840040DEDC8"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:player_head"
+			}
+			id: "11F3EF744BD629DB"
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/colony_population_25"
+					criterion: ""
+					id: "69CB058640DD9E81"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"6A6F7840040DEDC8"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "apotheosis:gem"
+			}
+			id: "4DE2D088B7CFD6BC"
+			tasks: [
+				{
+					advancement: "apotheosis:progression/ascent"
+					criterion: ""
+					id: "3131AAB068835B89"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6A6F7840040DEDC8"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:prismarine"
+			}
+			id: "3A957B4F105355BE"
+			optional: true
+			tasks: [
+				{
+					advancement: "cataclysm:find_sunken_city"
+					criterion: ""
+					id: "11B4AF1BCE6ABD9C"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"3A957B4F105355BE"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:heart_of_the_sea"
+			}
+			id: "3AA2D7B2A0C14F69"
+			optional: true
+			rewards: [
+				{
+					command: "/pelena reward {p} 1 Квест: Левиафан"
+					feedback_message: "Ведущему предложено: +1 Искра"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "088C45D3DF4FA21C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:the_leviathan"
+					id: "09B48DCBFAE5443E"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"6A6F7840040DEDC8"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:netherite_scrap"
+			}
+			id: "3F5F2D0B8CA182BB"
+			rewards: [
+				{
+					command: "/pelena reward {p} 1 Квест: Незеритовое чудище"
+					feedback_message: "Ведущему предложено: +1 Искра"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "2CA194DEF6D7291E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:netherite_monstrosity"
+					id: "37268F6045AAD863"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"6A6F7840040DEDC8"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:sunflower"
+			}
+			id: "7771DC5651E81D71"
+			optional: true
+			rewards: [
+				{
+					count: 3
+					id: "3E4456C7D5AC9C5F"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "mowziesmobs:umvuthi"
+					id: "0507793252D37F63"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6A6F7840040DEDC8"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:sculk_shrieker"
+			}
+			id: "476861F81092DC1D"
+			optional: true
+			rewards: [
+				{
+					command: "/pelena reward {p} 1 Квест: Хранитель глубин"
+					feedback_message: "Ведущему предложено: +1 Искра"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "2CD90B35B7DE850E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					entity: "minecraft:warden"
+					id: "62226704A13C21C3"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"6A6F7840040DEDC8"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "aquamirae:frozen_key"
+			}
+			id: "706CED5D75780D57"
+			optional: true
+			rewards: [
+				{
+					command: "/pelena reward {p} 1 Квест: Капитан Корнелия"
+					feedback_message: "Ведущему предложено: +1 Искра"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "305C26835CE96DE8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					entity: "aquamirae:captain_cornelia"
+					id: "002C367CBF392E78"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"11F3EF744BD629DB"
+				"4DE2D088B7CFD6BC"
+				"3F5F2D0B8CA182BB"
+				"3AA2D7B2A0C14F69"
+				"476861F81092DC1D"
+				"706CED5D75780D57"
+				"6474339107C55DF0"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "2E82AC743FD836B4"
+			min_required_dependencies: 4
+			rewards: [
+				{
+					command: "/pelena reward {p} 2 Квест: Итоги эпохи III"
+					feedback_message: "Ведущему предложено: +2 Искры"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "1D8B0D4192830B74"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "44DED2396065F929"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+	]
+}

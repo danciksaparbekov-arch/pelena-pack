@@ -1,0 +1,154 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "epoch1"
+	group: "0338A65463B6D0DB"
+	icon: {
+		id: "minecraft:stone"
+	}
+	id: "4F32642CEEBAA8D9"
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"79A1F4A47DBABA2B"
+			]
+			icon: {
+				id: "minecraft:stone"
+			}
+			id: "5F1E4B7C6A9DBBC9"
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "196EA23E7AFDF517"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5F1E4B7C6A9DBBC9"
+			]
+			icon: {
+				id: "minecolonies:blockhuttownhall"
+			}
+			id: "2C8684CE177D6B0F"
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/build_town_hall"
+					criterion: ""
+					id: "1E1864367EA2668C"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"5F1E4B7C6A9DBBC9"
+				"79181D9B220D435E"
+			]
+			icon: {
+				id: "aeronautics:white_envelope"
+			}
+			id: "2509A9E9AF17F2A4"
+			tasks: [
+				{
+					id: "123456F51D8ED1A3"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5F1E4B7C6A9DBBC9"
+			]
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "1B835D5B245FB0DF"
+			tasks: [
+				{
+					advancement: "lootr:10loot"
+					criterion: ""
+					id: "099F61B58E21E502"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"5F1E4B7C6A9DBBC9"
+			]
+			icon: {
+				id: "minecraft:zombie_head"
+			}
+			id: "353D6456088DDCC1"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "232289FF3C05E933"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "mutantmonsters:mutant_zombie"
+					id: "73D145689B383CFB"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"2C8684CE177D6B0F"
+				"2509A9E9AF17F2A4"
+				"1B835D5B245FB0DF"
+			]
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "525323700F66DC71"
+			rewards: [
+				{
+					command: "/pelena reward {p} 1 Квест: Итоги эпохи I"
+					feedback_message: "Ведущему предложено: +1 Искра"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "4ABDE5A82233794B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "023EC56C846A9B6D"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+	]
+}

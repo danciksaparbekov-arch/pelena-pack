@@ -1,0 +1,13 @@
+name = "ironsable"
+filename = "ironsable-1.3.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/5bee12bd-ironsable-1.3.0.jar"
+hash-format = "sha512"
+hash = "5bee12bdea2019c07dbe6438bd9cb992edd14baf1e582ba886c903a5a7a5f81cbcc4decd50b06172c6210d5dab7081e28f6f248b0e2ba8c274e61d34008cd60d"
+
+[update]
+[update.modrinth]
+mod-id = "WB9oQ4EQ"
+version = "gJ94u27P"

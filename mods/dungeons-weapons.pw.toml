@@ -1,0 +1,13 @@
+name = "dungeons-weapons"
+filename = "minecraftdungeonsv1-9.0.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/778081c1-minecraftdungeonsv1-9.0.1-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "778081c19c8e573cedb658b940c650516fe6c09932ed197dc5b5a78fa3ac59af5ebe6149d6159e84b3aeb15e5025eab929be2337c685f6a641a2a06e552d667c"
+
+[update]
+[update.modrinth]
+mod-id = "CXUEmqIy"
+version = "NElyZJB5"

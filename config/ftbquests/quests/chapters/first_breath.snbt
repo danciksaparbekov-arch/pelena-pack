@@ -1,0 +1,302 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "first_breath"
+	group: ""
+	icon: {
+		id: "minecraft:lantern"
+	}
+	id: "5927292991B65E61"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:lantern"
+			}
+			id: "30ED51806F87B05C"
+			rewards: [
+				{
+					count: 6
+					id: "34C2CC84EAAFCEC1"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7350CF8C4041A7D1"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"30ED51806F87B05C"
+			]
+			icon: {
+				id: "minecraft:crafting_table"
+			}
+			id: "5B3BAD12516CD387"
+			tasks: [
+				{
+					id: "4F83DD0474FC008A"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"30ED51806F87B05C"
+			]
+			icon: {
+				id: "minecraft:gray_dye"
+			}
+			id: "0C11BEBD601635F5"
+			rewards: [
+				{
+					count: 16
+					id: "251DDDAFF6B7C354"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "65492CA73F9B1CDF"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0C11BEBD601635F5"
+			]
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "7333626EE3976FEB"
+			tasks: [
+				{
+					id: "5CB9D841E0D1ADE9"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"0C11BEBD601635F5"
+			]
+			icon: {
+				id: "minecraft:skeleton_skull"
+			}
+			id: "3583555CB534FE1D"
+			tasks: [
+				{
+					id: "4617CD478CC890BA"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"3583555CB534FE1D"
+			]
+			icon: {
+				id: "minecraft:redstone"
+			}
+			id: "2EEF2477DE51C59B"
+			tasks: [
+				{
+					id: "67F1F87DA47C480F"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"30ED51806F87B05C"
+			]
+			id: "23C186529A910063"
+			rewards: [
+				{
+					count: 16
+					id: "1E8A2B3C516C20F2"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4E8E5907004C5200"
+					item: {
+						count: 1
+						id: "minecraft:iron_pickaxe"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"23C186529A910063"
+			]
+			icon: {
+				id: "minecraft:red_bed"
+			}
+			id: "500D2EE5FEA9C963"
+			tasks: [
+				{
+					advancement: "minecraft:adventure/sleep_in_bed"
+					criterion: ""
+					id: "64FB65C5D758A85A"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"23C186529A910063"
+			]
+			id: "4A2C9C85CBA3B174"
+			rewards: [
+				{
+					count: 4
+					id: "69257687E20D0A70"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "72E32B812FD7B4A9"
+					item: {
+						count: 1
+						id: "farmersdelight:cooking_pot"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"23C186529A910063"
+			]
+			id: "43B0DFA464D77617"
+			tasks: [
+				{
+					id: "474F9D1E90CE1104"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"7333626EE3976FEB"
+			]
+			icon: {
+				id: "minecraft:player_head"
+			}
+			id: "3AB7252A0DF64CE6"
+			optional: true
+			tasks: [
+				{
+					id: "5E658A71C7603DED"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"7333626EE3976FEB"
+				"3583555CB534FE1D"
+			]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "4F98F7A15406DF40"
+			tasks: [
+				{
+					id: "6CB0630BFC098E82"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4F98F7A15406DF40"
+				"2EEF2477DE51C59B"
+				"500D2EE5FEA9C963"
+				"4A2C9C85CBA3B174"
+				"43B0DFA464D77617"
+			]
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "79A1F4A47DBABA2B"
+			rewards: [
+				{
+					command: "/pelena reward {p} 1 Квест: Готов к небу"
+					feedback_message: "Ведущему предложено: +1 Искра"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "1012B629AE57C213"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "330DAAA6DCB31ADF"
+					type: "checkmark"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,8 @@
+name = "psychedelicraft-1.8.9+1.21.1-neoforge.2.jar"
+filename = "psychedelicraft-1.8.9+1.21.1-neoforge.2.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/53362bba-psychedelicraft-1.8.9_1.21.1-neoforge.2.jar"
+hash-format = "sha512"
+hash = "53362bbace9546554a13b1f010e2f8469c7a4d15a7f4f332f13bb8b536982b1bee442f281f38c7eb6c7d8f1e9c25b4bfdcea4fc823b99d75f6d0a9fd7cf9ee5c"

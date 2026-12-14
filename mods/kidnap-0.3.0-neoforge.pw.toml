@@ -1,0 +1,8 @@
+name = "kidnap-0.3.0-neoforge.jar"
+filename = "kidnap-0.3.0-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/da297007-kidnap-0.3.0-neoforge.jar"
+hash-format = "sha512"
+hash = "da297007c3a7a75fa3ff72deb91fc6435d200941f819fbed4c3c4919b2ac73aca9d0f13035ae38e73155796616e8a3017b87e2d8ab1727edd4a2d3cf91cd5649"

@@ -1,0 +1,8 @@
+name = "pelena_leviathan-0.2.2.jar"
+filename = "pelena_leviathan-0.2.2.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/84659310-pelena_leviathan-0.2.2.jar"
+hash-format = "sha512"
+hash = "84659310d355607beeb55592d831b1fbd2e120b20f19494e75f45ddbde0813dd94a16f1981d1bc420114064058465b9d2eb0c2ac6a9c1389eeb758f1fb425278"

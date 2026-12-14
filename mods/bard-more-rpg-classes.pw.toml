@@ -1,0 +1,13 @@
+name = "bard-more-rpg-classes"
+filename = "bards_rpg-neoforge-1.2.2-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/a56ea4d8-bards_rpg-neoforge-1.2.2-1.21.1.jar"
+hash-format = "sha512"
+hash = "a56ea4d849da109b01fea573c68d6b4054b60fd3238a8d21b313a1859396e957da011a3a073111df427f02c57b2bd69c199ed4969f68c5e3050b28e199204116"
+
+[update]
+[update.modrinth]
+mod-id = "kL7Bjgmw"
+version = "MEzXuDMf"

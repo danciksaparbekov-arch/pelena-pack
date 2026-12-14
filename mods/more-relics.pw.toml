@@ -1,0 +1,13 @@
+name = "more-relics"
+filename = "morerelics-1.8.0-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/7d6b65ef-morerelics-1.8.0-1.21.1.jar"
+hash-format = "sha512"
+hash = "7d6b65ef8063a56976dfe1f570ec3b6fbd56e30d4ca1b2616efad4a81432a4c991a88761c7bf28a62f6d8304cf37abc8d87ddc0296989bc86464689be0e4afdd"
+
+[update]
+[update.modrinth]
+mod-id = "NmYBBHLU"
+version = "N51REAWP"

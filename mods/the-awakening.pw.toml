@@ -1,0 +1,13 @@
+name = "the-awakening"
+filename = "awakened-1.26.1+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/a5892ed0-awakened-1.26.1_1.21.1.jar"
+hash-format = "sha512"
+hash = "a5892ed0129ddc4a46d07c6b40588d27eb518b257289be9a9eba5f34125802e1deb4cf54e4c6afdd168117e820dec0df9b103ded780539d4f3e0db645fbdf1e4"
+
+[update]
+[update.modrinth]
+mod-id = "xcHINtEG"
+version = "IAAKZJcc"

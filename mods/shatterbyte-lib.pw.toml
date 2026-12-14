@@ -1,0 +1,13 @@
+name = "shatterbyte-lib"
+filename = "OctoLib-NEOFORGE-0.6.3.3+1.21.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/f7b2b168-OctoLib-NEOFORGE-0.6.3.3_1.21.jar"
+hash-format = "sha512"
+hash = "f7b2b16890a5c4cc361f2b8352643d29a7608c57099136f27b3320bed0b90ec8013bc2a1ae20a165cf207f980b32557c7f770007fce44ea1cdae50b679478a8e"
+
+[update]
+[update.modrinth]
+mod-id = "RH2KUdKJ"
+version = "aIleBDMN"

@@ -1,0 +1,8 @@
+name = "golemcore-neoforge-1.0.7+1.21.1.jar"
+filename = "golemcore-neoforge-1.0.7+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/8c7d4159-golemcore-neoforge-1.0.7_1.21.1.jar"
+hash-format = "sha512"
+hash = "8c7d4159370960392063a1f1772ecd6dd948222e0d370f496511c20a6b4651c897416b03ac1721239fb7195eaccce3eb07df282be0c4a24404e52dce5d0c7db8"

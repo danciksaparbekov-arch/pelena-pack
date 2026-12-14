@@ -1,0 +1,13 @@
+name = "ironsable-x-winds-spellbooks"
+filename = "ironsable-wind-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/007627a7-ironsable-wind-1.0.0.jar"
+hash-format = "sha512"
+hash = "007627a738974ce3768c9709f22c4773241ef5eb45d029f447d9c6f5aa2f3d59c76ef74731267bea21afaffcc40d30a9e75e2321345d4ceec3ad436ece284f64"
+
+[update]
+[update.modrinth]
+mod-id = "G2UprrXK"
+version = "hygv0Cx2"

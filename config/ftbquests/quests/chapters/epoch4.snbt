@@ -1,0 +1,257 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "epoch4"
+	group: "0338A65463B6D0DB"
+	icon: {
+		id: "hbm:nuke_man"
+	}
+	id: "2A08AB0CAA67A963"
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"6A6F7840040DEDC8"
+			]
+			icon: {
+				id: "hbm:nuke_man"
+			}
+			id: "7CA81873DEEF5FF8"
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4D61BD7D710B1201"
+					stage: "pelena_epoch_4"
+					team_stage: false
+					type: "gamestage"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7CA81873DEEF5FF8"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecolonies:blockhuttownhall"
+			}
+			id: "5F4C98CCF721EAD7"
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/build_town_hall_5"
+					criterion: ""
+					id: "77183E9E759FA00E"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"7CA81873DEEF5FF8"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "apotheosis:gem"
+			}
+			id: "28F0DF1E1A30DA66"
+			rewards: [
+				{
+					command: "/pelena reward {p} 1 Квест: Вершина"
+					feedback_message: "Ведущему предложено: +1 Искра"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "2C68CCC9C8298EA3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "apotheosis:progression/summit"
+					criterion: ""
+					id: "24A49D975D7851F6"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7CA81873DEEF5FF8"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:blaze_powder"
+			}
+			id: "6F53B29F92920708"
+			rewards: [
+				{
+					command: "/pelena reward {p} 1 Квест: Игнис"
+					feedback_message: "Ведущему предложено: +1 Искра"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "7E8D71775059AA3A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:ignis"
+					id: "44B3615F1FD5093C"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"7CA81873DEEF5FF8"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:wither_skeleton_skull"
+			}
+			id: "5CC3FA066ED8B26E"
+			rewards: [
+				{
+					command: "/pelena reward {p} 1 Квест: Предвестник"
+					feedback_message: "Ведущему предложено: +1 Искра"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "7E1B6DE2CCEE30E4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:the_harbinger"
+					id: "20910526929A2E48"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7CA81873DEEF5FF8"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:wither_skeleton_skull"
+			}
+			id: "7688C34BFB94A17D"
+			optional: true
+			rewards: [
+				{
+					id: "3E3E2DA9E6FB472B"
+					item: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "minecraft:wither"
+					id: "68CC80A3C7BF69AB"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"7CA81873DEEF5FF8"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "aquamirae:ship_graveyard_echo"
+			}
+			id: "6F1474EA4067029B"
+			optional: true
+			rewards: [
+				{
+					command: "/pelena reward {p} 1 Квест: Корабелолом"
+					feedback_message: "Ведущему предложено: +1 Искра"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "27FE40B5AE6606DE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "aquamirae:adventure/survive_the_shipbreaker"
+					criterion: ""
+					id: "2480158E94C70F6D"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"5F4C98CCF721EAD7"
+				"28F0DF1E1A30DA66"
+				"6F53B29F92920708"
+				"5CC3FA066ED8B26E"
+				"65E993D177742DB0"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "6A2A3848222DBF82"
+			min_required_dependencies: 4
+			rewards: [
+				{
+					command: "/pelena reward {p} 2 Квест: Итоги эпохи IV"
+					feedback_message: "Ведущему предложено: +2 Искры"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "2E2A80024491A002"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "02988FA5B6ACFFE6"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+	]
+}

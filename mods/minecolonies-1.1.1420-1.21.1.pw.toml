@@ -1,0 +1,8 @@
+name = "minecolonies-1.1.1420-1.21.1.jar"
+filename = "minecolonies-1.1.1420-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/6dae3984-minecolonies-1.1.1420-1.21.1.jar"
+hash-format = "sha512"
+hash = "6dae3984d1baaab2f322c7b0030c942a4ef85b465bb71e63cb3aa67756f3af7f8ff644cc89349476d6dfb7c2e965258373a03a116e8b7c6b40930df6271cffe3"

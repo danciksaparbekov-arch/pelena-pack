@@ -1,0 +1,408 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "sorties"
+	group: ""
+	icon: {
+		id: "minecraft:compass"
+	}
+	id: "62EBEA17C741C2F1"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"7333626EE3976FEB"
+			]
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "2D6A298F508EB329"
+			rewards: [
+				{
+					count: 16
+					id: "43011B9781281FC7"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "22325A57BAD9E303"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2D6A298F508EB329"
+			]
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "20E9696E75AD97D4"
+			tasks: [
+				{
+					id: "11B31A21700A12BA"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"20E9696E75AD97D4"
+			]
+			icon: {
+				id: "minecraft:bell"
+			}
+			id: "1C5989AA9768ADD4"
+			rewards: [
+				{
+					count: 8
+					id: "2172395355FC6D6D"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "10102BCB74EE0555"
+					structure: "#minecraft:village"
+					type: "structure"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"20E9696E75AD97D4"
+			]
+			icon: {
+				id: "minecraft:rail"
+			}
+			id: "004B8B1FFF10F902"
+			optional: true
+			tasks: [
+				{
+					id: "009540C02D50288C"
+					structure: "minecraft:mineshaft"
+					type: "structure"
+				}
+			]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"20E9696E75AD97D4"
+			]
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "442A3482D30ACC37"
+			tasks: [
+				{
+					advancement: "lootr:1chest"
+					criterion: ""
+					id: "0A570322CDDEDE6E"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"442A3482D30ACC37"
+			]
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "633EC92D25E0B0A4"
+			rewards: [
+				{
+					id: "2B38363D2061DE6D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					advancement: "lootr:10loot"
+					criterion: ""
+					id: "0F9F1D29662F4DF5"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"633EC92D25E0B0A4"
+			]
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "4237052AD57450EF"
+			rewards: [
+				{
+					command: "/pelena reward {p} 1 Квест: Мародёр руин"
+					feedback_message: "Ведущему предложено: +1 Искра"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "23FFBB4FF646F236"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "lootr:50loot"
+					criterion: ""
+					id: "57D18402CF7C837E"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4237052AD57450EF"
+			]
+			icon: {
+				id: "minecraft:ender_chest"
+			}
+			id: "3F05E86ADF4BB35F"
+			rewards: [
+				{
+					command: "/pelena reward {p} 1 Квест: Хозяин руин"
+					feedback_message: "Ведущему предложено: +1 Искра"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "5DD9EE4906AF6632"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "lootr:100loot"
+					criterion: ""
+					id: "6456DA7459EAC664"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"20E9696E75AD97D4"
+			]
+			id: "0C997F9E2056F54E"
+			tasks: [
+				{
+					count: 5L
+					id: "6ACA129DD8667049"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"20E9696E75AD97D4"
+			]
+			icon: {
+				id: "minecraft:rotten_flesh"
+			}
+			id: "7281C543C7377F41"
+			tasks: [
+				{
+					entity: "born_in_chaos_v1:decaying_zombie"
+					id: "219A13C004845811"
+					type: "kill"
+					value: 10L
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"7281C543C7377F41"
+			]
+			icon: {
+				id: "minecraft:bone"
+			}
+			id: "163363BDD2B2B275"
+			rewards: [
+				{
+					count: 8
+					id: "48F584084A042899"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "born_in_chaos_v1:dread_hound"
+					id: "61551A66D050FFEC"
+					type: "kill"
+					value: 5L
+				}
+			]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"442A3482D30ACC37"
+			]
+			icon: {
+				id: "artifacts:cross_necklace"
+			}
+			id: "08BBFFA0C61264DD"
+			tasks: [
+				{
+					advancement: "artifacts:amateur_archaeologist"
+					criterion: ""
+					id: "56F71DB235124DF1"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"08BBFFA0C61264DD"
+			]
+			icon: {
+				id: "artifacts:mimic_spawn_egg"
+			}
+			id: "2137A84EF3A4417F"
+			optional: true
+			tasks: [
+				{
+					advancement: "artifacts:chest_slayer"
+					criterion: ""
+					id: "798BC0954A5C8B92"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"08BBFFA0C61264DD"
+			]
+			id: "33607DCC76ACF826"
+			optional: true
+			tasks: [
+				{
+					id: "650D355C81F725E3"
+					item: {
+						count: 1
+						id: "relics:researching_table"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"163363BDD2B2B275"
+			]
+			icon: {
+				id: "minecraft:blue_ice"
+			}
+			id: "47D549B9BD1CAAE5"
+			tasks: [
+				{
+					advancement: "aquamirae:adventure/find_ice_maze"
+					criterion: ""
+					id: "368F1B8786DA87BC"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"47D549B9BD1CAAE5"
+			]
+			icon: {
+				id: "aquamirae:shell_horn"
+			}
+			id: "7B934823195FE349"
+			optional: true
+			rewards: [
+				{
+					id: "73CF8694389870FD"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					advancement: "aquamirae:adventure/obtain_shell_horn"
+					criterion: ""
+					id: "659BC4AFEF79DE3D"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"163363BDD2B2B275"
+			]
+			icon: {
+				id: "minecraft:phantom_membrane"
+			}
+			id: "6FA74B8E71BFBACD"
+			optional: true
+			tasks: [
+				{
+					advancement: "aeronautics:ghostbuster"
+					criterion: ""
+					id: "5D3FC2AF0557B49A"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: -4.0d
+		}
+	]
+}

@@ -1,0 +1,224 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "epoch2"
+	group: "0338A65463B6D0DB"
+	icon: {
+		id: "aeronautics:propeller_bearing"
+	}
+	id: "0D7D0AB1E51BCBE4"
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"5F1E4B7C6A9DBBC9"
+			]
+			icon: {
+				id: "aeronautics:propeller_bearing"
+			}
+			id: "38ABBF23FE9E5A80"
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "184BE49DA2D6758A"
+					stage: "pelena_epoch_2"
+					team_stage: false
+					type: "gamestage"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"38ABBF23FE9E5A80"
+			]
+			hide_until_deps_complete: true
+			id: "7A07E78DF0B55B94"
+			tasks: [
+				{
+					id: "27CBBBB80413704B"
+					item: {
+						count: 1
+						id: "createbigcannons:cannon_mount"
+					}
+					type: "item"
+				}
+				{
+					id: "735462C6B54B9F96"
+					item: {
+						count: 1
+						id: "createbigcannons:cast_iron_cannon_barrel"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"38ABBF23FE9E5A80"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:player_head"
+			}
+			id: "3FA2F11E607931CE"
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/colony_population_10"
+					criterion: ""
+					id: "3D4AFB657484DB8C"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"38ABBF23FE9E5A80"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "apotheosis:gem"
+			}
+			id: "348B0E13DFA27192"
+			tasks: [
+				{
+					advancement: "apotheosis:progression/frontier"
+					criterion: ""
+					id: "507E292E64B1EAB0"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"38ABBF23FE9E5A80"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:iron_axe"
+			}
+			id: "260D59487CC84B24"
+			rewards: [
+				{
+					count: 3
+					id: "46BC49E099FBDFAF"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "mowziesmobs:ferrous_wroughtnaut"
+					id: "1D22E6B53C2EB784"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"38ABBF23FE9E5A80"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:blue_ice"
+			}
+			id: "7B121818F6A0B387"
+			optional: true
+			rewards: [
+				{
+					count: 3
+					id: "41D65EDD1E5EE929"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "mowziesmobs:frostmaw"
+					id: "136E00DB578DB2EB"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"38ABBF23FE9E5A80"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:white_wool"
+			}
+			id: "155A86B784B4697B"
+			optional: true
+			tasks: [
+				{
+					advancement: "dungeons_arise:find_small_blimp"
+					criterion: ""
+					id: "2BAFF1AF968F369D"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"7A07E78DF0B55B94"
+				"3FA2F11E607931CE"
+				"348B0E13DFA27192"
+				"260D59487CC84B24"
+				"51928861D2696043"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "3183C725CE66881E"
+			min_required_dependencies: 4
+			rewards: [
+				{
+					command: "/pelena reward {p} 1 Квест: Итоги эпохи II"
+					feedback_message: "Ведущему предложено: +1 Искра"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "4D2F99BBECDCD8CF"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "607252E5F0A8B0FC"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+	]
+}

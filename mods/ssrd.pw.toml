@@ -1,0 +1,13 @@
+name = "ssrd"
+filename = "SSRD-1.8.8-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/d1f68fde-SSRD-1.8.8-1.21.1.jar"
+hash-format = "sha512"
+hash = "d1f68fde1f8d1045dd7fd791a983b9bfd92aae9a7b427c2dcd55c31fbf75e33199c9be96f021d4ed97142c4e42672707572fad4ec8920624eca25d45b80411c0"
+
+[update]
+[update.modrinth]
+mod-id = "fJ183v3D"
+version = "Zdhm9p2k"

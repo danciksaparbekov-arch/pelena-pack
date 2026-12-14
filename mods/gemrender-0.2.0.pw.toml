@@ -1,0 +1,8 @@
+name = "gemrender-0.2.0.jar"
+filename = "gemrender-0.2.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/f9c1b86e-gemrender-0.2.0.jar"
+hash-format = "sha512"
+hash = "f9c1b86ef41719baf51ad927b0c177e9cd5a33dd339a9259dae4eecd158358f82f7ac4da6b43796af3c3d931b42c4e59cccca8dc9a9e3296fa800b7e9678c2ac"

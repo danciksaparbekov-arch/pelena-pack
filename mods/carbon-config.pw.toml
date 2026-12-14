@@ -1,0 +1,13 @@
+name = "carbon-config"
+filename = "CarbonConfig-Neoforge-1.21.1-2.1.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/353389a3-CarbonConfig-Neoforge-1.21.1-2.1.0.jar"
+hash-format = "sha512"
+hash = "353389a3e1aacead6c1301445281c5dc06f449bffa45b27eac98753eba88df3743a2dc42f4d92a39bbef9ccb462294c3c76a51f655310ba5fca2bce3b3a8ecb3"
+
+[update]
+[update.modrinth]
+mod-id = "1jDdpgcc"
+version = "cnCG5wio"

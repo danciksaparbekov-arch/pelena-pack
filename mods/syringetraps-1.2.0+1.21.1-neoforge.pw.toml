@@ -1,0 +1,8 @@
+name = "syringetraps-1.2.0+1.21.1-neoforge.jar"
+filename = "syringetraps-1.2.0+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/f434320f-syringetraps-1.2.0_1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "f434320ff520ab9f18bda9b346d5be0747763e47423f20e9721870a3ee55e12228474418959818a42206ddbd5efeeaf2209a5d3b40c4838c8937ede126271b39"

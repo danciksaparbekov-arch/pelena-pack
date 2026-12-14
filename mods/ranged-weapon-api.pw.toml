@@ -1,0 +1,13 @@
+name = "ranged-weapon-api"
+filename = "ranged_weapon_api-neoforge-3.0.0+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/e6a1c0de-ranged_weapon_api-neoforge-3.0.0_1.21.1.jar"
+hash-format = "sha512"
+hash = "e6a1c0de80b07f65874e2d9999ef7e98f7b5cce3c871a1bec7cbb74c693b34080563c25bd87c36fccd42f25c51dee183192e97d65ebd2c780a8a08adde13fd68"
+
+[update]
+[update.modrinth]
+mod-id = "AqaIIO6D"
+version = "WxNYN3Zh"

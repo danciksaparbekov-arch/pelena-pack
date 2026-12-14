@@ -1,0 +1,497 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "gunner"
+	group: ""
+	icon: {
+		id: "createbigcannons:cannon_mount"
+	}
+	id: "2A88921C441179A9"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "pelena_gunnery:blueprint_light_deck"
+			}
+			id: "3C6A5E1C4277D9D9"
+			rewards: [
+				{
+					id: "050A94288043775E"
+					item: {
+						count: 1
+						id: "pelena_gunnery:blueprint_light_deck"
+					}
+					type: "item"
+				}
+				{
+					id: "4ECEA5286D5B3F88"
+					item: {
+						count: 1
+						id: "pelena_gunnery:ammo_shells"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "71F49F8F4DC79C10"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3C6A5E1C4277D9D9"
+			]
+			id: "70A673C8E4FA2953"
+			rewards: [
+				{
+					count: 16
+					id: "18DD8882D28F5410"
+					item: {
+						count: 1
+						id: "minecraft:gunpowder"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "562C39C4AEB52ECD"
+					item: {
+						count: 1
+						id: "create:schematicannon"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"70A673C8E4FA2953"
+			]
+			id: "5D79ADA0A1BAC72C"
+			rewards: [
+				{
+					id: "2CDF6A3B986FDB02"
+					item: {
+						count: 1
+						id: "pelena_gunnery:ammo_shells"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7087F3F14C4E673C"
+					item: {
+						count: 1
+						id: "createbigcannons:cannon_mount"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5D79ADA0A1BAC72C"
+			]
+			icon: {
+				id: "createbigcannons:he_shell"
+			}
+			id: "363E736A55FCFC22"
+			rewards: [
+				{
+					count: 2
+					id: "4FD3D3EAC4319639"
+					item: {
+						count: 1
+						id: "pelena_gunnery:ammo_shells"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3C82D8C202C2B386"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"363E736A55FCFC22"
+			]
+			id: "6BE81211E15B6447"
+			rewards: [
+				{
+					count: 2
+					id: "3B98D4121D8C35BC"
+					item: {
+						count: 1
+						id: "pelena_gunnery:ammo_shells"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0CB3E136B7812A41"
+					item: {
+						count: 1
+						id: "minecraft:spyglass"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"5D79ADA0A1BAC72C"
+			]
+			icon: {
+				id: "pelena_gunnery:blueprint_autocannon"
+			}
+			id: "2DD85AEB0B448CF4"
+			rewards: [
+				{
+					id: "5C9751E4FE16C679"
+					item: {
+						count: 1
+						id: "pelena_gunnery:blueprint_autocannon"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "66C36254C27D253A"
+					item: {
+						count: 1
+						id: "pelena_gunnery:ammo_magazine"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7927BC33CCB2786B"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"363E736A55FCFC22"
+				"38ABBF23FE9E5A80"
+			]
+			icon: {
+				id: "pelena_gunnery:blueprint_mortar"
+			}
+			id: "34F4FF9919687FFC"
+			rewards: [
+				{
+					id: "06B763553E41F699"
+					item: {
+						count: 1
+						id: "pelena_gunnery:blueprint_mortar"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5ECB0E9DE73CA967"
+					item: {
+						count: 1
+						id: "pelena_gunnery:ammo_mortar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0695F7953F0B6504"
+					item: {
+						count: 1
+						id: "createbigcannons:drop_mortar_shell"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"2DD85AEB0B448CF4"
+				"38ABBF23FE9E5A80"
+			]
+			icon: {
+				id: "pelena_gunnery:blueprint_flak"
+			}
+			id: "126FA406422BF717"
+			rewards: [
+				{
+					id: "0EA7A009DB38E8BE"
+					item: {
+						count: 1
+						id: "pelena_gunnery:blueprint_flak"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "32C40234103C067A"
+					item: {
+						count: 1
+						id: "pelena_gunnery:ammo_magazine"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "75E737C7859EF85B"
+					item: {
+						count: 1
+						id: "createbigcannons:autocannon_ammo_container"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"6BE81211E15B6447"
+				"38ABBF23FE9E5A80"
+			]
+			icon: {
+				id: "pelena_gunnery:blueprint_shore"
+			}
+			id: "1200E1337EA12532"
+			rewards: [
+				{
+					id: "6089CA37CB920BE9"
+					item: {
+						count: 1
+						id: "pelena_gunnery:blueprint_shore"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4F4DF79E7A7C8218"
+					item: {
+						count: 1
+						id: "pelena_gunnery:ammo_shells"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5ED05D3C9E2D775B"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1200E1337EA12532"
+			]
+			icon: {
+				id: "aeronautics:propeller_bearing"
+			}
+			id: "400BF6C86BFCE02E"
+			rewards: [
+				{
+					count: 3
+					id: "360231889CF83004"
+					item: {
+						count: 1
+						id: "pelena_gunnery:ammo_shells"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "19A79E58FCD388EC"
+					type: "checkmark"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"400BF6C86BFCE02E"
+				"6A6F7840040DEDC8"
+			]
+			icon: {
+				id: "pelena_gunnery:blueprint_broadside"
+			}
+			id: "5DA570DAF469BD9B"
+			rewards: [
+				{
+					id: "0B00B3F0803722EB"
+					item: {
+						count: 1
+						id: "pelena_gunnery:blueprint_broadside"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0BD248863A4D590B"
+					item: {
+						count: 1
+						id: "pelena_gunnery:ammo_shells"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3E8B1D18F38C90A4"
+					type: "checkmark"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"400BF6C86BFCE02E"
+				"6A6F7840040DEDC8"
+			]
+			icon: {
+				id: "pelena_gunnery:blueprint_heavy"
+			}
+			id: "21783F87425F97B6"
+			rewards: [
+				{
+					id: "0361AE8D867DBFDB"
+					item: {
+						count: 1
+						id: "pelena_gunnery:blueprint_heavy"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4AEF6441E14A0C94"
+					item: {
+						count: 1
+						id: "pelena_gunnery:ammo_charges"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "63D0D979FA6D8A13"
+					item: {
+						count: 1
+						id: "createbigcannons:ram_rod"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"5DA570DAF469BD9B"
+				"7CA81873DEEF5FF8"
+			]
+			icon: {
+				id: "pelena_gunnery:blueprint_colony_auto"
+			}
+			id: "1D0DD82C7E175268"
+			rewards: [
+				{
+					id: "1A8BF62A5CC5ABA7"
+					item: {
+						count: 1
+						id: "pelena_gunnery:blueprint_colony_auto"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1CB1F456B1C99458"
+					item: {
+						count: 1
+						id: "pelena_gunnery:ammo_rounds"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0A7AB0D22D81CEC2"
+					type: "checkmark"
+				}
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"21783F87425F97B6"
+				"7CA81873DEEF5FF8"
+			]
+			icon: {
+				id: "pelena_gunnery:blueprint_long_range"
+			}
+			id: "002D8CAB733234BD"
+			rewards: [
+				{
+					id: "76E68EFE140F2490"
+					item: {
+						count: 1
+						id: "pelena_gunnery:blueprint_long_range"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "73A919FE6298EC81"
+					item: {
+						count: 1
+						id: "pelena_gunnery:ammo_shells"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "51F9295AD2CAF1ED"
+					type: "checkmark"
+				}
+			]
+			x: 14.0d
+			y: 2.0d
+		}
+	]
+}

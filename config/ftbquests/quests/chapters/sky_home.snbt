@@ -1,0 +1,570 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "sky_home"
+	group: ""
+	icon: {
+		id: "simulated:physics_assembler"
+	}
+	id: "513AB063378B32A9"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0BAF539E53A9DFAD"
+			rewards: [
+				{
+					count: 8
+					id: "53DC444BA0B10C95"
+					item: {
+						count: 1
+						id: "create:shaft"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "4AB9D2DDDAF50FAC"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0BAF539E53A9DFAD"
+			]
+			id: "63D7B74E0243B93E"
+			tasks: [
+				{
+					count: 8L
+					id: "446412CDE9711E0C"
+					item: {
+						count: 1
+						id: "create:cogwheel"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "170470616C7A2293"
+					item: {
+						count: 1
+						id: "create:shaft"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"63D7B74E0243B93E"
+			]
+			id: "7FBAC14E0C5398D7"
+			tasks: [
+				{
+					id: "6A97F25845150995"
+					item: {
+						count: 1
+						id: "create:windmill_bearing"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"63D7B74E0243B93E"
+			]
+			id: "5AB7E98091194D24"
+			tasks: [
+				{
+					id: "383C019996A2EB2D"
+					item: {
+						count: 1
+						id: "create:wrench"
+					}
+					type: "item"
+				}
+				{
+					id: "02D79DB71A88EE0A"
+					item: {
+						count: 1
+						id: "create:goggles"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"7FBAC14E0C5398D7"
+				"5AB7E98091194D24"
+			]
+			id: "6C55D00BCA4EA6D3"
+			rewards: [
+				{
+					count: 8
+					id: "7088F61D88DD35B2"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7820CA4D555FE578"
+					item: {
+						count: 1
+						id: "create:mechanical_press"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "25F0FC56F5DB9708"
+					item: {
+						count: 1
+						id: "create:iron_sheet"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6C55D00BCA4EA6D3"
+			]
+			id: "3E914713631A45E8"
+			tasks: [
+				{
+					count: 8L
+					id: "4CB1EF140A8ECB79"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3E914713631A45E8"
+			]
+			id: "423C736B8C8C213A"
+			rewards: [
+				{
+					id: "3C89A9E7244DB060"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					id: "31774BD733326291"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3E914713631A45E8"
+			]
+			id: "5850C7EAD98E1A65"
+			optional: true
+			tasks: [
+				{
+					id: "26850BECF837C6E2"
+					item: {
+						count: 1
+						id: "create:steam_engine"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"6C55D00BCA4EA6D3"
+			]
+			icon: {
+				id: "aeronautics:levitite"
+			}
+			id: "1693AC2606373AA1"
+			tasks: [
+				{
+					count: 8L
+					id: "0131679E8D1114B3"
+					item: {
+						count: 1
+						id: "aeronautics:levitite"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"1693AC2606373AA1"
+			]
+			icon: {
+				id: "simulated:physics_assembler"
+			}
+			id: "68EC712451FB9FC5"
+			tasks: [
+				{
+					advancement: "simulated:applied_kinematics"
+					criterion: ""
+					id: "4418A393E5963F34"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"68EC712451FB9FC5"
+			]
+			icon: {
+				id: "aeronautics:wooden_propeller"
+			}
+			id: "637D242C34991F51"
+			tasks: [
+				{
+					advancement: "aeronautics:for_every_action"
+					criterion: ""
+					id: "6136D3C7983716A5"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"68EC712451FB9FC5"
+			]
+			icon: {
+				id: "aeronautics:white_envelope"
+			}
+			id: "261D691CC38D4ABE"
+			tasks: [
+				{
+					advancement: "aeronautics:head_in_the_clouds"
+					criterion: ""
+					id: "2B60AC43B017BD16"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"637D242C34991F51"
+			]
+			icon: {
+				id: "aeronautics:propeller_bearing"
+			}
+			id: "2E4B5D6DF4D59C0C"
+			tasks: [
+				{
+					advancement: "aeronautics:in_thrust_we_trust"
+					criterion: ""
+					id: "6B4A184824957DB8"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"637D242C34991F51"
+			]
+			icon: {
+				id: "simulated:steering_wheel"
+			}
+			id: "3CD221F6DE5EFE8A"
+			tasks: [
+				{
+					advancement: "simulated:unpowered_steering"
+					criterion: ""
+					id: "7D3BF70391977B95"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"261D691CC38D4ABE"
+			]
+			icon: {
+				id: "aeronautics:aviators_goggles"
+			}
+			id: "3680441C48B7C2A5"
+			optional: true
+			tasks: [
+				{
+					advancement: "aeronautics:high_fashion"
+					criterion: ""
+					id: "30FB62C74256E754"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"2E4B5D6DF4D59C0C"
+			]
+			icon: {
+				id: "simulated:altitude_sensor"
+			}
+			id: "7BAFEF66302ADC03"
+			tasks: [
+				{
+					advancement: "simulated:no_pressure"
+					criterion: ""
+					id: "311AB0BC96386E40"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"3CD221F6DE5EFE8A"
+			]
+			icon: {
+				id: "simulated:navigation_table"
+			}
+			id: "5F579E58C63911AF"
+			tasks: [
+				{
+					advancement: "simulated:thataway"
+					criterion: ""
+					id: "4AC1BF039A5B7D8F"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"3CD221F6DE5EFE8A"
+				"423C736B8C8C213A"
+			]
+			id: "48DA171E5A6F5D70"
+			optional: true
+			tasks: [
+				{
+					id: "3591E38CBF83C653"
+					item: {
+						count: 1
+						id: "create_simulated_thrusters:redstone_thruster"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"3CD221F6DE5EFE8A"
+			]
+			icon: {
+				id: "simulated:engine_assembly"
+			}
+			id: "3F24DCBAE4D06306"
+			tasks: [
+				{
+					advancement: "simulated:steamless_engine"
+					criterion: ""
+					id: "15EDDC6C1ED1A895"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"7BAFEF66302ADC03"
+			]
+			icon: {
+				id: "simulated:white_nameplate"
+			}
+			id: "1DFD254548022FFA"
+			tasks: [
+				{
+					advancement: "simulated:i_declare_thee"
+					criterion: ""
+					id: "3321E7C09BF524FF"
+					type: "advancement"
+				}
+			]
+			x: 16.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"5F579E58C63911AF"
+			]
+			icon: {
+				id: "simulated:docking_connector"
+			}
+			id: "705C3CE8C31F8B30"
+			optional: true
+			tasks: [
+				{
+					advancement: "simulated:a_calculated_connection"
+					criterion: ""
+					id: "2A114731FD207B8E"
+					type: "advancement"
+				}
+			]
+			x: 16.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"3F24DCBAE4D06306"
+			]
+			icon: {
+				id: "simulated:rope_winch"
+			}
+			id: "6D3E11447F4417ED"
+			optional: true
+			tasks: [
+				{
+					advancement: "simulated:learning_the_ropes"
+					criterion: ""
+					id: "17DBAD89F48BF279"
+					type: "advancement"
+				}
+			]
+			x: 16.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"6D3E11447F4417ED"
+			]
+			id: "730FC317DBF29B6C"
+			optional: true
+			tasks: [
+				{
+					id: "4B223D2DF0CB58FA"
+					item: {
+						count: 1
+						id: "grapplemod:grappling_hook"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"1DFD254548022FFA"
+				"5F579E58C63911AF"
+				"261D691CC38D4ABE"
+			]
+			icon: {
+				id: "aeronautics:propeller_bearing"
+			}
+			id: "79181D9B220D435E"
+			rewards: [
+				{
+					command: "/pelena reward {p} 1 Квест: Свой корабль"
+					feedback_message: "Ведущему предложено: +1 Искра"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "7C7FE5749AE03CA8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "0E19FEE547CB055D"
+					type: "checkmark"
+				}
+			]
+			x: 18.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"79181D9B220D435E"
+			]
+			id: "6838AC8E9855EFB0"
+			rewards: [
+				{
+					count: 4
+					id: "2D528CB5C3B555E0"
+					item: {
+						count: 1
+						id: "minecraft:lantern"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4339627E75690291"
+					item: {
+						count: 1
+						id: "waystones:waystone"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: -2.0d
+		}
+	]
+}

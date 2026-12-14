@@ -1,0 +1,262 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "epoch5"
+	group: "0338A65463B6D0DB"
+	icon: {
+		id: "minecraft:dragon_egg"
+	}
+	id: "5F2B009AFAF1C394"
+	order_index: 12
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"7CA81873DEEF5FF8"
+			]
+			icon: {
+				id: "minecraft:dragon_egg"
+			}
+			id: "7C472A7FFE437545"
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1E186EC2E4F4D30D"
+					stage: "pelena_epoch_5"
+					team_stage: false
+					type: "gamestage"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7C472A7FFE437545"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:player_head"
+			}
+			id: "1CE2E945F922F7C4"
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/colony_population_50"
+					criterion: ""
+					id: "2ABB4B4DE35E607F"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"7C472A7FFE437545"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "apotheosis:gem"
+			}
+			id: "7E74DFB34BCEEE00"
+			rewards: [
+				{
+					command: "/pelena reward {p} 2 Квест: Пик"
+					feedback_message: "Ведущему предложено: +2 Искры"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "4D8333871A355845"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "apotheosis:progression/pinnacle"
+					criterion: ""
+					id: "12BCD5A08276E4F3"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7C472A7FFE437545"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:soul_lantern"
+			}
+			id: "6CDC8EB613C6C878"
+			rewards: [
+				{
+					command: "/pelena reward {p} 1 Квест: Маледиктус"
+					feedback_message: "Ведущему предложено: +1 Искра"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "3E8190BAFAFB883F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:maledictus"
+					id: "20BF3423A29035CC"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"7C472A7FFE437545"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:sandstone"
+			}
+			id: "18A2985C2E167581"
+			rewards: [
+				{
+					command: "/pelena reward {p} 1 Квест: Древний остаток"
+					feedback_message: "Ведущему предложено: +1 Искра"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "5A5ABBF0CA4658F9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:ancient_remnant"
+					id: "5AC4A08E6E5FB9F0"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7C472A7FFE437545"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:trident"
+			}
+			id: "6563A745FC55BD79"
+			optional: true
+			rewards: [
+				{
+					command: "/pelena reward {p} 1 Квест: Сцилла"
+					feedback_message: "Ведущему предложено: +1 Искра"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "5AC6C778EF635738"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:scylla"
+					id: "630C8AD7069CB172"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"7C472A7FFE437545"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:dragon_egg"
+			}
+			id: "231C0D16BA2F562C"
+			rewards: [
+				{
+					command: "/pelena reward {p} 3 Квест: Сердце Пелены"
+					feedback_message: "Ведущему предложено: +3 Искры"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "3A9965477B5F86F8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "0F44F7ED1B622AC3"
+					stage: "pelena_finale"
+					team_stage: false
+					type: "gamestage"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1CE2E945F922F7C4"
+				"7E74DFB34BCEEE00"
+				"6CDC8EB613C6C878"
+				"18A2985C2E167581"
+				"54B2B078439D1765"
+				"231C0D16BA2F562C"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "40E1F23FB9D36F55"
+			min_required_dependencies: 4
+			rewards: [
+				{
+					command: "/pelena reward {p} 3 Квест: Конец Пелены"
+					feedback_message: "Ведущему предложено: +3 Искры"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "49B7C28689CEDE65"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "784B4CF2398D9D54"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+	]
+}
