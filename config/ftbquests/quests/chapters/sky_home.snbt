@@ -257,6 +257,24 @@
 				"68EC712451FB9FC5"
 			]
 			icon: {
+				id: "create:schematic"
+			}
+			id: "14F5E9191530205F"
+			optional: true
+			tasks: [
+				{
+					id: "204AE07A5DFA63FB"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"68EC712451FB9FC5"
+			]
+			icon: {
 				id: "aeronautics:wooden_propeller"
 			}
 			id: "637D242C34991F51"

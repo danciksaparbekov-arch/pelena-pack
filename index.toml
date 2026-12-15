@@ -6,23 +6,23 @@ hash = "6ab1648fe9b2dfb89c086a7e38227700ad63be15bbd2ae055ba326b629126a39"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/epoch1.snbt"
-hash = "aecfcebfc04396f43a416759841fa19fa82b567224d5c4dbbe967b622cf68064"
+hash = "498ede469fb5a302623b3b66d1f24ccf6e8d1ab4d9d06783093d6d71851aac7b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/epoch2.snbt"
-hash = "193a7fe0bb61f5c97420de76f85712518cfbaad1a103cbc0435b3c4d0a24f219"
+hash = "83058ff97b3e6b780985ff94aab8d9de57dce0b8a2483a7ad0aa113ce7aa0904"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/epoch3.snbt"
-hash = "19ac9a4db8dd3cbd238d86a5d4d38cacc9d8325db26b33951da6b8d00f4b9eb2"
+hash = "57397dd8aa3c58c6d69e36b8def8af70d96c70cef6c4ca399670309fb273f319"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/epoch4.snbt"
-hash = "732d6efaa8732dfa7f148cef94a251e80ccbe15df93df8ca942443d6d93798fb"
+hash = "a6a513b415c1cbaf653c3ecc1dbd0457502fb10690587cc2bd3d4d6c2f28fb55"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/epoch5.snbt"
-hash = "85c350c197214935876da674d4e1fe4fe75d96afbf41aee862c9fa1143261ba1"
+hash = "4bd739d419e2d0f42c9c53988ec569b473f0326bc5bf4952b2611f17d788ecb7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/first_breath.snbt"
@@ -50,7 +50,7 @@ hash = "9c254a7876db9cd16683884e8ad5241bcde0836653a0810536754c29ea0ac37a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/sky_home.snbt"
-hash = "e485f67121277a2e177a3651e00dea6df6fb2c8840d428665e0b41580a0fc643"
+hash = "e88938b0c93bfa3fe9cf71f66826f48878255282f0bc2827eeda5ee2b64667d3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/sorties.snbt"
@@ -62,7 +62,7 @@ hash = "45acd81ba7b8bd07f147fa60cebadbfd6f41c20565c5d9956365a5b84a09b6c4"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "f186eb4a50a3f673332e9f4e524ba18397a1c9b4b6fd961df86a07c23a4b3821"
+hash = "78a0f215133bdc6da7bfeb8da014d686ed094a194a7ebd04e38b4c1779e5da41"
 
 [[files]]
 file = "config/hbm.cfg"
@@ -738,7 +738,7 @@ metafile = true
 
 [[files]]
 file = "mods/particle-rain.pw.toml"
-hash = "8f4cccba21319ee6a63a632884e3aac0970be1a157fdcd811165a9072311d11f"
+hash = "60c4900dc15b5093e3b4e81f2d0f7d9f1da0efe4bbee58d8bf59f4209549975d"
 metafile = true
 
 [[files]]
@@ -747,8 +747,8 @@ hash = "701288f5e7c2dae9f7b3b0e6b4e67f913d777f8f195c8d0d81d05f5f0298f61d"
 metafile = true
 
 [[files]]
-file = "mods/pelena-0.10.3.pw.toml"
-hash = "a0670d610610a266bcc94788d8e9b4a6e5b6d6bbbac7ff229bcd4f8c10410c7d"
+file = "mods/pelena-0.11.1.pw.toml"
+hash = "d5875150ee5227327bb7682495528dcbf5f8f047ec3146a2b30f5a5da2f04fc8"
 metafile = true
 
 [[files]]
@@ -762,13 +762,13 @@ hash = "50038172b47dcba5a13d6ccd8977f09d2fac6dbd20d81b7497df63d410a77735"
 metafile = true
 
 [[files]]
-file = "mods/pelena_city-0.1.2.pw.toml"
-hash = "0fd300d122228821a5001cd90b5df9df7fd20239d112be9807fec473e7aea4ab"
+file = "mods/pelena_city-0.2.0.pw.toml"
+hash = "e679a9bd8ee55a4dcff1f9ab093e8e0e9a122b26574425129e4daf4ca5011e35"
 metafile = true
 
 [[files]]
-file = "mods/pelena_citygen-0.1.3.pw.toml"
-hash = "fc8f5ba9f0d18af07393b67183332af255d1c855d4dfd232a800e249abff2681"
+file = "mods/pelena_citygen-0.1.4.pw.toml"
+hash = "77374b62ce22e44a04b048d7af53f3feb966ab542d3c48e9c43a2677450a7976"
 metafile = true
 
 [[files]]
@@ -1174,6 +1174,10 @@ preserve = true
 [[files]]
 file = "pelena-update.bat"
 hash = "5672019c5ce6590de49a28fc840d191aca5c4f15b9ffc21ce4cc04bf422c5c32"
+
+[[files]]
+file = "schematics/pelena_starter_ship.nbt"
+hash = "dbe0364874dde2d909a8a17b09c632e965bcfa628fa257dc0a19508676daf1c1"
 
 [[files]]
 file = "tacz/tg2_techguns.pw.toml"
