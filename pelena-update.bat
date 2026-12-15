@@ -969,6 +969,12 @@ exit /b 0
 :main
 setlocal
 if "%~1"=="--run" (cd /d "%~2") else cd /d "%~dp0"
+rem Remove known-broken jars that are not part of the pack (packwiz never deletes files it did not install).
+rem CarryOnAeroCompat 1.1.1: its mixin fails on Carry On 2.2.6 and crashes the game on right-click of a block.
+for %%F in ("mods\CarryOnAeroCompat-*.jar") do (
+  echo [Pelena] Removing incompatible mod %%~nxF
+  del /f /q "%%~fF" >nul 2>nul
+)
 set "GH=danciksaparbekov-arch/pelena-pack"
 set "HOST_URL=http://26.56.210.17:8091/pack.toml"
 

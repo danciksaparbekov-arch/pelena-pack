@@ -747,8 +747,8 @@ hash = "701288f5e7c2dae9f7b3b0e6b4e67f913d777f8f195c8d0d81d05f5f0298f61d"
 metafile = true
 
 [[files]]
-file = "mods/pelena-0.13.0.pw.toml"
-hash = "b37ca1052df217bb111711a4d5f38f274072a15a4ad765447fedd799b1d32d48"
+file = "mods/pelena-0.15.0.pw.toml"
+hash = "c309af8975fc54e7b25790aae3f9e01e5ffdffd92f475abdebf333c6fa03d1e4"
 metafile = true
 
 [[files]]
@@ -1173,7 +1173,7 @@ preserve = true
 
 [[files]]
 file = "pelena-update.bat"
-hash = "5672019c5ce6590de49a28fc840d191aca5c4f15b9ffc21ce4cc04bf422c5c32"
+hash = "e326d04e612a62ebcd8d19f26ea0b343615d2b097cac946f6b8afbc5d1549ea1"
 
 [[files]]
 file = "schematics/pelena_starter_ship.nbt"
