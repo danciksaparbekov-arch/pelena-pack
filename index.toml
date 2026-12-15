@@ -747,8 +747,8 @@ hash = "701288f5e7c2dae9f7b3b0e6b4e67f913d777f8f195c8d0d81d05f5f0298f61d"
 metafile = true
 
 [[files]]
-file = "mods/pelena-0.11.1.pw.toml"
-hash = "d5875150ee5227327bb7682495528dcbf5f8f047ec3146a2b30f5a5da2f04fc8"
+file = "mods/pelena-0.13.0.pw.toml"
+hash = "b37ca1052df217bb111711a4d5f38f274072a15a4ad765447fedd799b1d32d48"
 metafile = true
 
 [[files]]
