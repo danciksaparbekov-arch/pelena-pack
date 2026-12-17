@@ -195,7 +195,7 @@
 			id: "231C0D16BA2F562C"
 			rewards: [
 				{
-					command: "/pelena reward {p} 3 Квест: Сердце Пелены"
+					command: "/pelena reward {p} 3 Квест: Рассвет над Пеленой"
 					feedback_message: "Ведущему предложено: +3 Искры"
 					icon: {
 						id: "minecraft:nether_star"

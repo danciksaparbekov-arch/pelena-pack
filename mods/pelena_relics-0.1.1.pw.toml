@@ -1,8 +1,0 @@
-name = "pelena_relics-0.1.1.jar"
-filename = "pelena_relics-0.1.1.jar"
-side = "both"
-
-[download]
-url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/c041eb88-pelena_relics-0.1.1.jar"
-hash-format = "sha512"
-hash = "c041eb8889ef40cc0ea09db5fc8b12f074bea230b72cafbbe13b53ff745969941d25a42581a0f941b5855660404f676c739604c9f31198c657d531f38ae53301"
