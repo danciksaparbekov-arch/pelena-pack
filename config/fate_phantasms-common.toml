@@ -1,0 +1,108 @@
+#Sword of Rupture, Ea (Enuma Elish) Settings
+[ea]
+	#Whether Enuma Elish destroys blocks along the rift path
+	damageBlocks = false
+	#Rift length in blocks (effective minimum 256)
+	# Default: 256
+	# Range: 16 ~ 256
+	riftLength = 256
+	#Damage dealt by the rift to entities
+	# Default: 1200
+	# Range: 1 ~ 100000
+	riftDamage = 1200
+	#Cooldown in ticks (0 by default)
+	# Default: 0
+	# Range: 0 ~ 12000
+	cooldownTicks = 0
+	#Phase 1 incantation duration in ticks (default 164 = 8.2s)
+	# Default: 164
+	# Range: 40 ~ 600
+	chantOneTicks = 164
+	#Phase 2 spin and raise duration in ticks (default 316 = 15.8s)
+	# Default: 316
+	# Range: 20 ~ 600
+	chantTwoTicks = 316
+	#Phase 3 release delay in ticks (default 46 = 2.3s)
+	# Default: 46
+	# Range: 20 ~ 160
+	chantThreeTicks = 46
+	#Spiral rift beam duration in ticks
+	# Default: 140
+	# Range: 40 ~ 360
+	beamTicks = 140
+	#Beam aftermath lingering duration in ticks
+	# Default: 76
+	# Range: 20 ~ 240
+	finishTicks = 76
+	#Beam and destruction radius in blocks
+	# Default: 6
+	# Range: 2 ~ 16
+	beamRadius = 6
+	#Whether Noble Phantasm damage pierces custom damage reductions and immunities from other mods
+	pierceModReductions = true
+	#Fallback direct health reduction when a non-player, non-Ender-Dragon entity resists pierced damage
+	forceTrueDamage = true
+	#Whether Noble Phantasm attacks ignore vanilla invulnerability frames (false by default)
+	ignoreInvulnerabilityFrames = false
+	#Grant creative-style flight while holding Sword of Rupture, Ea
+	flightWhileHoldingEa = true
+
+#Excalibur Settings
+[excalibur]
+	#Charge duration in ticks (default 234 = 11.7s)
+	# Default: 234
+	# Range: 20 ~ 1200
+	chargeTicks = 234
+	#Base beam damage against entities
+	# Default: 4500
+	# Range: 1 ~ 100000
+	damage = 4500
+	#Golden torrent beam duration in ticks (default 90 = 4.5s)
+	# Default: 90
+	# Range: 10 ~ 400
+	beamTicks = 90
+	#Post-beam impact aftermath duration in ticks (default 110 = 5.5s)
+	# Default: 110
+	# Range: 0 ~ 1200
+	aftermathTicks = 110
+	#Beam length in blocks (default 160)
+	# Default: 160
+	# Range: 16 ~ 320
+	beamLength = 160
+	#Beam half-width in blocks (default 13 = 26 wide)
+	# Default: 13
+	# Range: 1 ~ 40
+	beamHalfWidth = 13
+	#Beam half-height in blocks (default 9 = 18 tall)
+	# Default: 9
+	# Range: 1 ~ 24
+	beamHalfHeight = 9
+	#Cooldown in ticks (default 700 = 35s)
+	# Default: 700
+	# Range: 20 ~ 12000
+	cooldownTicks = 700
+	#Whether Excalibur vaporizes non-bedrock blocks along the beam
+	damageBlocks = false
+
+#Forever Distant Golden Sword (Richard I Remote Victory) Settings
+[remoteVictory]
+	#Charge duration in ticks (default 154)
+	# Default: 154
+	# Range: 20 ~ 1200
+	chargeTicks = 154
+	#Delay in ticks before beam release (default 100 = 5s)
+	# Default: 100
+	# Range: 20 ~ 600
+	fireDelayTicks = 100
+	#Cooldown in ticks (default 300 = 15s)
+	# Default: 300
+	# Range: 20 ~ 12000
+	cooldownTicks = 300
+	#Base durability cost when casting through a medium (default 150)
+	# Default: 150
+	# Range: 1 ~ 100000
+	durabilityCost = 150
+	#Base percentage chance for Records of King Arthur in vanilla chests (default 10)
+	# Default: 10
+	# Range: 0 ~ 100
+	lootPercent = 10

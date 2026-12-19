@@ -1,0 +1,3 @@
+["Config Soviet Era 2"]
+	#Can the player dismantle the devices with a right mouse click.
+	"Can? Boolean Value" = false

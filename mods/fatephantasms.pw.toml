@@ -1,0 +1,8 @@
+name = "FatePhantasms"
+filename = "FatePhantasms-neoforge-1.21.1-1.0.0-r440.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10318/567/FatePhantasms-neoforge-1.21.1-1.0.0-r440.jar"
+hash-format = "sha512"
+hash = "272dadad9e9677b7c1306cf78e3833304c70c03eef3f8f0a6043d338d3481ab8c7c52868e00ae575403f902b68d430fdc31ba4d980661aa09b4b1c574f0767b7"

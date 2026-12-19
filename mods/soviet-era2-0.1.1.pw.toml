@@ -1,0 +1,8 @@
+name = "soviet-era2-0.1.1.jar"
+filename = "soviet-era2-0.1.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/229cbebc-soviet-era2-0.1.1.jar"
+hash-format = "sha512"
+hash = "229cbebcd6e1e28060d77e497451a3d79f2f02391fb689dcf98555a987bb20cda9aebf874ea28d1a4ae8e4f5b749bbf96d53f51dc694655eaae901e23f0af6dd"

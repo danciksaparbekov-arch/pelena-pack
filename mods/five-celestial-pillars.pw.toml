@@ -1,0 +1,8 @@
+name = "Five Celestial Pillars"
+filename = "fivecelestialpillars-1.27.2-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10271/126/fivecelestialpillars-1.27.2-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "f75cc09ddcacb8476ab917d517345eb1ba37ac23ef38908436093924fda0b1f2f5c7f9cf5c898de9b7b6c426bc65bad4ea4b82fd2f9bebb86dce3ce00d2b9927"

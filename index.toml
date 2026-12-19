@@ -1,6 +1,14 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/ctov-common.toml"
+hash = "c1d165d3127909e6c38637cd52e7481d53b627162e3e282a175b26f4ab650e47"
+
+[[files]]
+file = "config/fate_phantasms-common.toml"
+hash = "6fe56fd4db2600c6b8d8cd1d49798063ed33efd63b1d24b6233bbe2a41fd48f7"
+
+[[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "6ab1648fe9b2dfb89c086a7e38227700ad63be15bbd2ae055ba326b629126a39"
 
@@ -73,6 +81,10 @@ file = "config/modernfix-mixins.properties"
 hash = "f3b7c8318c02f58bd3335ae6cb219707f28120b8e96b8400fa495f90b97db6bc"
 
 [[files]]
+file = "config/obscuria/aquamirae-early.json"
+hash = "95a6ce1a5c2bfdfc3c2842a171b34ddbbd69536c54521edce3086db3b4b4134c"
+
+[[files]]
 file = "config/psychedelicraft_client.json"
 hash = "9c43bb09c3d786e68af60125f5c956fcd307b29723f9c7adb4bf95dca642953c"
 preserve = true
@@ -98,8 +110,16 @@ file = "config/puffish_skills/config.json"
 hash = "b10ac2d89b8fe0d62095536d20ecfe14fb340a4bc6b035e078d3b8bd2b36fee0"
 
 [[files]]
+file = "config/soviet_era2_config.toml"
+hash = "0dd64cdad901c6c2fd8f24baa3a0d15bc9996d38a2c2a26e3c4cec9830103b68"
+
+[[files]]
 file = "config/walkers.json5"
 hash = "09dda11d70cc75629c41c1c982c966e7ce42a65c700be2e9ab8f35c281e314c7"
+
+[[files]]
+file = "defaultconfigs/tickinghours-server.toml"
+hash = "c6d7cdcc4725c3720e89028b15dc9fe1d824aeb300c695799d606a905c86f03c"
 
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"
@@ -118,7 +138,7 @@ metafile = true
 
 [[files]]
 file = "mods/ambientsounds.pw.toml"
-hash = "ef276f296e50b373ceea136babfc7692646de929d30d974048f273dc561f2cc0"
+hash = "4e814877bc00b521f4741aa250067324709611ed82c147ab16ee178185c068a2"
 metafile = true
 
 [[files]]
@@ -188,7 +208,7 @@ metafile = true
 
 [[files]]
 file = "mods/azurelib.pw.toml"
-hash = "cbe432b363b4e7b9e1d336ef91bb166ce7ad44c4322cc105a0c6d8577490746c"
+hash = "54e55b0d4fab5c1a169ec067d8f04ff1ad8a96fb22a8cc661b34ea0f243d4c71"
 metafile = true
 
 [[files]]
@@ -234,6 +254,11 @@ metafile = true
 [[files]]
 file = "mods/carry-on.pw.toml"
 hash = "452d180641a87f80a88f96438dbba1261117bcdf8c3b95d70414a1c5c5660b47"
+metafile = true
+
+[[files]]
+file = "mods/cataclysm-spellbooks.pw.toml"
+hash = "a728f2d53a5cdeb5e95e97e071608137da824da5fe0fb35e40febf59988463b9"
 metafile = true
 
 [[files]]
@@ -373,7 +398,7 @@ metafile = true
 
 [[files]]
 file = "mods/creativecore.pw.toml"
-hash = "7feecf73fdc0eac61db5056aca09923448a1c96c1c4ad55c8ec7a62947fb47e9"
+hash = "6f6a3456071b0d48851750e5ca0dee882807cfcbf082852fc20706e1f04b0f65"
 metafile = true
 
 [[files]]
@@ -472,6 +497,11 @@ hash = "51ea0cfc9c4f2f65c3f5021132544e6b3e4378d99db87ccb5a1926111765f0f3"
 metafile = true
 
 [[files]]
+file = "mods/fatephantasms.pw.toml"
+hash = "2e998461deb41af75f92f4aab56f30e7739e9817c3159d4ddce48bcc3a9e377c"
+metafile = true
+
+[[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "3810305094d0f64858f8886ab35b28d5497c645cabdb5de18e2a0d50f0c1f33d"
 metafile = true
@@ -479,6 +509,11 @@ metafile = true
 [[files]]
 file = "mods/figura.pw.toml"
 hash = "51fbc50b03da4ad79c4e25f333f9cd1c819050dc96de23989a9d1e2b8014cc05"
+metafile = true
+
+[[files]]
+file = "mods/five-celestial-pillars.pw.toml"
+hash = "509c4bfcc59510fbc5ac0f5cbf5dc01783e5eb05823ca65979c945bacaecb9dd"
 metafile = true
 
 [[files]]
@@ -559,6 +594,11 @@ metafile = true
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "7a36df975bad72f964d91b67eecfab357097289f42b7eb98beb6ab0368f929e3"
+metafile = true
+
+[[files]]
+file = "mods/immersive-armors.pw.toml"
+hash = "0aed376cb347f4c36814c5574d7ebbb88dc10ba5a4b056e3f952c243787cb8f2"
 metafile = true
 
 [[files]]
@@ -747,8 +787,8 @@ hash = "701288f5e7c2dae9f7b3b0e6b4e67f913d777f8f195c8d0d81d05f5f0298f61d"
 metafile = true
 
 [[files]]
-file = "mods/pelena-0.16.1.pw.toml"
-hash = "ac377746d7254d74ae4dcdd8cd58ae35c7c63f8ece0261f4a6a40a4172cfce41"
+file = "mods/pelena-0.20.1.pw.toml"
+hash = "03e50db50bf878cf435b6bde25c19625ad9fc8bb7dbc6b1b193277e4e141f53b"
 metafile = true
 
 [[files]]
@@ -759,6 +799,11 @@ metafile = true
 [[files]]
 file = "mods/pelena_arenagen-0.1.0.pw.toml"
 hash = "50038172b47dcba5a13d6ccd8977f09d2fac6dbd20d81b7497df63d410a77735"
+metafile = true
+
+[[files]]
+file = "mods/pelena_atlas-0.2.1.pw.toml"
+hash = "034c9debce2cc7125032c5ec279199ebc244763f49c1524f799884f1e55edee5"
 metafile = true
 
 [[files]]
@@ -792,6 +837,11 @@ hash = "76a0ca28d2cc346237a0977909a295f20c0f8bc0ce0119e1da3a7e31a5124830"
 metafile = true
 
 [[files]]
+file = "mods/pelena_gearlock-0.1.4.pw.toml"
+hash = "cc52ed48e776e74565ffd3a2b91a8c54b38a69b190be15271e2f37fed2750ec4"
+metafile = true
+
+[[files]]
 file = "mods/pelena_gunnery-0.1.3.pw.toml"
 hash = "cef6a6ed84ac202106e3f285107b3d97108b9bf8ed025a416e66df119c62920e"
 metafile = true
@@ -804,6 +854,16 @@ metafile = true
 [[files]]
 file = "mods/pelena_leviathan-0.2.3.pw.toml"
 hash = "9baac56bcda3a5fc4255b5ba23d356c9aceeb8c5e061cf3e7587b8a98146241d"
+metafile = true
+
+[[files]]
+file = "mods/pelena_mapgen-0.20.0.pw.toml"
+hash = "5bd393bf8a1a8aadeeaf4f39e6a9040d5d1438e7b54054b25081425b8482bf0a"
+metafile = true
+
+[[files]]
+file = "mods/pelena_menu-0.3.1.pw.toml"
+hash = "dc0b9429ca12ae8c0a6f1232b9b7b3ede18d82b295986f7949fe9f924b6ef4df"
 metafile = true
 
 [[files]]
@@ -973,17 +1033,22 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "bdf2fd25c0021195bf45c3bf7097e5e81e1e3d53a74c87920e610aec1c804eb2"
+hash = "ea8744724d54f667c4627c876c49436b8fae2adaf3f4a2e074de1a028fee1dc8"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "e1f3392a74a38210d6d8fbb0a6d029cbb7713a6279b4ce89717e16f6e42dbf2a"
+hash = "7a0e9c66fe28f1647c3baf6a0bb1a12f9f751a09be15237f7e36d1c8e3955c7e"
 metafile = true
 
 [[files]]
 file = "mods/sound-physics-remastered.pw.toml"
 hash = "7eaf179746648820cccde33004292661d12e1ff57f2cab0bd135eb0e7fe8d983"
+metafile = true
+
+[[files]]
+file = "mods/soviet-era2-0.1.1.pw.toml"
+hash = "0acb47b023bb13e70249603ef4a83fc611c9106db4b10cee3e24a2fa3d908f1b"
 metafile = true
 
 [[files]]
@@ -1033,7 +1098,7 @@ metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "7e2d5e85f7048319fb05ec889ab9fae545cd481ea4d2c4639ea219b4b8dc2e27"
+hash = "54d9d2c5f057237923481a47caa865436e5e3d7ffe4c334622dffda44f213a40"
 metafile = true
 
 [[files]]
@@ -1058,7 +1123,7 @@ metafile = true
 
 [[files]]
 file = "mods/the-awakening.pw.toml"
-hash = "84db7cf6250690c9c8f26bd0e68d4275d77eadf23c49b22cc520e3ebb0bf0740"
+hash = "36faa877b93227c31802fe47da3c51c2e73e8b4088a05d999b8483db48e7b682"
 metafile = true
 
 [[files]]
@@ -1119,6 +1184,11 @@ metafile = true
 [[files]]
 file = "mods/woodwalkers.pw.toml"
 hash = "8aead36fc37696e37b2c9df0878c31f5d42a1fd417470d8cd8dfea3a4dfc6dc9"
+metafile = true
+
+[[files]]
+file = "mods/worldedit.pw.toml"
+hash = "934b5d6c02b2efb1528393a44a18e81f0c7b043c65cc9aa3f1518a6eb3d602c5"
 metafile = true
 
 [[files]]

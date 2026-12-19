@@ -1,13 +1,13 @@
 name = "ambientsounds"
-filename = "AmbientSounds_NEOFORGE_v6.3.12_mc1.21.1.jar"
+filename = "AmbientSounds_NEOFORGE_v6.4.0_mc1.21.1.jar"
 side = "client"
 
 [download]
-url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/40f4b5e0-AmbientSounds_NEOFORGE_v6.3.12_mc1.21.1.jar"
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/875a9cf0-AmbientSounds_NEOFORGE_v6.4.0_mc1.21.1.jar"
 hash-format = "sha512"
-hash = "40f4b5e067bc3c5e9b0bcf74b7467a49c536c625ced1acf1ee1e7fa7cac9683aebb71a23c032658892ec848a3fa61d5b1c394b9ac0806147f34f532683d77ba6"
+hash = "875a9cf07b79ac73f64590a19f8b852f22ef76b0668cb34c821632f8cd798f96d90b8e02bd84cf50978e328a2cfd70a797279bdc785cfeece21a4bcaf2f8a696"
 
 [update]
 [update.modrinth]
 mod-id = "fM515JnW"
-version = "pqik1GuX"
+version = "GD4tf1mz"
