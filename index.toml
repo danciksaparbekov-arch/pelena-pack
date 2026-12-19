@@ -862,8 +862,8 @@ hash = "5bd393bf8a1a8aadeeaf4f39e6a9040d5d1438e7b54054b25081425b8482bf0a"
 metafile = true
 
 [[files]]
-file = "mods/pelena_menu-0.3.1.pw.toml"
-hash = "dc0b9429ca12ae8c0a6f1232b9b7b3ede18d82b295986f7949fe9f924b6ef4df"
+file = "mods/pelena_menu-0.3.2.pw.toml"
+hash = "b709477cdb4fb1561dd2e2793971139e64fbdbdfcd4cb29ea4ef88682da6157f"
 metafile = true
 
 [[files]]
