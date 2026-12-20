@@ -787,28 +787,33 @@ hash = "701288f5e7c2dae9f7b3b0e6b4e67f913d777f8f195c8d0d81d05f5f0298f61d"
 metafile = true
 
 [[files]]
-file = "mods/pelena-0.20.1.pw.toml"
-hash = "03e50db50bf878cf435b6bde25c19625ad9fc8bb7dbc6b1b193277e4e141f53b"
+file = "mods/pelena-0.20.6.pw.toml"
+hash = "acb119500a41e71834d60678ae56c36635f6971fce29952bb138efe6153ee1b5"
 metafile = true
 
 [[files]]
-file = "mods/pelena_arena-0.3.0.pw.toml"
-hash = "b7a680a9106d7dc48eabb35d759e337b4b3bbb9509bcd5f55c9cd0c8289c9b24"
+file = "mods/pelena_arena-0.3.1.pw.toml"
+hash = "f117e6a10c7c53b7cec800e212a6edb4950723892167d5fc22d60a4801fbc5b9"
 metafile = true
 
 [[files]]
-file = "mods/pelena_arenagen-0.1.0.pw.toml"
-hash = "50038172b47dcba5a13d6ccd8977f09d2fac6dbd20d81b7497df63d410a77735"
+file = "mods/pelena_arenagen-0.2.4.pw.toml"
+hash = "ce977df621f2275bb847e868f4099aa4c9346307c74ab02dd5572286c74da1ea"
 metafile = true
 
 [[files]]
-file = "mods/pelena_atlas-0.2.1.pw.toml"
-hash = "034c9debce2cc7125032c5ec279199ebc244763f49c1524f799884f1e55edee5"
+file = "mods/pelena_atlas-0.3.1.pw.toml"
+hash = "d4ebd8e300317989b89cd47d24bad87b125f6fafec3e0c2a3e215092101757eb"
 metafile = true
 
 [[files]]
-file = "mods/pelena_city-0.2.0.pw.toml"
-hash = "e679a9bd8ee55a4dcff1f9ab093e8e0e9a122b26574425129e4daf4ca5011e35"
+file = "mods/pelena_bosses-0.1.1.pw.toml"
+hash = "afeb7c89038232238c89b971a6f5bbc2c2e6d564b52ed3626aec7aec5f4b5e8f"
+metafile = true
+
+[[files]]
+file = "mods/pelena_city-0.2.2.pw.toml"
+hash = "85b208fbddbddac0f34a7bcf019d6a92faa28a252f8f2e159527667769a67dde"
 metafile = true
 
 [[files]]
@@ -822,8 +827,8 @@ hash = "aeb4cda47da9b2911288dc34d044f7198cb40fbb8cdbbdd51954245b55197753"
 metafile = true
 
 [[files]]
-file = "mods/pelena_events-0.1.1.pw.toml"
-hash = "7efdd851ac3ad748046831460fb5c8347ebaf6eceb3c72cd672fd502fd799cc4"
+file = "mods/pelena_events-0.1.2.pw.toml"
+hash = "3c425c98942d2d0515e83ca03365ee7a9f9fe4adc03077246feb3cd91acaad7e"
 metafile = true
 
 [[files]]
@@ -857,13 +862,13 @@ hash = "9baac56bcda3a5fc4255b5ba23d356c9aceeb8c5e061cf3e7587b8a98146241d"
 metafile = true
 
 [[files]]
-file = "mods/pelena_mapgen-0.20.0.pw.toml"
-hash = "5bd393bf8a1a8aadeeaf4f39e6a9040d5d1438e7b54054b25081425b8482bf0a"
+file = "mods/pelena_mapgen-0.21.5.pw.toml"
+hash = "49a3166aaac71861366e354369a0edc73d183c09400e78edd6e86cf226cfe1ec"
 metafile = true
 
 [[files]]
-file = "mods/pelena_menu-0.3.2.pw.toml"
-hash = "b709477cdb4fb1561dd2e2793971139e64fbdbdfcd4cb29ea4ef88682da6157f"
+file = "mods/pelena_menu-0.3.3.pw.toml"
+hash = "b15ade6f5d83a684ea4d1c4975881331420400d418d587e86d91c21f7f53529e"
 metafile = true
 
 [[files]]
@@ -1047,8 +1052,8 @@ hash = "7eaf179746648820cccde33004292661d12e1ff57f2cab0bd135eb0e7fe8d983"
 metafile = true
 
 [[files]]
-file = "mods/soviet-era2-0.1.1.pw.toml"
-hash = "0acb47b023bb13e70249603ef4a83fc611c9106db4b10cee3e24a2fa3d908f1b"
+file = "mods/soviet-era2-0.1.3.pw.toml"
+hash = "1b8936b7c3742f9ea3bdcda6d90f9522cea3816717c380e08266e26572c8921b"
 metafile = true
 
 [[files]]
