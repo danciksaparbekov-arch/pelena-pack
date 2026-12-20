@@ -1,8 +1,0 @@
-name = "pelena_arenagen-0.2.4.jar"
-filename = "pelena_arenagen-0.2.4.jar"
-side = "both"
-
-[download]
-url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/e361dac2-pelena_arenagen-0.2.4.jar"
-hash-format = "sha512"
-hash = "e361dac25ff1c1550dfb9602bde16c7b9b10f5e3cbe77826b1c8566e569b22db5ed4752e603afc632b202aa5898d6709750b73209b6638b3ccf98cea3ba27b4f"

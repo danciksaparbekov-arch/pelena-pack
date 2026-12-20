@@ -1,0 +1,8 @@
+name = "pelena_fogmagic-0.1.3.jar"
+filename = "pelena_fogmagic-0.1.3.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/03fc0f21-pelena_fogmagic-0.1.3.jar"
+hash-format = "sha512"
+hash = "03fc0f21f5013bac3c6e382c9443b2a3442a09375a61f624be8666cd4f71f6ba10b566aa053aa2e2866c9caeb522d1fc1f0753e497ab7174e42a94b1aa0eccbd"

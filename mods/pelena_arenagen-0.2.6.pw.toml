@@ -1,0 +1,8 @@
+name = "pelena_arenagen-0.2.6.jar"
+filename = "pelena_arenagen-0.2.6.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/6445931e-pelena_arenagen-0.2.6.jar"
+hash-format = "sha512"
+hash = "6445931ec074a0fe5896b0cf9973a520649abb633a9433b648735c0fa94a2bbeaa466a81c5a9bceed72f824df2b8fdaeca9155548f55b36bc8476d74e4fec228"

@@ -1,8 +1,0 @@
-name = "pelena_mapgen-0.21.5.jar"
-filename = "pelena_mapgen-0.21.5.jar"
-side = "both"
-
-[download]
-url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/bda042a2-pelena_mapgen-0.21.5.jar"
-hash-format = "sha512"
-hash = "bda042a262212bd02acb9c3f734424e72fc43356f2dafc20de679c31e7dccf5cd08750739af2d069e9e503ce58a6700f23113c6e8514f92f67bbb4fac701d465"
