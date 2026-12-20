@@ -887,8 +887,8 @@ hash = "65fd3decb109029e13a8319d7e69c7405df18f2a0c6873ffe6ea510a2254a1c0"
 metafile = true
 
 [[files]]
-file = "mods/pelena_wildbosses-0.2.0.pw.toml"
-hash = "63dffbf419e2b7edffd9449e78c64102b2bb5d04d2c9fe3602d02e6045a9fc1f"
+file = "mods/pelena_wildbosses-0.2.1.pw.toml"
+hash = "6b453f048ae1986b414963c2b8edda457e2898700694bc02ef3ec6685af57833"
 metafile = true
 
 [[files]]
