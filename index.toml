@@ -46,7 +46,7 @@ hash = "e5d75a3748485482c588f5f832617b0722b86c3c01e696ffa544c292e0fe88fc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/paths.snbt"
-hash = "0793c4fc2fb11e6b0793700469ebd9c7aa6400176639b365b4ec1f52a6236025"
+hash = "80ca38163eede4f977dfa39186e289c02608e256c40ee9f89e50066cf72f1c12"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/settlement.snbt"
@@ -70,7 +70,7 @@ hash = "45acd81ba7b8bd07f147fa60cebadbfd6f41c20565c5d9956365a5b84a09b6c4"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "8dcafcfdf8f16b346e5e33c832a6c94adfd7db667a2fb63439b5adce8f2136a5"
+hash = "eb51da75d829657598f1ad738ad163ad677a6ddd37c2f8be3febe280c6bfe4b1"
 
 [[files]]
 file = "config/hbm.cfg"
@@ -787,8 +787,8 @@ hash = "701288f5e7c2dae9f7b3b0e6b4e67f913d777f8f195c8d0d81d05f5f0298f61d"
 metafile = true
 
 [[files]]
-file = "mods/pelena-0.23.0.pw.toml"
-hash = "9523fb2323c9cc4526f14d12d0e7caa0e3dfc422db97491131f41e8b8d7ab307"
+file = "mods/pelena-0.24.3.pw.toml"
+hash = "5dd8233f4d4e9bb1967ea81286ed0153ec8c9def506aae4762e273e53bc732d4"
 metafile = true
 
 [[files]]
