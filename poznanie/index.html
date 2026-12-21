@@ -6,18 +6,18 @@
 <title>Познание — памятка ведущему</title>
 <meta name="claude:search" content="Памятка ведущему по новой системе прокачки «Познание» в майнкрафт-сборке «Пелена». Объясняет, как игроки сами открывают звёзды-способности через следы и загадки, и что ведущий делает в панели F7: выдаёт Искры, ставит Звёздный камень, засчитывает следы, задаёт свои условия. Тёмная звёздная страница с кадрами из игры.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Handjet:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#12102a;--bg2:#1b1840;--ink:#ecebf7;--dim:#b3aed3;--lil:#b9a7ff;--cy:#7fe0ff;--gold:#f2c14e;--line:#2f2a5c}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:20px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Pixelify Sans",Inter,sans-serif;line-height:1.08;margin:0 0 .5em}
-h1{font-size:clamp(34px,5.5vw,54px);font-weight:700}
-h2{font-size:clamp(26px,3.4vw,36px);font-weight:700}
-h3{font-size:21px;font-weight:500;color:var(--lil)}
+h1,h2,h3{font-family:Handjet,Inter,sans-serif;line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(40px,6.4vw,64px);font-weight:700}
+h2{font-size:clamp(30px,4vw,42px);font-weight:700}
+h3{font-size:24px;font-weight:500;color:var(--lil)}
 p{margin:0 0 1em;max-width:68ch}
-img{max-width:100%;display:block;border-radius:10px;border:1px solid var(--line)}
+img{max-width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--line)}
 .band{padding-block:clamp(28px,4vw,60px);padding-inline:max(5vw,16px)}
 .band:nth-of-type(even){background:var(--bg2)}
 .wrap{max-width:1180px;margin:0 auto}
@@ -30,7 +30,7 @@ img{max-width:100%;display:block;border-radius:10px;border:1px solid var(--line)
 .nav a:hover,.nav a:focus-visible{background:#ffffff12;outline:2px solid var(--cy)}
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:8px}
 .step{background:#ffffff0a;border:1px solid var(--line);border-radius:12px;padding:16px}
-.step b{display:block;font-family:"Pixelify Sans",Inter,sans-serif;font-size:22px;margin-bottom:4px}
+.step b{display:block;font-family:Handjet,Inter,sans-serif;font-size:26px;margin-bottom:4px}
 .step .who{display:inline-block;margin-top:8px;font-size:13.5px;padding:3px 10px;border-radius:999px;background:#7fe0ff22;color:var(--cy)}
 .step .who.h{background:#f2c14e26;color:var(--gold)}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
@@ -38,12 +38,42 @@ ul{margin:0 0 1em;padding-left:1.2em}
 li{margin:.25em 0}
 .k{color:var(--gold);font-weight:600}
 .btn{display:inline-block;font-size:14px;padding:1px 8px;border-radius:6px;background:#ffffff14;border:1px solid #ffffff2a;white-space:nowrap}
-.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:14px}
 .card{background:#ffffff0a;border:1px solid var(--line);border-radius:12px;padding:16px}
 .card h3{margin-bottom:.35em}
 .note{border-left:3px solid var(--gold);padding:10px 14px;background:#f2c14e12;border-radius:0 10px 10px 0;max-width:72ch}
 figure{margin:0}
 figcaption{color:var(--dim);font-size:14px;margin-top:8px}
+.con{border:1px solid var(--line);border-radius:12px;margin:10px 0;background:#ffffff06}
+.con[open]{border-color:var(--c)}
+.con summary{cursor:pointer;padding:14px 16px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;list-style:none}
+.con summary::-webkit-details-marker{display:none}
+.con summary::before{content:"▸";color:var(--c);font-size:18px}
+.con[open] summary::before{content:"▾"}
+.con summary:focus-visible{outline:2px solid var(--cy);border-radius:12px}
+.cn{font-family:Handjet,Inter,sans-serif;font-size:28px;font-weight:700;color:var(--c)}
+.cs{color:var(--ink)}
+.cc{color:var(--dim);font-size:14px;margin-left:auto}
+.cq{color:var(--dim);font-style:italic;margin:0 16px 6px}
+.cmap{display:block;width:100%;height:auto;max-height:560px;margin:0 auto 6px}
+.cmap .lb{font:600 17px Inter,sans-serif;fill:#ecebf7;text-anchor:middle;paint-order:stroke;stroke:#12102a;stroke-width:5px}
+.cmap .lb.h{fill:#b3aed3}
+.cmap .q{font:700 20px Inter,sans-serif;text-anchor:middle}
+.stars{list-style:none;padding:0 16px 16px;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:10px}
+.st{margin:0;padding:12px 14px;border-radius:10px;background:#ffffff0a;border:1px solid var(--line);font-size:15px}
+.st.hid{background:#00000026;border-style:dashed}
+.sh{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:baseline;margin-bottom:4px}
+.sn{font-weight:600;font-size:16px}
+.kd{font-size:12.5px;padding:1px 8px;border-radius:999px;background:#ffffff14;color:var(--dim)}
+.kd.k-a{background:#7fe0ff22;color:var(--cy)}.kd.k-u{background:#f2c14e26;color:var(--gold)}.kd.k-big{background:#b9a7ff26;color:var(--lil)}
+.pr{margin-left:auto;color:var(--gold);font-size:13.5px}
+.dim2{color:var(--dim);font-size:13.5px}
+.op{margin-top:8px;font-size:14px;color:var(--dim)}
+.op b{color:var(--ink);font-weight:600}
+.op ul{margin:4px 0 0}
+.rd{font-style:italic;color:var(--lil);margin-top:2px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--dim);font-size:14.5px;margin:6px 0 14px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
 @media(max-width:820px){.hero .wrap,.two{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
@@ -56,10 +86,10 @@ figcaption{color:var(--dim);font-size:14px;margin-top:8px}
    <p class="lead">Новая прокачка. У каждого игрока есть тело с 9 светящимися точками, и у каждой точки своё созвездие из способностей. Новые звёзды игроки открывают сами, просто играя. Но зажечь звезду можно только за <span class="k">Искру</span>, а Искры даёшь только ты.</p>
    <p class="dim">Окно открывается не клавишей, а у Звёздного камня. Камни ставишь ты. Умения в бою, как и раньше, на Alt+1…4.</p>
    <nav class="nav">
-    <a href="#how">Как устроено</a><a href="#players">Что игроки делают сами</a><a href="#host">Что делаешь ты</a><a href="#sparks">За что давать Искры</a><a href="#soon">Что будет дальше</a>
+    <a href="#how">Как устроено</a><a href="#players">Что игроки делают сами</a><a href="#host">Что делаешь ты</a><a href="#sparks">За что давать Искры</a><a href="#tree">Всё дерево</a><a href="#soon">Что будет дальше</a>
    </nav>
   </div>
-  <figure><img src="img/body.jpg" alt="Окно Познания: фигура игрока с 9 подписанными точками" width="1400" height="787"><figcaption>Так игрок видит себя у Звёздного камня. Под каждой точкой: сколько звёзд изучено и сколько ещё под «?».</figcaption></figure>
+  <figure><img src="img/body.jpg" alt="Окно Познания: фигура игрока с 9 подписанными точками" width="1400" height="769"><figcaption>Так игрок видит себя у Звёздного камня. Под каждой точкой: сколько звёзд изучено и сколько ещё под «?».</figcaption></figure>
  </div>
 </section>
 
@@ -95,7 +125,7 @@ figcaption{color:var(--dim);font-size:14px;margin-top:8px}
    <p class="dim">Следы у каждого свои. Если игрок разгадал загадку, звезда откроется только ему.</p>
   </div>
   <div>
-   <figure><img src="img/riddle.jpg" alt="Карточка неизвестной звезды с загадкой, следами 2 из 3 и полем ответа" width="1400" height="787" loading="lazy"><figcaption>Неизвестная звезда: загадка, найдено 2 следа из 3 и поле для ответа.</figcaption></figure>
+   <figure><img src="img/riddle.jpg" alt="Карточка неизвестной звезды с загадкой, следами 2 из 3 и полем ответа" width="1400" height="774" loading="lazy"><figcaption>Неизвестная звезда: загадка, найдено 2 следа из 3 и поле для ответа.</figcaption></figure>
    <figure style="margin-top:16px"><img src="img/toast.jpg" alt="Всплывашки в игре: Новое познание и След найден" width="1400" height="774" loading="lazy"><figcaption>Так игроку приходят новости прямо в игре. Здание на фоне — тестовый Планетарий, в 0.8.0 его не будет.</figcaption></figure>
   </div>
  </div>
@@ -130,7 +160,1451 @@ figcaption{color:var(--dim);font-size:14px;margin-top:8px}
     <li><b>Испытания от тебя:</b> ночь без брони, гонка, принести редкий предмет.</li>
    </ul>
   </div>
-  <figure><img src="img/const.jpg" alt="Созвездие Десница: изученные, осмысленные и неизвестные звёзды" width="1400" height="787" loading="lazy"><figcaption>Созвездие «Десница». Яркие звёзды изучены, звёзды в рамке осмыслены и ждут Искру, «?» ещё не раскрыты.</figcaption></figure>
+  <figure><img src="img/const.jpg" alt="Созвездие Десница: изученные, осмысленные и неизвестные звёзды" width="1400" height="774" loading="lazy"><figcaption>Созвездие «Десница». Яркие звёзды изучены, звёзды в рамке осмыслены и ждут Искру, «?» ещё не раскрыты.</figcaption></figure>
+ </div>
+</section>
+
+<section class="band" id="tree">
+ <div class="wrap">
+  <h2>Всё дерево: 134 звезды</h2>
+  <p>Здесь все 9 созвездий целиком: что даёт каждая звезда, сколько стоит и как открыть звёзды под «?». Нажми на созвездие, чтобы раскрыть. Изучить можно только звезду, соединённую линией с уже изученной. Путь начинается с центральной «Искры» (она в Сердце) и идёт к началу каждого созвездия, оно обведено золотым.</p>
+  <div class="legend"><span>● звезда, пассивный бонус</span><span>◆ умение, ставится на Alt+1…3, 4 уровня</span><span>◆ в кольце — ульта, Alt+4, 3 уровня</span><span>пунктир и «?» — скрыта в начале</span></div>
+  <p class="note"><b>Тут все секреты.</b> Ссылку на эту страницу игрокам лучше не давать. Ответов на загадки здесь нет, они видны только тебе в F7, если нажать на звезду. Числа у умений идут по уровням: «8/10/12/14» значит 1-й/2-й/3-й/4-й уровень.</p>
+<details class="con" style="--c:#c4b5fd">
+<summary><span class="cn">Венец</span> <span class="cs">Разум · макушка</span><span class="cc">18 звёзд · 7 умений · 10 видны, 8 под «?» · всё ≈ 43 Искр</span></summary>
+<p class="cq">«Что увидел однажды — того уже не развидеть.»</p>
+<svg class="cmap" viewBox="575 130 1140 780" role="img" aria-label="Карта созвездия Венец">
+<line x1="1175" y1="550" x2="1420" y2="585" stroke="#c4b5fd" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1175" y1="550" x2="1290" y2="395" stroke="#c4b5fd" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1175" y1="550" x2="1005" y2="570" stroke="#c4b5fd" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1175" y1="550" x2="1215" y2="755" stroke="#c4b5fd" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1420" y1="585" x2="1475" y2="750" stroke="#c4b5fd" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1290" y1="395" x2="1130" y2="215" stroke="#c4b5fd" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="905" y1="735" x2="1005" y2="570" stroke="#c4b5fd" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="905" y1="735" x2="760" y2="680" stroke="#c4b5fd" stroke-opacity=".55" stroke-width="3"/>
+<line x1="905" y1="735" x2="1085" y2="815" stroke="#c4b5fd" stroke-opacity=".55" stroke-width="3"/>
+<line x1="905" y1="735" x2="700" y2="830" stroke="#c4b5fd" stroke-opacity=".55" stroke-width="3"/>
+<line x1="1005" y1="570" x2="965" y2="385" stroke="#c4b5fd" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="965" y1="385" x2="1130" y2="215" stroke="#c4b5fd" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="965" y1="385" x2="785" y2="420" stroke="#c4b5fd" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1130" y1="215" x2="820" y2="200" stroke="#c4b5fd" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="820" y1="200" x2="690" y2="300" stroke="#c4b5fd" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1605" y1="820" x2="1475" y2="750" stroke="#c4b5fd" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="760" y1="680" x2="685" y2="545" stroke="#c4b5fd" stroke-opacity=".55" stroke-width="3"/>
+<line x1="760" y1="680" x2="700" y2="830" stroke="#c4b5fd" stroke-opacity=".55" stroke-width="3"/>
+<line x1="685" y1="545" x2="785" y2="420" stroke="#c4b5fd" stroke-opacity=".55" stroke-width="3"/>
+<line x1="785" y1="420" x2="690" y2="300" stroke="#c4b5fd" stroke-opacity=".55" stroke-width="3"/>
+<line x1="1085" y1="815" x2="1215" y2="755" stroke="#c4b5fd" stroke-opacity=".55" stroke-width="3"/>
+<line x1="1215" y1="755" x2="1345" y2="815" stroke="#c4b5fd" stroke-opacity=".55" stroke-width="3"/>
+<line x1="1345" y1="815" x2="1475" y2="750" stroke="#c4b5fd" stroke-opacity=".55" stroke-width="3"/>
+<g><title>Затишье — умение</title>
+<polygon points="1175,535 1190,550 1175,565 1160,550" fill="#1b1840" stroke="#c4b5fd" stroke-width="3"/>
+<text x="1175" y="557" class="q" fill="#c4b5fd">?</text>
+<text x="1175" y="589" class="lb h">Затишье</text></g>
+<g><title>Кокон — умение</title>
+<polygon points="1420,570 1435,585 1420,600 1405,585" fill="#1b1840" stroke="#c4b5fd" stroke-width="3"/>
+<text x="1420" y="592" class="q" fill="#c4b5fd">?</text>
+<text x="1420" y="624" class="lb h">Кокон</text></g>
+<g><title>Двойник — умение</title>
+<polygon points="1290,380 1305,395 1290,410 1275,395" fill="#1b1840" stroke="#c4b5fd" stroke-width="3"/>
+<text x="1290" y="402" class="q" fill="#c4b5fd">?</text>
+<text x="1290" y="434" class="lb h">Двойник</text></g>
+<g><title>Метка охотника — умение</title>
+<polygon points="905,720 920,735 905,750 890,735" fill="#c4b5fd" stroke="#c4b5fd" stroke-width="3"/>
+<text x="905" y="774" class="lb">Метка охотника</text></g>
+<g><title>Просвет — умение</title>
+<polygon points="1005,555 1020,570 1005,585 990,570" fill="#1b1840" stroke="#c4b5fd" stroke-width="3"/>
+<text x="1005" y="577" class="q" fill="#c4b5fd">?</text>
+<text x="1005" y="609" class="lb h">Просвет</text></g>
+<g><title>Безмолвие — умение</title>
+<polygon points="965,370 980,385 965,400 950,385" fill="#1b1840" stroke="#c4b5fd" stroke-width="3"/>
+<text x="965" y="392" class="q" fill="#c4b5fd">?</text>
+<text x="965" y="424" class="lb h">Безмолвие</text></g>
+<g><title>Остановка времени — ульта</title>
+<polygon points="1130,194 1151,215 1130,236 1109,215" fill="#1b1840" stroke="#c4b5fd" stroke-width="3"/>
+<circle cx="1130" cy="215" r="29" fill="none" stroke="#c4b5fd" stroke-width="2" stroke-opacity=".6"/>
+<text x="1130" y="222" class="q" fill="#c4b5fd">?</text>
+<text x="1130" y="260" class="lb h">Остановка времени</text></g>
+<g><title>Чародей — крупная звезда</title>
+<circle cx="820" cy="200" r="18" fill="#1b1840" stroke="#c4b5fd" stroke-width="3"/>
+<text x="820" y="207" class="q" fill="#c4b5fd">?</text>
+<text x="820" y="242" class="lb h">Чародей</text></g>
+<g><title>Хранитель тайн — крупная звезда</title>
+<circle cx="1605" cy="820" r="18" fill="#1b1840" stroke="#c4b5fd" stroke-width="3"/>
+<text x="1605" y="827" class="q" fill="#c4b5fd">?</text>
+<text x="1605" y="862" class="lb h">Хранитель тайн</text></g>
+<g><title>Глубокий колодец — звезда</title>
+<circle cx="760" cy="680" r="11" fill="#c4b5fd" stroke="#c4b5fd" stroke-width="3"/>
+<text x="760" y="715" class="lb">Глубокий колодец</text></g>
+<g><title>Ровное дыхание — звезда</title>
+<circle cx="685" cy="545" r="11" fill="#c4b5fd" stroke="#c4b5fd" stroke-width="3"/>
+<text x="685" y="580" class="lb">Ровное дыхание</text></g>
+<g><title>Сила слова — звезда</title>
+<circle cx="785" cy="420" r="11" fill="#c4b5fd" stroke="#c4b5fd" stroke-width="3"/>
+<text x="785" y="455" class="lb">Сила слова</text></g>
+<g><title>Быстрые жесты — звезда</title>
+<circle cx="690" cy="300" r="11" fill="#c4b5fd" stroke="#c4b5fd" stroke-width="3"/>
+<text x="690" y="335" class="lb">Быстрые жесты</text></g>
+<g><title>Источник — звезда</title>
+<circle cx="1085" cy="815" r="11" fill="#c4b5fd" stroke="#c4b5fd" stroke-width="3"/>
+<text x="1085" y="850" class="lb">Источник</text></g>
+<g><title>Ток источника — звезда</title>
+<circle cx="1215" cy="755" r="11" fill="#c4b5fd" stroke="#c4b5fd" stroke-width="3"/>
+<text x="1215" y="790" class="lb">Ток источника</text></g>
+<g><title>Резонанс — звезда</title>
+<circle cx="1345" cy="815" r="11" fill="#c4b5fd" stroke="#c4b5fd" stroke-width="3"/>
+<text x="1345" y="850" class="lb">Резонанс</text></g>
+<g><title>Чутьё на реликвии — звезда</title>
+<circle cx="1475" cy="750" r="11" fill="#c4b5fd" stroke="#c4b5fd" stroke-width="3"/>
+<text x="1475" y="785" class="lb">Чутьё на реликвии</text></g>
+<g><title>Первая искра — звезда</title>
+<circle cx="700" cy="830" r="11" fill="#c4b5fd" stroke="#c4b5fd" stroke-width="3"/>
+<circle cx="700" cy="830" r="18" fill="none" stroke="#f2c14e" stroke-width="3"/>
+<text x="700" y="865" class="lb">Первая искра</text></g>
+</svg>
+<ul class="stars"><li class="st">
+<div class="sh"><span class="sn">Быстрые жесты</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Заклинания из книг читаются на 3% быстрее.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Глубокий колодец</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">+15 маны для книг заклинаний.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Источник</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">+15 маны для заклинаний-конструкторов (Ars).</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Первая искра</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">+10 маны для книг заклинаний и для Ars Nouveau.</div>
+<div class="op">Начало созвездия: соединена с центральной «Искрой».</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Резонанс</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Заклинания Ars бьют чуть сильнее.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Ровное дыхание</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Мана книг копится на 5% быстрее.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Сила слова</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Заклинания из книг на 3% сильнее.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Ток источника</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Мана Ars копится быстрее.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Чутьё на реликвии</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">+0,5 удачи.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Метка охотника</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Метишь врага под прицелом (до 32 бл.) на 6/7/8/10 с: он получает на 10/15/20/25% больше урона от всех, а тебе и друзьям виден сквозь стены.<br><span class="dim2">Отметить главную цель перед общей атакой. Метка видна только своим. · Сила: 50/55/60/65 · перезарядка 16/15/14/12 с</span></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Хранитель тайн</span> <span class="kd k-big">крупная звезда</span><span class="pr">2 Искры</span></div>
+<div class="sw">+30 маны Ars и +0,5 удачи.</div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<ul><li>Осмыслить звёзд: 10</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Чародей</span> <span class="kd k-big">крупная звезда</span><span class="pr">2 Искры</span></div>
+<div class="sw">Заклинания из книг на 5% сильнее и быстрее перезаряжаются.</div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<ul><li>Прочитать 3 любые записки</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Безмолвие</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Руна безмолвия там, куда смотришь (до 20 бл.): враги в 4/4,5/5/5,5 бл. получают 2/3/4/5 урона и 2/2,5/3/4 с не могут применять умения Пелены и заклинания.<br><span class="dim2">Против игроков-магов и в PvP: прервать чужую ульту или лечение. Мобов только ранит. · Сила: 80/90/100/110 · перезарядка 20/18/16/14 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Что ломается, едва его назовёшь?»</div>
+<ul><li>Разгадать загадку</li><li>3 мин ночью в Городе</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Двойник</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Рядом встают 2/2/3/3 твоих двойника на 6/8/10/12 с: бегают вокруг, мобы бросаются на них. Двойник бьёт на 1/1,5/2/2,5 и гибнет от одного удара.<br><span class="dim2">Сбить погоню, увести толпу от раненого друга. Мобы рядом сразу переключаются на двойников. · Сила: 70/80/90/100 · перезарядка 20/18/16/14 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Посмотри на себя со стороны — только не в зеркало.»</div>
+<ul><li>Побывать: Озеро</li><li>Пережить бой с Матерью-слизью</li><li>У воды Озера в полнолуние</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Затишье</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Замри на 2 с (шаг сорвёт). Потом 8 с: следующий удар или выстрел ×1,6/1,8/2/2,2 и пробивает броню.<br><span class="dim2">Снайперу и дуэлянту: один выверенный удар. · Сила: 40/45/50/55 · перезарядка 16/14/12/10 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Перед бурей ветер стихает. Стань этим мигом.»</div>
+<ul><li>2 мин неподвижно на краю острова над пустотой</li><li>Попасть из лука дальше 40 бл.</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Кокон</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Туманный кристалл замуровывает существо под прицелом (до 14 бл.) на 1,5/2/2,5/3 с: не ходит, не бьёт, не получает урон. Кокон врага лопается от 6/8/10/12 урона.<br><span class="dim2">Спасти друга под ударами (мобы теряют его) или выключить врага. Боссов не замуровать. · Сила: 80/90/100/110 · перезарядка 20/18/16/14 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Внутри тихо. Снаружи — жало.»</div>
+<ul><li>Побывать: Луга</li><li>Пережить бой с Роем ос</li><li>Принести: соты ×3</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Просвет</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Сонар по туману: враги в 24/28/32/36 бл. видны тебе и друзьям рядом сквозь стены 6/7/8/9 с. С них слетают Дымка и невидимость, Дымка 3 с недоступна.<br><span class="dim2">Против Дымки и Двойника. В Пелене главная опасность — не видеть. · Сила: 40 · перезарядка 30/26/22/18 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Пелена прячет всё, кроме дыхания. Слушай, кто дышит за стеной.»</div>
+<ul><li>Побывать: Пещеры и шахта</li><li>60 с в полной темноте рядом с врагом</li><li>Найти записку «Шахтёрский слух»</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Остановка времени</span> <span class="kd k-u">ульта</span><span class="pr">2 Искры за уровень · 3 ур. · всего 6</span></div>
+<div class="sw">Останавливаешь время в сфере 6/8/10 бл. вокруг себя на 2/2,75/3,5 с: враги и снаряды внутри замирают, ты — нет. Боссы только замедляются.<br><span class="dim2">Ульта. Замершие не ходят и не бьют; стрелы висят в воздухе и летят дальше, когда время пойдёт. · Сила: 200/250/300 · перезарядка 120/100/80 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт 3 из 4 следов:</b>
+<div class="rd">Загадка: «В мёртвом городе стоят все часы. Кроме одних.»</div>
+<ul><li>Побывать: Город</li><li>Найти записку «Часовщик»</li><li>Пережить бой с Объектом 7</li><li>Принести: часы</li></ul></div>
+</li></ul>
+</details>
+<details class="con" style="--c:#7dd3fc">
+<summary><span class="cn">Дыхание</span> <span class="cs">Пелена · горло</span><span class="cc">15 звёзд · 5 умений · 9 видны, 6 под «?» · всё ≈ 35 Искр</span></summary>
+<p class="cq">«Пелена входит с каждым вдохом. Научись выдыхать её обратно.»</p>
+<svg class="cmap" viewBox="590 180 1045 735" role="img" aria-label="Карта созвездия Дыхание">
+<line x1="1130" y1="250" x2="1045" y2="495" stroke="#7dd3fc" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1130" y1="250" x2="725" y2="315" stroke="#7dd3fc" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1130" y1="250" x2="1360" y2="455" stroke="#7dd3fc" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="910" y1="640" x2="1045" y2="495" stroke="#7dd3fc" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="910" y1="640" x2="790" y2="700" stroke="#7dd3fc" stroke-opacity=".55" stroke-width="3"/>
+<line x1="910" y1="640" x2="1010" y2="830" stroke="#7dd3fc" stroke-opacity=".55" stroke-width="3"/>
+<line x1="910" y1="640" x2="700" y2="820" stroke="#7dd3fc" stroke-opacity=".55" stroke-width="3"/>
+<line x1="1210" y1="610" x2="1045" y2="495" stroke="#7dd3fc" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1210" y1="610" x2="1140" y2="775" stroke="#7dd3fc" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1210" y1="610" x2="1360" y2="455" stroke="#7dd3fc" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1045" y1="495" x2="800" y2="450" stroke="#7dd3fc" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="725" y1="315" x2="800" y2="450" stroke="#7dd3fc" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1525" y1="830" x2="1395" y2="770" stroke="#7dd3fc" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="790" y1="700" x2="715" y2="575" stroke="#7dd3fc" stroke-opacity=".55" stroke-width="3"/>
+<line x1="790" y1="700" x2="700" y2="820" stroke="#7dd3fc" stroke-opacity=".55" stroke-width="3"/>
+<line x1="715" y1="575" x2="800" y2="450" stroke="#7dd3fc" stroke-opacity=".55" stroke-width="3"/>
+<line x1="1010" y1="830" x2="1140" y2="775" stroke="#7dd3fc" stroke-opacity=".55" stroke-width="3"/>
+<line x1="1140" y1="775" x2="1270" y2="835" stroke="#7dd3fc" stroke-opacity=".55" stroke-width="3"/>
+<line x1="1270" y1="835" x2="1395" y2="770" stroke="#7dd3fc" stroke-opacity=".55" stroke-width="3"/>
+<line x1="1395" y1="770" x2="1360" y2="455" stroke="#7dd3fc" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<g><title>Маяк — ульта</title>
+<polygon points="1130,229 1151,250 1130,271 1109,250" fill="#1b1840" stroke="#7dd3fc" stroke-width="3"/>
+<circle cx="1130" cy="250" r="29" fill="none" stroke="#7dd3fc" stroke-width="2" stroke-opacity=".6"/>
+<text x="1130" y="257" class="q" fill="#7dd3fc">?</text>
+<text x="1130" y="295" class="lb h">Маяк</text></g>
+<g><title>Дыхание Пелены — умение</title>
+<polygon points="910,625 925,640 910,655 895,640" fill="#7dd3fc" stroke="#7dd3fc" stroke-width="3"/>
+<text x="910" y="679" class="lb">Дыхание Пелены</text></g>
+<g><title>Туманная стена — умение</title>
+<polygon points="1210,595 1225,610 1210,625 1195,610" fill="#1b1840" stroke="#7dd3fc" stroke-width="3"/>
+<text x="1210" y="617" class="q" fill="#7dd3fc">?</text>
+<text x="1210" y="649" class="lb h">Туманная стена</text></g>
+<g><title>Дымка — умение</title>
+<polygon points="1045,480 1060,495 1045,510 1030,495" fill="#1b1840" stroke="#7dd3fc" stroke-width="3"/>
+<text x="1045" y="502" class="q" fill="#7dd3fc">?</text>
+<text x="1045" y="534" class="lb h">Дымка</text></g>
+<g><title>Сквозь серую мглу — крупная звезда</title>
+<circle cx="725" cy="315" r="18" fill="#1b1840" stroke="#7dd3fc" stroke-width="3"/>
+<text x="725" y="322" class="q" fill="#7dd3fc">?</text>
+<text x="725" y="357" class="lb h">Сквозь серую мглу</text></g>
+<g><title>Ищущий — крупная звезда</title>
+<circle cx="1525" cy="830" r="18" fill="#1b1840" stroke="#7dd3fc" stroke-width="3"/>
+<text x="1525" y="837" class="q" fill="#7dd3fc">?</text>
+<text x="1525" y="872" class="lb h">Ищущий</text></g>
+<g><title>Глубокий вдох — звезда</title>
+<circle cx="790" cy="700" r="11" fill="#7dd3fc" stroke="#7dd3fc" stroke-width="3"/>
+<text x="790" y="735" class="lb">Глубокий вдох</text></g>
+<g><title>Огнеупорность — звезда</title>
+<circle cx="715" cy="575" r="11" fill="#7dd3fc" stroke="#7dd3fc" stroke-width="3"/>
+<text x="715" y="610" class="lb">Огнеупорность</text></g>
+<g><title>Устойчивость — звезда</title>
+<circle cx="800" cy="450" r="11" fill="#7dd3fc" stroke="#7dd3fc" stroke-width="3"/>
+<text x="800" y="485" class="lb">Устойчивость</text></g>
+<g><title>Чуйка — звезда</title>
+<circle cx="1010" cy="830" r="11" fill="#7dd3fc" stroke="#7dd3fc" stroke-width="3"/>
+<text x="1010" y="865" class="lb">Чуйка</text></g>
+<g><title>Твёрдо стоит — звезда</title>
+<circle cx="1140" cy="775" r="11" fill="#7dd3fc" stroke="#7dd3fc" stroke-width="3"/>
+<text x="1140" y="810" class="lb">Твёрдо стоит</text></g>
+<g><title>Тропы следопыта — звезда</title>
+<circle cx="1270" cy="835" r="11" fill="#7dd3fc" stroke="#7dd3fc" stroke-width="3"/>
+<text x="1270" y="870" class="lb">Тропы следопыта</text></g>
+<g><title>Нюх следопыта — звезда</title>
+<circle cx="1395" cy="770" r="11" fill="#7dd3fc" stroke="#7dd3fc" stroke-width="3"/>
+<text x="1395" y="805" class="lb">Нюх следопыта</text></g>
+<g><title>Дыхание сквозь серость — звезда</title>
+<circle cx="700" cy="820" r="11" fill="#7dd3fc" stroke="#7dd3fc" stroke-width="3"/>
+<circle cx="700" cy="820" r="18" fill="none" stroke="#f2c14e" stroke-width="3"/>
+<text x="700" y="855" class="lb">Дыхание сквозь серость</text></g>
+<g><title>Колесо — умение</title>
+<polygon points="1360,440 1375,455 1360,470 1345,455" fill="#1b1840" stroke="#7dd3fc" stroke-width="3"/>
+<text x="1360" y="462" class="q" fill="#7dd3fc">?</text>
+<text x="1360" y="494" class="lb h">Колесо</text></g>
+</svg>
+<ul class="stars"><li class="st">
+<div class="sh"><span class="sn">Глубокий вдох</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Под водой воздух тратится ещё медленнее.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Дыхание сквозь серость</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Под водой воздух тратится медленнее.</div>
+<div class="op">Начало созвездия: соединена с центральной «Искрой».</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Нюх следопыта</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Ещё +0,5 удачи.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Огнеупорность</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Горишь на 15% меньше времени.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Твёрдо стоит</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Взрывы отбрасывают на 10% слабее.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Тропы следопыта</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Меньше вязнешь в песке душ, паутине и снегу (+10%).</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Устойчивость</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Тебя отбрасывает на 5% слабее.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Чуйка</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Немного больше удачи в добыче (+0,5 удачи).</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Дыхание Пелены</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">3 с вдыхаешь туман вокруг: восстанавливаешь 4/6/8/10 HP и 30/40/50/60 Силы. В Пелене — втрое больше, и туман вокруг тебя на 15 с отступает.<br><span class="dim2">Передышка после боя. Сильнее всего — по пояс в Пелене. · Сила: 10 · перезарядка 30/27/24/21 с</span></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Ищущий</span> <span class="kd k-big">крупная звезда</span><span class="pr">2 Искры</span></div>
+<div class="sw">+1 удачи и +2% к скорости бега.</div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<ul><li>Побывать в разных местах: 5</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Сквозь серую мглу</span> <span class="kd k-big">крупная звезда</span><span class="pr">3 Искры</span></div>
+<div class="sw">+1 сердце, +1 брони и ещё медленнее тратится воздух.</div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<ul><li>Всего 5 мин в Пелене</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Дымка</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Растворяешься в дымке на 4/5/6/7 с: невидим, мобы теряют тебя. Первый удар из дымки +3/5/7/9 урона и снимает её.<br><span class="dim2">Уйти от погони или зайти со спины. Другое умение тоже снимает дымку. · Сила: 50 · перезарядка 24/20/16/12 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Туман не прячет тебя. Он делает тебя собой.»</div>
+<ul><li>30 с на 5 бл. ниже кромки Пелены</li><li>Пройти Болото ночью без урона (60 с)</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Колесо</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Колесо тумана катится вперёд на 12/14/16/18 бл.: враги на пути получают 3/4/5/6 урона и катятся вместе с ним.<br><span class="dim2">Вытолкать абордажников за борт или собрать мобов в кучу. · Сила: 70/80/90/100 · перезарядка 18/16/14/12 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Катится без колёс, давит без веса, а за ним — ни следа.»</div>
+<ul><li>Разгадать загадку</li><li>200 бл. вдоль кромки Пелены (±3 бл.)</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Туманная стена</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Стена плотного тумана длиной 5/7/9/11 бл. и высотой 3 бл. поперёк взгляда (в 4 бл. перед тобой) на 4/5/6/7 с: сквозь неё не пройти и не прострелить.<br><span class="dim2">Перекрыть коридор или мост, укрыться от стрелков. Мир не ломает: стена встаёт только в пустоте и сама исчезает. · Сила: 70/80/90/100 · перезарядка 22/20/18/16 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Пелена — не пол и не потолок. Это стена, что легла набок.»</div>
+<ul><li>60 с на самой кромке Пелены (±1 бл.)</li><li>Найти записку «Журнал смотрителя порта»</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Маяк</span> <span class="kd k-u">ульта</span><span class="pr">2 Искры за уровень · 3 ур. · всего 6</span></div>
+<div class="sw">Столб света в точке (до 20 бл.) на 10 с: туман в 8/10/12 бл. рассеивается, союзники в круге лечатся на 1/1,5/2 в секунду, враги в нём подсвечены сквозь стены.<br><span class="dim2">Ульта-ориентир: собрать своих у света и показать кораблям, куда идти. · Сила: 150/200/250 · перезарядка 90/80/70 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «В Пелене бывают дыры. Их пробивает свет.»</div>
+<ul><li>Ночью на маяке Порта</li><li>60 с на 12 бл. ниже кромки</li><li>Слово ведущего: за свет в Пелене</li></ul></div>
+</li></ul>
+</details>
+<details class="con" style="--c:#f5b8ff">
+<summary><span class="cn">Сердце</span> <span class="cs">Жизнь · грудь</span><span class="cc">12 звёзд · 6 умений · 6 видны, 6 под «?» · всё ≈ 32 Искр</span></summary>
+<p class="cq">«Сердце бьётся за двоих, если рядом друг.»</p>
+<svg class="cmap" viewBox="595 145 955 750" role="img" aria-label="Карта созвездия Сердце">
+<line x1="1140" y1="560" x2="1135" y2="365" stroke="#f5b8ff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1140" y1="560" x2="1295" y2="665" stroke="#f5b8ff" stroke-opacity=".55" stroke-width="3"/>
+<line x1="1140" y1="560" x2="995" y2="680" stroke="#f5b8ff" stroke-opacity=".55" stroke-width="3"/>
+<line x1="1240" y1="215" x2="1340" y2="395" stroke="#f5b8ff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1240" y1="215" x2="1135" y2="365" stroke="#f5b8ff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1340" y1="395" x2="1135" y2="365" stroke="#f5b8ff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1340" y1="395" x2="1440" y2="560" stroke="#f5b8ff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1135" y1="365" x2="875" y2="590" stroke="#f5b8ff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1300" y1="815" x2="1295" y2="665" stroke="#f5b8ff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1295" y1="665" x2="1440" y2="560" stroke="#f5b8ff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="705" y1="490" x2="735" y2="660" stroke="#f5b8ff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="995" y1="680" x2="860" y2="750" stroke="#f5b8ff" stroke-opacity=".55" stroke-width="3"/>
+<line x1="860" y1="750" x2="735" y2="660" stroke="#f5b8ff" stroke-opacity=".55" stroke-width="3"/>
+<line x1="860" y1="750" x2="875" y2="590" stroke="#f5b8ff" stroke-opacity=".55" stroke-width="3"/>
+<g><title>Искра — начало всего</title>
+<circle cx="1140" cy="560" r="22" fill="#f5b8ff" stroke="#f5b8ff" stroke-width="3"/>
+<circle cx="1140" cy="560" r="29" fill="none" stroke="#f2c14e" stroke-width="3"/>
+<text x="1140" y="606" class="lb">Искра</text></g>
+<g><title>Набат — ульта</title>
+<polygon points="1240,194 1261,215 1240,236 1219,215" fill="#1b1840" stroke="#f5b8ff" stroke-width="3"/>
+<circle cx="1240" cy="215" r="29" fill="none" stroke="#f5b8ff" stroke-width="2" stroke-opacity=".6"/>
+<text x="1240" y="222" class="q" fill="#f5b8ff">?</text>
+<text x="1240" y="260" class="lb h">Набат</text></g>
+<g><title>Узы — умение</title>
+<polygon points="1340,380 1355,395 1340,410 1325,395" fill="#1b1840" stroke="#f5b8ff" stroke-width="3"/>
+<text x="1340" y="402" class="q" fill="#f5b8ff">?</text>
+<text x="1340" y="434" class="lb h">Узы</text></g>
+<g><title>Лад — умение</title>
+<polygon points="1135,350 1150,365 1135,380 1120,365" fill="#1b1840" stroke="#f5b8ff" stroke-width="3"/>
+<text x="1135" y="372" class="q" fill="#f5b8ff">?</text>
+<text x="1135" y="404" class="lb h">Лад</text></g>
+<g><title>Капли — умение</title>
+<polygon points="1300,800 1315,815 1300,830 1285,815" fill="#1b1840" stroke="#f5b8ff" stroke-width="3"/>
+<text x="1300" y="822" class="q" fill="#f5b8ff">?</text>
+<text x="1300" y="854" class="lb h">Капли</text></g>
+<g><title>Волна жизни — умение</title>
+<polygon points="1295,650 1310,665 1295,680 1280,665" fill="#f5b8ff" stroke="#f5b8ff" stroke-width="3"/>
+<text x="1295" y="704" class="lb">Волна жизни</text></g>
+<g><title>Тотем — умение</title>
+<polygon points="1440,545 1455,560 1440,575 1425,560" fill="#1b1840" stroke="#f5b8ff" stroke-width="3"/>
+<text x="1440" y="567" class="q" fill="#f5b8ff">?</text>
+<text x="1440" y="599" class="lb h">Тотем</text></g>
+<g><title>Дитя тумана — крупная звезда</title>
+<circle cx="705" cy="490" r="18" fill="#1b1840" stroke="#f5b8ff" stroke-width="3"/>
+<text x="705" y="497" class="q" fill="#f5b8ff">?</text>
+<text x="705" y="532" class="lb h">Дитя тумана</text></g>
+<g><title>Крепкое сердце — звезда</title>
+<circle cx="995" cy="680" r="11" fill="#f5b8ff" stroke="#f5b8ff" stroke-width="3"/>
+<text x="995" y="715" class="lb">Крепкое сердце</text></g>
+<g><title>Закалка — звезда</title>
+<circle cx="860" cy="750" r="11" fill="#f5b8ff" stroke="#f5b8ff" stroke-width="3"/>
+<text x="860" y="785" class="lb">Закалка</text></g>
+<g><title>Второе дыхание — звезда</title>
+<circle cx="735" cy="660" r="11" fill="#f5b8ff" stroke="#f5b8ff" stroke-width="3"/>
+<text x="735" y="695" class="lb">Второе дыхание</text></g>
+<g><title>Шкура — звезда</title>
+<circle cx="875" cy="590" r="11" fill="#f5b8ff" stroke="#f5b8ff" stroke-width="3"/>
+<text x="875" y="625" class="lb">Шкура</text></g>
+</svg>
+<ul class="stars"><li class="st">
+<div class="sh"><span class="sn">Искра</span> <span class="kd k-r">начало всего</span><span class="pr">горит у всех с начала</span></div>
+<div class="sw">Начало всего Познания. Горит с самого начала и бесплатно. От Искры текут линии ко всем точкам тела.</div>
+<div class="op">Начало созвездия: соединена с центральной «Искрой».</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Второе дыхание</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Лечение действует на 5% сильнее.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Закалка</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">+0,5 к прочности брони (лучше держит сильные удары).</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Крепкое сердце</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">+1 сердце здоровья.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Шкура</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">+1 к броне.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Волна жизни</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Тёплая волна вперёд на 8 бл.: лечит тебя и союзников перед тобой на 4/6/8/10 HP.<br><span class="dim2">Союзники — все игроки, приручённые звери и жители колоний. · Сила: 70/85/100/115 · перезарядка 16/15/14/13 с</span></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Дитя тумана</span> <span class="kd k-big">крупная звезда</span><span class="pr">2 Искры</span></div>
+<div class="sw">+2 сердца здоровья.</div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<ul><li>Продержаться 30 с с 1 сердцем</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Капли</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Разбрасываешь вокруг 4 светлые капли на 15 с. Союзник (и ты сам) подбирает каплю: +3/4/5/6 здоровья.<br><span class="dim2">Лечение на бегу: брось капли туда, где будет бой. · Сила: 50/55/60/65 · перезарядка 18/16/14/12 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Озеро отдаёт по капле тому, кто пришёл без ведра.»</div>
+<ul><li>Побывать: Озеро</li><li>Проплыть 300 бл.</li><li>Принести: бутылочку воды</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Лад</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Аура в 8 бл. вокруг тебя на 8/10/12/14 с. Три лада: лечение 1/1,25/1,5/2 в секунду, скорость, сила. Нажми ещё раз — сменить лад.<br><span class="dim2">Бард отряда: лечение в обороне, скорость в погоне, сила в атаке. · Сила: 60/70/80/90 · перезарядка 24/22/20/18 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Три струны: одна лечит, вторая торопит, третья злит.»</div>
+<ul><li>Втроём у звучащего нотного блока</li><li>Слово ведущего: песня или тост</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Тотем</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Ставишь тотем там, куда смотришь (до 8 бл.) на 10/13/16/20 с: раз в секунду лечит союзников в 6 бл. на 1/1,5/2/2,5, раз в 1,5 с бьёт ближайшего врага в 10 бл. разрядом на 2/2,5/3/3,5.<br><span class="dim2">Держать точку: оборона ворот, привал после боя. Тотем не сломать. · Сила: 80/90/100/110 · перезарядка 26/24/22/20 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Дерево помнит тех, кто стоял под ним.»</div>
+<ul><li>Побывать: Лес</li><li>Пережить бой с Корневым гигантом</li><li>Принести: саженец</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Узы</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Нить к союзнику под прицелом (до 16 бл.) на 8/9/10/11 с: 30/40/50/60% урона по нему переходит на тебя, любое лечение одного даёт половину другому. Рвётся дальше 20 бл.<br><span class="dim2">Капитан прикрывает абордажника. Друзья — игроки, питомцы, жители. · Сила: 50/55/60/65 · перезарядка 20/18/16/14 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Нить рвётся, если тянуть в разные стороны.»</div>
+<ul><li>10 мин рядом (≤16 бл.) с одним игроком</li><li>Друг рядом упал ниже 2 сердец и выжил</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Набат</span> <span class="kd k-u">ульта</span><span class="pr">2 Искры за уровень · 3 ур. · всего 6</span></div>
+<div class="sw">Колокол над точкой (до 12 бл.) бьёт 3 раза в 8/9/10 бл.: лечит союзников на 4/6/8; снимает с них оковы, яд, огонь и Безмолвие, а врагов замедляет; потом 1,5/2/2,5 с союзники не получают урона, враги отброшены.<br><span class="dim2">Ульта обороны. Золотой круг видят все — собраться под колоколом. · Сила: 150/200/250 · перезарядка 100/85/70 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Колокол звонит не по тебе. Он зовёт тебя.»</div>
+<ul><li>Ударить в колокол в Городе</li><li>Бой с боссом, когда рядом 3+ своих</li></ul></div>
+</li></ul>
+</details>
+<details class="con" style="--c:#a5b4fc">
+<summary><span class="cn">Нутро</span> <span class="cs">Зверь · живот</span><span class="cc">9 звёзд · 5 умений · 4 видны, 5 под «?» · всё ≈ 26 Искр</span></summary>
+<p class="cq">«Зверь внутри не спит — он ждёт, когда позовёшь.»</p>
+<svg class="cmap" viewBox="610 250 750 630" role="img" aria-label="Карта созвездия Нутро">
+<line x1="1250" y1="495" x2="1110" y2="320" stroke="#a5b4fc" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1250" y1="495" x2="1085" y2="615" stroke="#a5b4fc" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1250" y1="495" x2="1245" y2="720" stroke="#a5b4fc" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1110" y1="320" x2="865" y2="425" stroke="#a5b4fc" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="865" y1="425" x2="760" y2="560" stroke="#a5b4fc" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="720" y1="800" x2="825" y2="690" stroke="#a5b4fc" stroke-opacity=".55" stroke-width="3"/>
+<line x1="720" y1="800" x2="965" y2="765" stroke="#a5b4fc" stroke-opacity=".55" stroke-width="3"/>
+<line x1="825" y1="690" x2="760" y2="560" stroke="#a5b4fc" stroke-opacity=".55" stroke-width="3"/>
+<line x1="825" y1="690" x2="965" y2="765" stroke="#a5b4fc" stroke-opacity=".55" stroke-width="3"/>
+<line x1="760" y1="560" x2="1085" y2="615" stroke="#a5b4fc" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="965" y1="765" x2="1085" y2="615" stroke="#a5b4fc" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1085" y1="615" x2="1245" y2="720" stroke="#a5b4fc" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<g><title>Облик медведя — умение</title>
+<polygon points="1250,480 1265,495 1250,510 1235,495" fill="#1b1840" stroke="#a5b4fc" stroke-width="3"/>
+<text x="1250" y="502" class="q" fill="#a5b4fc">?</text>
+<text x="1250" y="534" class="lb h">Облик медведя</text></g>
+<g><title>Облик ястреба — умение</title>
+<polygon points="1110,305 1125,320 1110,335 1095,320" fill="#1b1840" stroke="#a5b4fc" stroke-width="3"/>
+<text x="1110" y="327" class="q" fill="#a5b4fc">?</text>
+<text x="1110" y="359" class="lb h">Облик ястреба</text></g>
+<g><title>Призрак налёта — крупная звезда</title>
+<circle cx="865" cy="425" r="18" fill="#1b1840" stroke="#a5b4fc" stroke-width="3"/>
+<text x="865" y="432" class="q" fill="#a5b4fc">?</text>
+<text x="865" y="467" class="lb h">Призрак налёта</text></g>
+<g><title>Тихий шаг — звезда</title>
+<circle cx="720" cy="800" r="11" fill="#a5b4fc" stroke="#a5b4fc" stroke-width="3"/>
+<circle cx="720" cy="800" r="18" fill="none" stroke="#f2c14e" stroke-width="3"/>
+<text x="720" y="835" class="lb">Тихий шаг</text></g>
+<g><title>Быстрые ноги — звезда</title>
+<circle cx="825" cy="690" r="11" fill="#a5b4fc" stroke="#a5b4fc" stroke-width="3"/>
+<text x="825" y="725" class="lb">Быстрые ноги</text></g>
+<g><title>Увёртливость — звезда</title>
+<circle cx="760" cy="560" r="11" fill="#a5b4fc" stroke="#a5b4fc" stroke-width="3"/>
+<text x="760" y="595" class="lb">Увёртливость</text></g>
+<g><title>Оружие тумана — умение</title>
+<polygon points="965,750 980,765 965,780 950,765" fill="#a5b4fc" stroke="#a5b4fc" stroke-width="3"/>
+<text x="965" y="804" class="lb">Оружие тумана</text></g>
+<g><title>Призыв — умение</title>
+<polygon points="1085,600 1100,615 1085,630 1070,615" fill="#1b1840" stroke="#a5b4fc" stroke-width="3"/>
+<text x="1085" y="622" class="q" fill="#a5b4fc">?</text>
+<text x="1085" y="654" class="lb h">Призыв</text></g>
+<g><title>Облик волка — умение</title>
+<polygon points="1245,705 1260,720 1245,735 1230,720" fill="#1b1840" stroke="#a5b4fc" stroke-width="3"/>
+<text x="1245" y="727" class="q" fill="#a5b4fc">?</text>
+<text x="1245" y="759" class="lb h">Облик волка</text></g>
+</svg>
+<ul class="stars"><li class="st">
+<div class="sh"><span class="sn">Быстрые ноги</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">+2% к скорости бега.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Тихий шаг</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Крадёшься быстрее.</div>
+<div class="op">Начало созвездия: соединена с центральной «Искрой».</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Увёртливость</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">2% шанс полностью увернуться от удара.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Оружие тумана</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Нажатие меняет оружие: Клинки (удар +1/1,5/2/2,5, бьёшь на 30% чаще) → Коса (40/50/60/70% урона удара задевает врагов перед тобой, бьёшь на 15% реже) → Иглы (стрелы и пули +15/20/25/30%, удар и выстрел замедляют на 1,5 с).<br><span class="dim2">Стойка держится до смерти или выхода. Над гнездом подписано, какое оружие сейчас. · Сила: 20 · перезарядка 3/2,5/2/1,5 с</span></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Призрак налёта</span> <span class="kd k-big">крупная звезда</span><span class="pr">3 Искры</span></div>
+<div class="sw">+3% к увороту, +3% к бегу и крадёшься ещё быстрее.</div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<ul><li>Красться 300 бл.</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Облик волка</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Становишься волком на 20/30/40/50 с: быстрее на 25/30/35/40%, удар +2/2,5/3/3,5. Остальные гнёзда — Хватка (бросок и укус) и Вой (скорость своим). Нажми ещё раз — вернуться.<br><span class="dim2">Погоня и охота стаей. Облик спадает при смерти, выходе и смене мира. · Сила: 50/55/60/65 · перезарядка 30/27/24/20 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Стая не спрашивает имени — только запах.»</div>
+<ul><li>Побывать: Зимний лес</li><li>Пережить бой с Вожаком стаи</li><li>Приручить волка</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Облик медведя</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Становишься медведем на 20/30/40/50 с: +8/10/12/14 здоровья, броня +4/5/6/7, тебя трудно сдвинуть, но ты медленнее. Гнёзда — Взмах лапы и Рёв (мобы бьют тебя, урон по тебе −30%). Ещё раз — вернуться.<br><span class="dim2">Танк абордажа: принять удар на себя. · Сила: 60/65/70/75 · перезарядка 36/32/28/24 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Спит всю зиму, просыпается голодным.»</div>
+<ul><li>Побывать: Зимний лес</li><li>Поспать в кровати на снегу</li><li>Принести: сырой рыбы ×8</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Облик ястреба</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Становишься ястребом на 20/30/40/50 с: летаешь, пока есть Сила (6/5/4/3 в секунду полёта), без урона от падения. Гнёзда — Пике (удар с высоты) и Взмах крыльев. Сел на палубу корабля — облик спадает.<br><span class="dim2">Разведка над туманом и удар сверху. Кончилась Сила — плавно падаешь. · Сила: 50/55/60/65 · перезарядка 40/36/32/28 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Чем выше гнездо, тем шире мир.»</div>
+<ul><li>Подняться выше 260 бл.</li><li>300 бл. над пустотой (корабль считается)</li><li>Принести: перо</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Призыв</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Зовёшь туманных волков (1/2/2/3) на 15/20/25/30 с: идут за тобой и бросаются на твоих врагов. Укус 3/3,5/4/4,5, здоровье 12/14/16/18.<br><span class="dim2">Лишние зубы в бою и приманка для мобов. Волки растворяются, если ты уйдёшь или погибнешь. · Сила: 90/100/110/120 · перезарядка 40/36/32/28 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Туман лает. Кто его кормит?»</div>
+<ul><li>60 с в Пелене ночью</li><li>Приручить 3 животных</li></ul></div>
+</li></ul>
+</details>
+<details class="con" style="--c:#93c5fd">
+<summary><span class="cn">Десница</span> <span class="cs">Удар · правая рука</span><span class="cc">20 звёзд · 9 умений · 10 видны, 10 под «?» · всё ≈ 55 Искр</span></summary>
+<p class="cq">«Рука, что бьёт первой, первой и учится.»</p>
+<svg class="cmap" viewBox="580 130 1120 780" role="img" aria-label="Карта созвездия Десница">
+<line x1="1390" y1="580" x2="1460" y2="740" stroke="#93c5fd" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1390" y1="580" x2="1170" y2="545" stroke="#93c5fd" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1390" y1="580" x2="1520" y2="430" stroke="#93c5fd" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1265" y1="385" x2="1265" y2="205" stroke="#93c5fd" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1265" y1="385" x2="1170" y2="545" stroke="#93c5fd" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1265" y1="385" x2="1520" y2="430" stroke="#93c5fd" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="965" y1="380" x2="1000" y2="570" stroke="#93c5fd" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="965" y1="380" x2="780" y2="415" stroke="#93c5fd" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="965" y1="380" x2="1020" y2="200" stroke="#93c5fd" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="900" y1="730" x2="1000" y2="570" stroke="#93c5fd" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="900" y1="730" x2="770" y2="670" stroke="#93c5fd" stroke-opacity=".55" stroke-width="3"/>
+<line x1="900" y1="730" x2="1080" y2="800" stroke="#93c5fd" stroke-opacity=".55" stroke-width="3"/>
+<line x1="900" y1="730" x2="700" y2="830" stroke="#93c5fd" stroke-opacity=".55" stroke-width="3"/>
+<line x1="1000" y1="570" x2="1170" y2="545" stroke="#93c5fd" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="800" y1="205" x2="690" y2="305" stroke="#93c5fd" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="800" y1="205" x2="1020" y2="200" stroke="#93c5fd" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1590" y1="810" x2="1460" y2="740" stroke="#93c5fd" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="770" y1="670" x2="690" y2="540" stroke="#93c5fd" stroke-opacity=".55" stroke-width="3"/>
+<line x1="770" y1="670" x2="700" y2="830" stroke="#93c5fd" stroke-opacity=".55" stroke-width="3"/>
+<line x1="690" y1="540" x2="780" y2="415" stroke="#93c5fd" stroke-opacity=".55" stroke-width="3"/>
+<line x1="780" y1="415" x2="690" y2="305" stroke="#93c5fd" stroke-opacity=".55" stroke-width="3"/>
+<line x1="1080" y1="800" x2="1205" y2="745" stroke="#93c5fd" stroke-opacity=".55" stroke-width="3"/>
+<line x1="1205" y1="745" x2="1330" y2="805" stroke="#93c5fd" stroke-opacity=".55" stroke-width="3"/>
+<line x1="1205" y1="745" x2="1170" y2="545" stroke="#93c5fd" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1330" y1="805" x2="1460" y2="740" stroke="#93c5fd" stroke-opacity=".55" stroke-width="3"/>
+<line x1="1265" y1="205" x2="1020" y2="200" stroke="#93c5fd" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<g><title>Прожектор — умение</title>
+<polygon points="1390,565 1405,580 1390,595 1375,580" fill="#1b1840" stroke="#93c5fd" stroke-width="3"/>
+<text x="1390" y="587" class="q" fill="#93c5fd">?</text>
+<text x="1390" y="619" class="lb h">Прожектор</text></g>
+<g><title>Хоровод клинков — умение</title>
+<polygon points="1265,370 1280,385 1265,400 1250,385" fill="#1b1840" stroke="#93c5fd" stroke-width="3"/>
+<text x="1265" y="392" class="q" fill="#93c5fd">?</text>
+<text x="1265" y="424" class="lb h">Хоровод клинков</text></g>
+<g><title>Кровавый договор — умение</title>
+<polygon points="965,365 980,380 965,395 950,380" fill="#1b1840" stroke="#93c5fd" stroke-width="3"/>
+<text x="965" y="387" class="q" fill="#93c5fd">?</text>
+<text x="965" y="419" class="lb h">Кровавый договор</text></g>
+<g><title>Грозовая нить — умение</title>
+<polygon points="900,715 915,730 900,745 885,730" fill="#93c5fd" stroke="#93c5fd" stroke-width="3"/>
+<text x="900" y="769" class="lb">Грозовая нить</text></g>
+<g><title>Прыжок-удар — умение</title>
+<polygon points="1000,555 1015,570 1000,585 985,570" fill="#1b1840" stroke="#93c5fd" stroke-width="3"/>
+<text x="1000" y="577" class="q" fill="#93c5fd">?</text>
+<text x="1000" y="609" class="lb h">Прыжок-удар</text></g>
+<g><title>Мясник — крупная звезда</title>
+<circle cx="800" cy="205" r="18" fill="#1b1840" stroke="#93c5fd" stroke-width="3"/>
+<text x="800" y="212" class="q" fill="#93c5fd">?</text>
+<text x="800" y="247" class="lb h">Мясник</text></g>
+<g><title>Охотник за головами — крупная звезда</title>
+<circle cx="1590" cy="810" r="18" fill="#1b1840" stroke="#93c5fd" stroke-width="3"/>
+<text x="1590" y="817" class="q" fill="#93c5fd">?</text>
+<text x="1590" y="852" class="lb h">Охотник за головами</text></g>
+<g><title>Острый край — звезда</title>
+<circle cx="770" cy="670" r="11" fill="#93c5fd" stroke="#93c5fd" stroke-width="3"/>
+<text x="770" y="705" class="lb">Острый край</text></g>
+<g><title>Быстрая рука — звезда</title>
+<circle cx="690" cy="540" r="11" fill="#93c5fd" stroke="#93c5fd" stroke-width="3"/>
+<text x="690" y="575" class="lb">Быстрая рука</text></g>
+<g><title>Точный удар — звезда</title>
+<circle cx="780" cy="415" r="11" fill="#93c5fd" stroke="#93c5fd" stroke-width="3"/>
+<text x="780" y="450" class="lb">Точный удар</text></g>
+<g><title>Тяжёлый удар — звезда</title>
+<circle cx="690" cy="305" r="11" fill="#93c5fd" stroke="#93c5fd" stroke-width="3"/>
+<text x="690" y="340" class="lb">Тяжёлый удар</text></g>
+<g><title>Твёрдый прицел — звезда</title>
+<circle cx="1080" cy="800" r="11" fill="#93c5fd" stroke="#93c5fd" stroke-width="3"/>
+<text x="1080" y="835" class="lb">Твёрдый прицел</text></g>
+<g><title>Пробой — звезда</title>
+<circle cx="1205" cy="745" r="11" fill="#93c5fd" stroke="#93c5fd" stroke-width="3"/>
+<text x="1205" y="780" class="lb">Пробой</text></g>
+<g><title>Кровопийца — звезда</title>
+<circle cx="1330" cy="805" r="11" fill="#93c5fd" stroke="#93c5fd" stroke-width="3"/>
+<text x="1330" y="840" class="lb">Кровопийца</text></g>
+<g><title>Меткость — звезда</title>
+<circle cx="1460" cy="740" r="11" fill="#93c5fd" stroke="#93c5fd" stroke-width="3"/>
+<text x="1460" y="775" class="lb">Меткость</text></g>
+<g><title>Вкус добычи — звезда</title>
+<circle cx="700" cy="830" r="11" fill="#93c5fd" stroke="#93c5fd" stroke-width="3"/>
+<circle cx="700" cy="830" r="18" fill="none" stroke="#f2c14e" stroke-width="3"/>
+<text x="700" y="865" class="lb">Вкус добычи</text></g>
+<g><title>Небесный камень — ульта</title>
+<polygon points="1265,184 1286,205 1265,226 1244,205" fill="#1b1840" stroke="#93c5fd" stroke-width="3"/>
+<circle cx="1265" cy="205" r="29" fill="none" stroke="#93c5fd" stroke-width="2" stroke-opacity=".6"/>
+<text x="1265" y="212" class="q" fill="#93c5fd">?</text>
+<text x="1265" y="250" class="lb h">Небесный камень</text></g>
+<g><title>Раж — ульта</title>
+<polygon points="1020,179 1041,200 1020,221 999,200" fill="#1b1840" stroke="#93c5fd" stroke-width="3"/>
+<circle cx="1020" cy="200" r="29" fill="none" stroke="#93c5fd" stroke-width="2" stroke-opacity=".6"/>
+<text x="1020" y="207" class="q" fill="#93c5fd">?</text>
+<text x="1020" y="245" class="lb h">Раж</text></g>
+<g><title>Обратный серп — умение</title>
+<polygon points="1170,530 1185,545 1170,560 1155,545" fill="#1b1840" stroke="#93c5fd" stroke-width="3"/>
+<text x="1170" y="552" class="q" fill="#93c5fd">?</text>
+<text x="1170" y="584" class="lb h">Обратный серп</text></g>
+<g><title>Приговор — ульта</title>
+<polygon points="1520,409 1541,430 1520,451 1499,430" fill="#1b1840" stroke="#93c5fd" stroke-width="3"/>
+<circle cx="1520" cy="430" r="29" fill="none" stroke="#93c5fd" stroke-width="2" stroke-opacity=".6"/>
+<text x="1520" y="437" class="q" fill="#93c5fd">?</text>
+<text x="1520" y="475" class="lb h">Приговор</text></g>
+</svg>
+<ul class="stars"><li class="st">
+<div class="sh"><span class="sn">Быстрая рука</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Бьёшь на 3% чаще.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Вкус добычи</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">+0,5 к урону в ближнем бою.</div>
+<div class="op">Начало созвездия: соединена с центральной «Искрой».</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Кровопийца</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">1% нанесённого урона лечит тебя.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Меткость</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Стрелы и снаряды бьют ещё на 3% сильнее.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Острый край</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">+0,5 к урону в ближнем бою.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Пробой</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Удары частично пробивают броню врага (+1).</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Твёрдый прицел</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Стрелы и снаряды бьют на 3% сильнее.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Точный удар</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">+2% шанс критического удара.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Тяжёлый удар</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Критический удар на 5% сильнее.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Грозовая нить</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Молния бьёт врага под прицелом (до 16 бл.) и перескакивает на соседних: всего 3/4/5/6 целей, урон 4/5,5/7/8,5, каждый прыжок −10%.<br><span class="dim2">Против толпы мобов. Нужна цель под прицелом — без неё Сила не тратится. · Сила: 80/95/110/125 · перезарядка 12/11/10/9 с</span></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Мясник</span> <span class="kd k-big">крупная звезда</span><span class="pr">2 Искры</span></div>
+<div class="sw">+1 к урону и удары частично пробивают броню.</div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<ul><li>100 врагов в ближнем бою</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Охотник за головами</span> <span class="kd k-big">крупная звезда</span><span class="pr">2 Искры</span></div>
+<div class="sw">+3% шанс крита и снаряды бьют на 5% сильнее.</div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<ul><li>5 попаданий дальше 40 бл.</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Кровавый договор</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Платишь 20/20/18/15% здоровья вместо Силы: следующие 3 удара (за 10 с) наносят +3/4/5/6 урона. Убить себя нельзя — останется хотя бы полсердца.<br><span class="dim2">Когда Силы нет, а добить надо. Работает и для стрел, и для пуль. · без Силы · перезарядка 16/14/12/10 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Чем платишь — тем и бьёшь.»</div>
+<ul><li>Победить 3 врагов, имея меньше 3 сердец</li><li>Найти записку «Долговая книга»</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Обратный серп</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Бросаешь серп на 12/14/16/18 бл.; он кружит и возвращается. 3/4/5/6 урона туда и обратно, на обратном пути тянет врагов к тебе. Нажми ещё раз — серп вернётся сразу.<br><span class="dim2">Бить линию врагов дважды. Возвращаясь, серп летит сквозь стены. · Сила: 50/55/60/65 · перезарядка 10/9/8/7 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Брошенное возвращается — если знаешь, куда бросал.»</div>
+<ul><li>Побывать: Каньоны</li><li>Разгадать загадку</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Прожектор</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">До 2/2,5/3/3,5 с держишь луч на 20 бл.: 2/2,5/3/3,5 урона каждые 0,5 с всем на линии, первое попадание ослепляет на 1 с и подсвечивает цель на 4 с. Луч поворачивается медленно, ты идёшь медленнее. Нажми ещё раз — погасить.<br><span class="dim2">Прожектор дирижабля: держать проход или выжечь стрелков. Стены луч не пробивает. · Сила: 80/95/110/125 · перезарядка 16/14/12/10 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Свет режет туман ровнее любого ножа.»</div>
+<ul><li>Пережить бой с Объектом 7</li><li>Поставить фонарь на 3 бл. ниже кромки</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Прыжок-удар</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Прыгаешь на врага или в точку под прицелом (до 10/12/14/16 бл.): при приземлении 4/5/6/7 урона и подброс всем врагам в 2,5/3/3,5/4 бл. Урона от падения нет.<br><span class="dim2">Ворваться в толпу или запрыгнуть на стену. Нужна цель или земля под прицелом. · Сила: 60/70/80/90 · перезарядка 14/13/12/11 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Сверху виднее, куда бить.»</div>
+<ul><li>Прыгнуть в воду с 25+ бл.</li><li>20 критических ударов</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Хоровод клинков</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Клинки (3/4/4/5 шт.) кружат вокруг тебя 6 с. Враг ближе 2 бл. получает удар на 3/3,5/4/5; каждый удар тратит один клинок.<br><span class="dim2">Ближний бой в толпе: клинки сами бьют тех, кто подошёл. · Сила: 60/70/80/90 · перезарядка 16/15/14/12 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Осы летают кругом. Повтори.»</div>
+<ul><li>Побывать: Луга</li><li>Пережить бой с Роем ос</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Небесный камень</span> <span class="kd k-u">ульта</span><span class="pr">2 Искры за уровень · 3 ур. · всего 6</span></div>
+<div class="sw">Через 1,5 с с неба падает камень туда, куда смотришь (до 30 бл.): 12/18/24 урона в 5/6/7 бл. (к краю вдвое меньше) и поджог.<br><span class="dim2">Ульта. Красный круг на земле видят все — от камня можно убежать. · Сила: 175/225/275 · перезарядка 100/85/70 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Камень падает дважды: раз — с неба, раз — в память. Где земля обуглена кругом, там и слушай.»</div>
+<ul><li>Побывать: Каньоны</li><li>Пережить бой с Колоссом</li><li>Разгадать загадку</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Приговор</span> <span class="kd k-u">ульта</span><span class="pr">2 Искры за уровень · 3 ур. · всего 6</span></div>
+<div class="sw">Удар по врагу рядом (до 4 бл., на ур. 3 — рывок до 8 бл.): если у него меньше 25/30/35% здоровья — казнь, иначе 8/10/12 урона. После казни перезарядка — 10 с.<br><span class="dim2">Ульта-добивание. Боссов не казнит; игроков — только если умения бьют игроков. · Сила: 125/150/175 · перезарядка 80/70/60 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «У каждого есть черта. Узнай, где она у великана.»</div>
+<ul><li>Последний удар любому боссу</li><li>Слово ведущего: за решающий удар</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Раж</span> <span class="kd k-u">ульта</span><span class="pr">2 Искры за уровень · 3 ур. · всего 6</span></div>
+<div class="sw">Боевой раж на 8/10/12 с: удары лечат на 20/30/40% урона, входящий урон −20/30/40%, скорость атаки +30/45/60%.<br><span class="dim2">Ульта ближнего боя. Лечит только обычный удар рукой или оружием. · Сила: 125/150/175 · перезарядка 80/70/60 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Вожак — тот, кто не отступил.»</div>
+<ul><li>Больше всех урона Вожаку стаи</li><li>50 врагов в ближнем бою</li></ul></div>
+</li></ul>
+</details>
+<details class="con" style="--c:#c99bff">
+<summary><span class="cn">Шуйца</span> <span class="cs">Хватка · левая рука</span><span class="cc">18 звёзд · 9 умений · 8 видны, 10 под «?» · всё ≈ 52 Искр</span></summary>
+<p class="cq">«Левая держит, пока правая бьёт.»</p>
+<svg class="cmap" viewBox="590 145 985 775" role="img" aria-label="Карта созвездия Шуйца">
+<line x1="1250" y1="375" x2="1455" y2="330" stroke="#c99bff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1250" y1="375" x2="1125" y2="515" stroke="#c99bff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1250" y1="375" x2="1085" y2="215" stroke="#c99bff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="925" y1="790" x2="700" y2="820" stroke="#c99bff" stroke-opacity=".55" stroke-width="3"/>
+<line x1="925" y1="790" x2="1010" y2="640" stroke="#c99bff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="925" y1="790" x2="1065" y2="840" stroke="#c99bff" stroke-opacity=".55" stroke-width="3"/>
+<line x1="765" y1="420" x2="700" y2="560" stroke="#c99bff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="765" y1="420" x2="955" y2="395" stroke="#c99bff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="700" y1="820" x2="780" y2="690" stroke="#c99bff" stroke-opacity=".55" stroke-width="3"/>
+<line x1="780" y1="690" x2="700" y2="560" stroke="#c99bff" stroke-opacity=".55" stroke-width="3"/>
+<line x1="780" y1="690" x2="865" y2="590" stroke="#c99bff" stroke-opacity=".55" stroke-width="3"/>
+<line x1="865" y1="590" x2="1010" y2="640" stroke="#c99bff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1265" y1="650" x2="1125" y2="515" stroke="#c99bff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1265" y1="650" x2="1395" y2="600" stroke="#c99bff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1265" y1="650" x2="1195" y2="780" stroke="#c99bff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1455" y1="330" x2="1395" y2="600" stroke="#c99bff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1125" y1="515" x2="1010" y2="640" stroke="#c99bff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1125" y1="515" x2="955" y2="395" stroke="#c99bff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1395" y1="600" x2="1465" y2="780" stroke="#c99bff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="955" y1="395" x2="1085" y2="215" stroke="#c99bff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1465" y1="780" x2="1325" y2="840" stroke="#c99bff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1065" y1="840" x2="1195" y2="780" stroke="#c99bff" stroke-opacity=".55" stroke-width="3"/>
+<line x1="1195" y1="780" x2="1325" y2="840" stroke="#c99bff" stroke-opacity=".55" stroke-width="3"/>
+<g><title>Порыв — умение</title>
+<polygon points="1250,360 1265,375 1250,390 1235,375" fill="#1b1840" stroke="#c99bff" stroke-width="3"/>
+<text x="1250" y="382" class="q" fill="#c99bff">?</text>
+<text x="1250" y="414" class="lb h">Порыв</text></g>
+<g><title>Багор — умение</title>
+<polygon points="925,775 940,790 925,805 910,790" fill="#c99bff" stroke="#c99bff" stroke-width="3"/>
+<text x="925" y="829" class="lb">Багор</text></g>
+<g><title>Страж ворот — крупная звезда</title>
+<circle cx="765" cy="420" r="18" fill="#1b1840" stroke="#c99bff" stroke-width="3"/>
+<text x="765" y="427" class="q" fill="#c99bff">?</text>
+<text x="765" y="462" class="lb h">Страж ворот</text></g>
+<g><title>Отпор — звезда</title>
+<circle cx="700" cy="820" r="11" fill="#c99bff" stroke="#c99bff" stroke-width="3"/>
+<circle cx="700" cy="820" r="18" fill="none" stroke="#f2c14e" stroke-width="3"/>
+<text x="700" y="855" class="lb">Отпор</text></g>
+<g><title>Широкий взмах — звезда</title>
+<circle cx="780" cy="690" r="11" fill="#c99bff" stroke="#c99bff" stroke-width="3"/>
+<text x="780" y="725" class="lb">Широкий взмах</text></g>
+<g><title>Длинное древко — звезда</title>
+<circle cx="700" cy="560" r="11" fill="#c99bff" stroke="#c99bff" stroke-width="3"/>
+<text x="700" y="595" class="lb">Длинное древко</text></g>
+<g><title>Стойкость — звезда</title>
+<circle cx="865" cy="590" r="11" fill="#c99bff" stroke="#c99bff" stroke-width="3"/>
+<text x="865" y="625" class="lb">Стойкость</text></g>
+<g><title>Вязкая топь — умение</title>
+<polygon points="1265,635 1280,650 1265,665 1250,650" fill="#1b1840" stroke="#c99bff" stroke-width="3"/>
+<text x="1265" y="657" class="q" fill="#c99bff">?</text>
+<text x="1265" y="689" class="lb h">Вязкая топь</text></g>
+<g><title>Загон — ульта</title>
+<polygon points="1455,309 1476,330 1455,351 1434,330" fill="#1b1840" stroke="#c99bff" stroke-width="3"/>
+<circle cx="1455" cy="330" r="29" fill="none" stroke="#c99bff" stroke-width="2" stroke-opacity=".6"/>
+<text x="1455" y="337" class="q" fill="#c99bff">?</text>
+<text x="1455" y="375" class="lb h">Загон</text></g>
+<g><title>Сковывание — умение</title>
+<polygon points="1125,500 1140,515 1125,530 1110,515" fill="#1b1840" stroke="#c99bff" stroke-width="3"/>
+<text x="1125" y="522" class="q" fill="#c99bff">?</text>
+<text x="1125" y="554" class="lb h">Сковывание</text></g>
+<g><title>Удар оземь — умение</title>
+<polygon points="1010,625 1025,640 1010,655 995,640" fill="#1b1840" stroke="#c99bff" stroke-width="3"/>
+<text x="1010" y="647" class="q" fill="#c99bff">?</text>
+<text x="1010" y="679" class="lb h">Удар оземь</text></g>
+<g><title>Росянка — умение</title>
+<polygon points="1395,585 1410,600 1395,615 1380,600" fill="#1b1840" stroke="#c99bff" stroke-width="3"/>
+<text x="1395" y="607" class="q" fill="#c99bff">?</text>
+<text x="1395" y="639" class="lb h">Росянка</text></g>
+<g><title>Тиски — умение</title>
+<polygon points="955,380 970,395 955,410 940,395" fill="#1b1840" stroke="#c99bff" stroke-width="3"/>
+<text x="955" y="402" class="q" fill="#c99bff">?</text>
+<text x="955" y="434" class="lb h">Тиски</text></g>
+<g><title>Воронка — ульта</title>
+<polygon points="1085,194 1106,215 1085,236 1064,215" fill="#1b1840" stroke="#c99bff" stroke-width="3"/>
+<circle cx="1085" cy="215" r="29" fill="none" stroke="#c99bff" stroke-width="2" stroke-opacity=".6"/>
+<text x="1085" y="222" class="q" fill="#c99bff">?</text>
+<text x="1085" y="260" class="lb h">Воронка</text></g>
+<g><title>Архимаг — крупная звезда</title>
+<circle cx="1465" cy="780" r="18" fill="#1b1840" stroke="#c99bff" stroke-width="3"/>
+<text x="1465" y="787" class="q" fill="#c99bff">?</text>
+<text x="1465" y="822" class="lb h">Архимаг</text></g>
+<g><title>Стихии — звезда</title>
+<circle cx="1065" cy="840" r="11" fill="#c99bff" stroke="#c99bff" stroke-width="3"/>
+<text x="1065" y="875" class="lb">Стихии</text></g>
+<g><title>Свет исцеления — звезда</title>
+<circle cx="1195" cy="780" r="11" fill="#c99bff" stroke="#c99bff" stroke-width="3"/>
+<text x="1195" y="815" class="lb">Свет исцеления</text></g>
+<g><title>Быстрая мысль — звезда</title>
+<circle cx="1325" cy="840" r="11" fill="#c99bff" stroke="#c99bff" stroke-width="3"/>
+<text x="1325" y="875" class="lb">Быстрая мысль</text></g>
+</svg>
+<ul class="stars"><li class="st">
+<div class="sh"><span class="sn">Быстрая мысль</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Заклинания жезлов и посохов читаются на 3% быстрее.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Длинное древко</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Достаёшь врагов и предметы на 0,25 блока дальше.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Отпор</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Твои удары сильнее отбрасывают врага.</div>
+<div class="op">Начало созвездия: соединена с центральной «Искрой».</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Свет исцеления</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Лечащие заклинания чуть сильнее.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Стихии</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Чуть сильнее магия огня, льда и тайная магия (жезлы и посохи).</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Стойкость</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">+1 сердце здоровья.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Широкий взмах</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Удар с размаха задевает соседей чуть сильнее.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Багор</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Бросает крюк на цепи на 14/17/20/23 бл. Первого, кого заденет, ранит на 3/5/7/9 и подтаскивает к тебе.<br><span class="dim2">Вытащить врага из-за спины союзников или спасти друга из толпы. · Сила: 60/65/70/75 · перезарядка 16/14/12/10 с</span></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Архимаг</span> <span class="kd k-big">крупная звезда</span><span class="pr">3 Искры</span></div>
+<div class="sw">+5% шанс магического крита, крит сильнее, вся магия жезлов сильнее.</div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<ul><li>100 заклинаний (книги, Ars, жезлы, умения)</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Страж ворот</span> <span class="kd k-big">крупная звезда</span><span class="pr">2 Искры</span></div>
+<div class="sw">+1 к урону и удары отбрасывают ещё сильнее.</div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<ul><li>Отбить волну у колонии</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Вязкая топь</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Топь радиусом 4/4,5/5/5,5 бл. там, куда смотришь (до 20 бл.): враги в ней медленнее на 30/40/50/60%, 5/6/7/8 с.<br><span class="dim2">Перекрыть проход или удержать бегущих. Тебя и друзей не замедляет. · Сила: 70/80/90/100 · перезарядка 18/17/16/15 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Ноги не врут: здесь не пройти.»</div>
+<ul><li>Побывать: Болото</li><li>100 бл. по болотной воде</li><li>Пережить бой с Водяным</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Порыв</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Порыв ветра конусом на 8 бл. перед тобой: врагов отбрасывает на 6/8/10/12 бл., об стену — 2/3/4/5 урона. Гасит летящие снаряды.<br><span class="dim2">Сдуть абордажников с палубы или отбить стрелы. Союзников и боссов не трогает. · Сила: 50/55/60/65 · перезарядка 14/12/10/8 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Ветер над пустотой не устаёт.»</div>
+<ul><li>60 с на краю острова в грозу</li><li>Принести: заряд ветра</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Росянка</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Сеешь 3 росянки в точке (до 16 бл.) на 30 с. Враг ближе 1,5 бл. — корни на 1/1,2/1,4/1,6 с и 2/3/4/5 урона. Твоё площадное умение рядом взрывает их сразу (3 бл.).<br><span class="dim2">Ловушки на подходах. Удар оземь, Топь или Набат по росянкам — взрыв. · Сила: 60/70/80/90 · перезарядка 18/16/14/12 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Цветок ест мух. Этот — побольше.»</div>
+<ul><li>Побывать: Болото</li><li>Принести: споровый цветок</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Сковывание</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Цепи приковывают врага под прицелом (до 18 бл.) к земле на 1,5/2/2,5/3 с: не ходит и не прыгает, но бить может. Урон 2/3/4/5.<br><span class="dim2">Удержать бегущего или лучника на месте. Боссов держит вдвое короче. · Сила: 60/70/80/90 · перезарядка 14/13/12/11 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Корни держат крепче цепей.»</div>
+<ul><li>Побывать: Лес</li><li>Пережить бой с Корневым гигантом</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Тиски</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">По бокам врага под прицелом (до 12 бл.) встают две плиты и через 0,4 с схлопываются: 4/5/6/7 урона и оглушение на 1/1,2/1,4/1,6 с. Кто успел отойти — увернулся.<br><span class="dim2">Наказать того, кто стоит на месте. Боссов только ранит. · Сила: 70/80/90/100 · перезарядка 16/14/12/10 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Две стены, одна щель. Успей.»</div>
+<ul><li>Побывать: Каньоны</li><li>Побывать: Пещеры и шахта</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Удар оземь</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Бьёт по земле: всех врагов в 3,5/4/4,5/5 бл. ранит на 3/4/5/6 и оглушает на 0,8/1,1/1,4/1,7 с (не ходят, не бьют).<br><span class="dim2">Когда окружили. Оглушённые не двигаются и не наносят урон. · Сила: 70/80/90/100 · перезарядка 14/13/12/11 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Земля отвечает тому, кто бьёт её первым.»</div>
+<ul><li>Упасть с 30+ бл. и выжить</li><li>Пережить бой с Корневым гигантом</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Воронка</span> <span class="kd k-u">ульта</span><span class="pr">2 Искры за уровень · 3 ур. · всего 6</span></div>
+<div class="sw">Воронка Пелены там, куда смотришь (до 20 бл.): затягивает врагов в 6/7/8 бл. к центру и держит 2,5/3/3,5 с, 2/3/4 урона в секунду.<br><span class="dim2">Ульта. Собрать всех в кучу — а потом Удар оземь или Небесный камень. · Сила: 150/200/250 · перезарядка 90/75/60 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Что тянет всё к себе и ничего не отдаёт?»</div>
+<ul><li>Разгадать загадку</li><li>Пережить бой с Водяным</li><li>30 с на краю острова над пустотой</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Загон</span> <span class="kd k-u">ульта</span><span class="pr">2 Искры за уровень · 3 ур. · всего 6</span></div>
+<div class="sw">Огромный клинок падает в точку (до 20 бл.) через 0,6 с: 6/9/12 урона и оглушение 1 с в 2 бл. Вокруг на 4/5/6 с встаёт кольцо в 7 бл.: враги не выйдут и не войдут, союзники проходят.<br><span class="dim2">Ульта. Запереть абордажную группу на палубе. Красный круг видят все. · Сила: 150/200/250 · перезарядка 90/80/70 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Кольцо держит и тех, кто внутри, и тех, кто снаружи.»</div>
+<ul><li>Победа на арене</li><li>10 животных в загоне</li></ul></div>
+</li></ul>
+</details>
+<details class="con" style="--c:#67e8f9">
+<summary><span class="cn">Стопы</span> <span class="cs">Путь · ноги</span><span class="cc">14 звёзд · 5 умений · 8 видны, 6 под «?» · всё ≈ 34 Искр</span></summary>
+<p class="cq">«Дорогу знают ноги, а не карта.»</p>
+<svg class="cmap" viewBox="590 220 1000 700" role="img" aria-label="Карта созвездия Стопы">
+<line x1="935" y1="800" x2="1065" y2="640" stroke="#67e8f9" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="935" y1="800" x2="700" y2="820" stroke="#67e8f9" stroke-opacity=".55" stroke-width="3"/>
+<line x1="935" y1="800" x2="1080" y2="840" stroke="#67e8f9" stroke-opacity=".55" stroke-width="3"/>
+<line x1="1065" y1="640" x2="885" y2="560" stroke="#67e8f9" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1065" y1="640" x2="1210" y2="520" stroke="#67e8f9" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1300" y1="290" x2="1480" y2="790" stroke="#67e8f9" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1300" y1="290" x2="1005" y2="395" stroke="#67e8f9" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1300" y1="290" x2="1210" y2="520" stroke="#67e8f9" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="785" y1="425" x2="720" y2="570" stroke="#67e8f9" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="785" y1="425" x2="1005" y2="395" stroke="#67e8f9" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1480" y1="790" x2="1340" y2="840" stroke="#67e8f9" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="700" y1="820" x2="800" y2="700" stroke="#67e8f9" stroke-opacity=".55" stroke-width="3"/>
+<line x1="800" y1="700" x2="720" y2="570" stroke="#67e8f9" stroke-opacity=".55" stroke-width="3"/>
+<line x1="800" y1="700" x2="885" y2="560" stroke="#67e8f9" stroke-opacity=".55" stroke-width="3"/>
+<line x1="1080" y1="840" x2="1210" y2="780" stroke="#67e8f9" stroke-opacity=".55" stroke-width="3"/>
+<line x1="1210" y1="780" x2="1340" y2="840" stroke="#67e8f9" stroke-opacity=".55" stroke-width="3"/>
+<line x1="1210" y1="780" x2="1210" y2="520" stroke="#67e8f9" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1005" y1="395" x2="1210" y2="520" stroke="#67e8f9" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<g><title>Туманный шаг — умение</title>
+<polygon points="935,785 950,800 935,815 920,800" fill="#67e8f9" stroke="#67e8f9" stroke-width="3"/>
+<text x="935" y="839" class="lb">Туманный шаг</text></g>
+<g><title>Рывок — умение</title>
+<polygon points="1065,625 1080,640 1065,655 1050,640" fill="#1b1840" stroke="#67e8f9" stroke-width="3"/>
+<text x="1065" y="647" class="q" fill="#67e8f9">?</text>
+<text x="1065" y="679" class="lb h">Рывок</text></g>
+<g><title>Десант — ульта</title>
+<polygon points="1300,269 1321,290 1300,311 1279,290" fill="#1b1840" stroke="#67e8f9" stroke-width="3"/>
+<circle cx="1300" cy="290" r="29" fill="none" stroke="#67e8f9" stroke-width="2" stroke-opacity=".6"/>
+<text x="1300" y="297" class="q" fill="#67e8f9">?</text>
+<text x="1300" y="335" class="lb h">Десант</text></g>
+<g><title>Корабельная походка — крупная звезда</title>
+<circle cx="785" cy="425" r="18" fill="#1b1840" stroke="#67e8f9" stroke-width="3"/>
+<text x="785" y="432" class="q" fill="#67e8f9">?</text>
+<text x="785" y="467" class="lb h">Корабельная походка</text></g>
+<g><title>Падающий лист — крупная звезда</title>
+<circle cx="1480" cy="790" r="18" fill="#1b1840" stroke="#67e8f9" stroke-width="3"/>
+<text x="1480" y="797" class="q" fill="#67e8f9">?</text>
+<text x="1480" y="832" class="lb h">Падающий лист</text></g>
+<g><title>Попутный ветер — звезда</title>
+<circle cx="700" cy="820" r="11" fill="#67e8f9" stroke="#67e8f9" stroke-width="3"/>
+<circle cx="700" cy="820" r="18" fill="none" stroke="#f2c14e" stroke-width="3"/>
+<text x="700" y="855" class="lb">Попутный ветер</text></g>
+<g><title>Прыгун — звезда</title>
+<circle cx="800" cy="700" r="11" fill="#67e8f9" stroke="#67e8f9" stroke-width="3"/>
+<text x="800" y="735" class="lb">Прыгун</text></g>
+<g><title>Быстрые ноги — звезда</title>
+<circle cx="720" cy="570" r="11" fill="#67e8f9" stroke="#67e8f9" stroke-width="3"/>
+<text x="720" y="605" class="lb">Быстрые ноги</text></g>
+<g><title>Пловец — звезда</title>
+<circle cx="885" cy="560" r="11" fill="#67e8f9" stroke="#67e8f9" stroke-width="3"/>
+<text x="885" y="595" class="lb">Пловец</text></g>
+<g><title>Мягкая посадка — звезда</title>
+<circle cx="1080" cy="840" r="11" fill="#67e8f9" stroke="#67e8f9" stroke-width="3"/>
+<text x="1080" y="875" class="lb">Мягкая посадка</text></g>
+<g><title>Крепкие колени — звезда</title>
+<circle cx="1210" cy="780" r="11" fill="#67e8f9" stroke="#67e8f9" stroke-width="3"/>
+<text x="1210" y="815" class="lb">Крепкие колени</text></g>
+<g><title>Лёгкость — звезда</title>
+<circle cx="1340" cy="840" r="11" fill="#67e8f9" stroke="#67e8f9" stroke-width="3"/>
+<text x="1340" y="875" class="lb">Лёгкость</text></g>
+<g><title>Откат — умение</title>
+<polygon points="1005,380 1020,395 1005,410 990,395" fill="#1b1840" stroke="#67e8f9" stroke-width="3"/>
+<text x="1005" y="402" class="q" fill="#67e8f9">?</text>
+<text x="1005" y="434" class="lb h">Откат</text></g>
+<g><title>Подмена — умение</title>
+<polygon points="1210,505 1225,520 1210,535 1195,520" fill="#1b1840" stroke="#67e8f9" stroke-width="3"/>
+<text x="1210" y="527" class="q" fill="#67e8f9">?</text>
+<text x="1210" y="559" class="lb h">Подмена</text></g>
+</svg>
+<ul class="stars"><li class="st">
+<div class="sh"><span class="sn">Быстрые ноги</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">+2% к скорости бега.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Крепкие колени</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">-10% урона от падения.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Лёгкость</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Падаешь чуть медленнее (-3% тяжести).</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Мягкая посадка</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Падение без урона с высоты на 1 блок больше.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Пловец</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">+10% к скорости плавания.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Попутный ветер</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">+2% к скорости бега.</div>
+<div class="op">Начало созвездия: соединена с центральной «Искрой».</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Прыгун</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Прыжок чуть выше (+5%).</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Туманный шаг</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Мгновенно переносит тебя на 8/10/12/14 бл. туда, куда смотришь. Сквозь стены нельзя.<br><span class="dim2">Короткий прыжок сквозь туман: уйти от удара или догнать. · Сила: 50/45/40/35 · перезарядка 12/10/8/6 с</span></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Корабельная походка</span> <span class="kd k-big">крупная звезда</span><span class="pr">2 Искры</span></div>
+<div class="sw">Сам шагаешь на блок вверх, без прыжка.</div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<ul><li>500 бл. по палубе корабля</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Падающий лист</span> <span class="kd k-big">крупная звезда</span><span class="pr">3 Искры</span></div>
+<div class="sw">Падение без урона ещё на 3 блока выше и -20% урона от падения.</div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<ul><li>Упасть в воду с 40+ бл.</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Откат</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Возвращает тебя туда, где ты был 3 с назад, и здоровье, что было тогда (если было больше). Снимает оглушение, оковы, замедление и безмолвие.<br><span class="dim2">Отменить неудачный прыжок или ловушку. Только в этом же мире; на корабле — к тому же месту на палубе. · Сила: 70/75/80/85 · перезарядка 30/26/22/18 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Вернись туда, где был три вдоха назад.»</div>
+<ul><li>После смерти дойти до места гибели за 3 мин</li><li>Найти записку «Часовщик»</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Подмена</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Меняешься местами с существом под прицелом (до 12/14/16/18 бл., нужна прямая видимость). Враг после подмены теряется на 0,5/0,7/0,9/1,1 с.<br><span class="dim2">Вытащить друга из окружения или бросить врага в свою топь. Боссов не сдвинуть. · Сила: 50/55/60/65 · перезарядка 14/12/10/8 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Встань на чужое место — поймёшь, каково ему.»</div>
+<ul><li>Побывать: Город</li><li>Найти записку «Двое у колодца»</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Рывок</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Рывок вперёд на 6/7/8/9 бл. Всех врагов на пути ранит на 3/4/5/6 и отбрасывает в стороны.<br><span class="dim2">Ворваться в бой или проскочить мимо. Урон от падения после рывка не идёт. · Сила: 40/45/50/55 · перезарядка 10/9/8/7 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Ноги быстрее мысли — если не думать.»</div>
+<ul><li>2000 бл. бегом</li><li>Побывать: Пустыня</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Десант</span> <span class="kd k-u">ульта</span><span class="pr">2 Искры за уровень · 3 ур. · всего 6</span></div>
+<div class="sw">Через 3/2,5/2 с переносишься к союзнику: Alt+4 — тот, на кого смотришь, или выбор из списка. Урон прерывает перенос. Только в этом же мире.<br><span class="dim2">Ульта. Прийти на помощь через полкарты. Сбитый перенос возвращает половину Силы. · Сила: 150/175/200 · перезарядка 120/100/80 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Своих не бросают, даже если между вами пустота.»</div>
+<ul><li>3 разные локации за вечер</li><li>Прийти на уже идущий бой с боссом</li><li>Побывать: Порт</li></ul></div>
+</li></ul>
+</details>
+<details class="con" style="--c:#a7f3d0">
+<summary><span class="cn">Хребет</span> <span class="cs">Опора · поясница</span><span class="cc">16 звёзд · 6 умений · 9 видны, 7 под «?» · всё ≈ 39 Искр</span></summary>
+<p class="cq">«Стена стоит, пока стоит тот, кто за ней.»</p>
+<svg class="cmap" viewBox="555 220 1010 690" role="img" aria-label="Карта созвездия Хребет">
+<line x1="1150" y1="625" x2="1190" y2="770" stroke="#a7f3d0" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1150" y1="625" x2="1305" y2="560" stroke="#a7f3d0" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1150" y1="625" x2="1005" y2="600" stroke="#a7f3d0" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="950" y1="420" x2="1150" y2="290" stroke="#a7f3d0" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="950" y1="420" x2="800" y2="455" stroke="#a7f3d0" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="950" y1="420" x2="1005" y2="600" stroke="#a7f3d0" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1150" y1="290" x2="760" y2="300" stroke="#a7f3d0" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1150" y1="290" x2="1305" y2="560" stroke="#a7f3d0" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="760" y1="300" x2="800" y2="455" stroke="#a7f3d0" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1455" y1="770" x2="1320" y2="830" stroke="#a7f3d0" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1455" y1="770" x2="1305" y2="560" stroke="#a7f3d0" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="770" y1="700" x2="690" y2="575" stroke="#a7f3d0" stroke-opacity=".55" stroke-width="3"/>
+<line x1="770" y1="700" x2="700" y2="830" stroke="#a7f3d0" stroke-opacity=".55" stroke-width="3"/>
+<line x1="770" y1="700" x2="1005" y2="600" stroke="#a7f3d0" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="690" y1="575" x2="800" y2="455" stroke="#a7f3d0" stroke-opacity=".55" stroke-width="3"/>
+<line x1="690" y1="575" x2="665" y2="430" stroke="#a7f3d0" stroke-opacity=".55" stroke-width="3"/>
+<line x1="1060" y1="830" x2="1190" y2="770" stroke="#a7f3d0" stroke-opacity=".55" stroke-width="3"/>
+<line x1="1060" y1="830" x2="905" y2="765" stroke="#a7f3d0" stroke-opacity=".55" stroke-width="3"/>
+<line x1="1190" y1="770" x2="1320" y2="830" stroke="#a7f3d0" stroke-opacity=".55" stroke-width="3"/>
+<line x1="700" y1="830" x2="905" y2="765" stroke="#a7f3d0" stroke-opacity=".55" stroke-width="3"/>
+<line x1="1005" y1="600" x2="905" y2="765" stroke="#a7f3d0" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<g><title>Якорь — умение</title>
+<polygon points="1150,610 1165,625 1150,640 1135,625" fill="#1b1840" stroke="#a7f3d0" stroke-width="3"/>
+<text x="1150" y="632" class="q" fill="#a7f3d0">?</text>
+<text x="1150" y="664" class="lb h">Якорь</text></g>
+<g><title>Развеять — умение</title>
+<polygon points="950,405 965,420 950,435 935,420" fill="#1b1840" stroke="#a7f3d0" stroke-width="3"/>
+<text x="950" y="427" class="q" fill="#a7f3d0">?</text>
+<text x="950" y="459" class="lb h">Развеять</text></g>
+<g><title>Гавань — ульта</title>
+<polygon points="1150,269 1171,290 1150,311 1129,290" fill="#1b1840" stroke="#a7f3d0" stroke-width="3"/>
+<circle cx="1150" cy="290" r="29" fill="none" stroke="#a7f3d0" stroke-width="2" stroke-opacity=".6"/>
+<text x="1150" y="297" class="q" fill="#a7f3d0">?</text>
+<text x="1150" y="335" class="lb h">Гавань</text></g>
+<g><title>Бастион — крупная звезда</title>
+<circle cx="760" cy="300" r="18" fill="#1b1840" stroke="#a7f3d0" stroke-width="3"/>
+<text x="760" y="307" class="q" fill="#a7f3d0">?</text>
+<text x="760" y="342" class="lb h">Бастион</text></g>
+<g><title>Хозяин крепости — крупная звезда</title>
+<circle cx="1455" cy="770" r="18" fill="#1b1840" stroke="#a7f3d0" stroke-width="3"/>
+<text x="1455" y="777" class="q" fill="#a7f3d0">?</text>
+<text x="1455" y="812" class="lb h">Хозяин крепости</text></g>
+<g><title>Щит поселения — звезда</title>
+<circle cx="770" cy="700" r="11" fill="#a7f3d0" stroke="#a7f3d0" stroke-width="3"/>
+<text x="770" y="735" class="lb">Щит поселения</text></g>
+<g><title>Каменная кожа — звезда</title>
+<circle cx="690" cy="575" r="11" fill="#a7f3d0" stroke="#a7f3d0" stroke-width="3"/>
+<text x="690" y="610" class="lb">Каменная кожа</text></g>
+<g><title>Несдвигаемый — звезда</title>
+<circle cx="800" cy="455" r="11" fill="#a7f3d0" stroke="#a7f3d0" stroke-width="3"/>
+<text x="800" y="490" class="lb">Несдвигаемый</text></g>
+<g><title>Широкие плечи — звезда</title>
+<circle cx="665" cy="430" r="11" fill="#a7f3d0" stroke="#a7f3d0" stroke-width="3"/>
+<text x="665" y="465" class="lb">Широкие плечи</text></g>
+<g><title>Каменщик — звезда</title>
+<circle cx="1060" cy="830" r="11" fill="#a7f3d0" stroke="#a7f3d0" stroke-width="3"/>
+<text x="1060" y="865" class="lb">Каменщик</text></g>
+<g><title>Прораб — звезда</title>
+<circle cx="1190" cy="770" r="11" fill="#a7f3d0" stroke="#a7f3d0" stroke-width="3"/>
+<text x="1190" y="805" class="lb">Прораб</text></g>
+<g><title>Дозорный — звезда</title>
+<circle cx="1320" cy="830" r="11" fill="#a7f3d0" stroke="#a7f3d0" stroke-width="3"/>
+<text x="1320" y="865" class="lb">Дозорный</text></g>
+<g><title>Клятва поселению — звезда</title>
+<circle cx="700" cy="830" r="11" fill="#a7f3d0" stroke="#a7f3d0" stroke-width="3"/>
+<circle cx="700" cy="830" r="18" fill="none" stroke="#f2c14e" stroke-width="3"/>
+<text x="700" y="865" class="lb">Клятва поселению</text></g>
+<g><title>Вал — умение</title>
+<polygon points="1305,545 1320,560 1305,575 1290,560" fill="#1b1840" stroke="#a7f3d0" stroke-width="3"/>
+<text x="1305" y="567" class="q" fill="#a7f3d0">?</text>
+<text x="1305" y="599" class="lb h">Вал</text></g>
+<g><title>Отражение — умение</title>
+<polygon points="1005,585 1020,600 1005,615 990,600" fill="#1b1840" stroke="#a7f3d0" stroke-width="3"/>
+<text x="1005" y="607" class="q" fill="#a7f3d0">?</text>
+<text x="1005" y="639" class="lb h">Отражение</text></g>
+<g><title>Заслон — умение</title>
+<polygon points="905,750 920,765 905,780 890,765" fill="#a7f3d0" stroke="#a7f3d0" stroke-width="3"/>
+<text x="905" y="804" class="lb">Заслон</text></g>
+</svg>
+<ul class="stars"><li class="st">
+<div class="sh"><span class="sn">Дозорный</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">+1 сердце здоровья.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Каменная кожа</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">+0,5 к прочности брони.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Каменщик</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Блоки ломаются на 5% быстрее.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Клятва поселению</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">+1 к броне.</div>
+<div class="op">Начало созвездия: соединена с центральной «Искрой».</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Несдвигаемый</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Тебя отбрасывает на 5% слабее.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Прораб</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Ставишь и ломаешь блоки на 0,5 блока дальше.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Широкие плечи</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">+1 сердце здоровья.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Щит поселения</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">+1 к броне.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Заслон</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Мерцающий заслон поглощает 6/9/12/15 урона. Держится 8/8/10/10 с или пока не пробьют.<br><span class="dim2">Принять удар на себя. Броня считается раньше — заслон съедает остаток. · Сила: 60/70/80/90 · перезарядка 18/16/14/12 с</span></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Бастион</span> <span class="kd k-big">крупная звезда</span><span class="pr">2 Искры</span></div>
+<div class="sw">+2 брони, отбрасывает ещё на 10% слабее.</div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<ul><li>Получить 200 урона за одну жизнь</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Хозяин крепости</span> <span class="kd k-big">крупная звезда</span><span class="pr">3 Искры</span></div>
+<div class="sw">+2 сердца, +1 брони и блоки ломаются на 10% быстрее.</div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<ul><li>Слово ведущего: за постройку</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Вал</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Волна вздыбленных плит идёт от тебя вперёд на 10/12/14/16 бл.: враги на линии получают 3/4/5/6 урона, подброшены и замедлены на 1 с.<br><span class="dim2">Разбить строй на мосту или палубе. Плиты — только картинка, блоки мира целы. · Сила: 60/70/80/90 · перезарядка 14/13/12/11 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Камень встаёт, если попросить его ногой.»</div>
+<ul><li>Побывать: Пещеры и шахта</li><li>Добыть 500 камня</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Отражение</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">1,5/2/2,5/3 с отражаешь летящие в тебя снаряды обратно в стрелка: стрелы, трезубцы, огненные шары, пули. Пули, что всё же попали, урона не наносят.<br><span class="dim2">Против скелетов, стрелков и в перестрелке. Удары вблизи не отражает. · Сила: 60/70/80/90 · перезарядка 18/16/14/12 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Стрела помнит, откуда летела.»</div>
+<ul><li>Отбить щитом 20 снарядов</li><li>Пережить бой с Объектом 7</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Развеять</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Знамя в точке (до 14 бл.), круг 6/7/8/9 бл.: с врагов слетают Заслон, Раж, Дымка и полезные зелья; с союзников — замедление, яд, огонь, Безмолвие, а с ур. 3 — и оглушение.<br><span class="dim2">Ответ на Заслон и Раж в PvP. Боссов не трогает. · Сила: 60/70/80/90 · перезарядка 22/20/18/16 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Любые чары — узел. Найди, за что тянуть.»</div>
+<ul><li>Снять молоком сразу 3 эффекта</li><li>Найти записку «Знахарка с болота»</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Якорь</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Врастаешь в землю на 6/7/8/9 с: не ходишь, но поворачиваешься; не сдвинуть ни Багром, ни Воронкой, ни Порывом. Твои стрелы и пули бьют на 25/35/45/55% сильнее. Нажми ещё раз — отпустить.<br><span class="dim2">Стрелок на палубе в шторм. Против Порыва и Багра. · Сила: 40 · перезарядка 18/16/14/12 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Корабль без якоря держит только ветер.»</div>
+<ul><li>60 с на палубе в грозу</li><li>Принести: цепь ×8</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Гавань</span> <span class="kd k-u">ульта</span><span class="pr">2 Искры за уровень · 3 ур. · всего 6</span></div>
+<div class="sw">Купол радиусом 6/7/8 бл. вокруг тебя на 6/7/8 с: врагов выталкивает и не пускает, их снаряды гаснут на границе, союзники внутри лечатся на 1/1,5/2 в секунду.<br><span class="dim2">Ульта. Удержать палубу или ворота на время отхода. Купол идёт за тобой. · Сила: 175/225/275 · перезарядка 100/90/80 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Дом — это круг, где тебя не достанут.»</div>
+<ul><li>Отбить волну у своей колонии</li><li>Ночь в колонии, когда рядом 2+ своих</li></ul></div>
+</li></ul>
+</details>
+<details class="con" style="--c:#e0e7ff">
+<summary><span class="cn">Крылья</span> <span class="cs">Небо · лопатки</span><span class="cc">12 звёзд · 6 умений · 6 видны, 6 под «?» · всё ≈ 33 Искр</span></summary>
+<p class="cq">«Небо держит тех, кто не смотрит вниз.»</p>
+<svg class="cmap" viewBox="590 230 780 670" role="img" aria-label="Карта созвездия Крылья">
+<line x1="1150" y1="300" x2="815" y2="340" stroke="#e0e7ff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1150" y1="300" x2="1235" y2="565" stroke="#e0e7ff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1150" y1="300" x2="1060" y2="520" stroke="#e0e7ff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="965" y1="780" x2="830" y2="715" stroke="#e0e7ff" stroke-opacity=".55" stroke-width="3"/>
+<line x1="965" y1="780" x2="720" y2="820" stroke="#e0e7ff" stroke-opacity=".55" stroke-width="3"/>
+<line x1="965" y1="780" x2="1115" y2="700" stroke="#e0e7ff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="815" y1="340" x2="880" y2="480" stroke="#e0e7ff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="830" y1="715" x2="775" y2="590" stroke="#e0e7ff" stroke-opacity=".55" stroke-width="3"/>
+<line x1="830" y1="715" x2="720" y2="820" stroke="#e0e7ff" stroke-opacity=".55" stroke-width="3"/>
+<line x1="775" y1="590" x2="880" y2="480" stroke="#e0e7ff" stroke-opacity=".55" stroke-width="3"/>
+<line x1="775" y1="590" x2="700" y2="470" stroke="#e0e7ff" stroke-opacity=".55" stroke-width="3"/>
+<line x1="880" y1="480" x2="1060" y2="520" stroke="#e0e7ff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1260" y1="790" x2="1115" y2="700" stroke="#e0e7ff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1260" y1="790" x2="1235" y2="565" stroke="#e0e7ff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1115" y1="700" x2="1060" y2="520" stroke="#e0e7ff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1235" y1="565" x2="1060" y2="520" stroke="#e0e7ff" stroke-opacity=".25" stroke-width="3" stroke-dasharray="8 8"/>
+<g><title>Залп с неба — ульта</title>
+<polygon points="1150,279 1171,300 1150,321 1129,300" fill="#1b1840" stroke="#e0e7ff" stroke-width="3"/>
+<circle cx="1150" cy="300" r="29" fill="none" stroke="#e0e7ff" stroke-width="2" stroke-opacity=".6"/>
+<text x="1150" y="307" class="q" fill="#e0e7ff">?</text>
+<text x="1150" y="345" class="lb h">Залп с неба</text></g>
+<g><title>Абордажный крюк — умение</title>
+<polygon points="965,765 980,780 965,795 950,780" fill="#e0e7ff" stroke="#e0e7ff" stroke-width="3"/>
+<text x="965" y="819" class="lb">Абордажный крюк</text></g>
+<g><title>Корабельный плотник — крупная звезда</title>
+<circle cx="815" cy="340" r="18" fill="#1b1840" stroke="#e0e7ff" stroke-width="3"/>
+<text x="815" y="347" class="q" fill="#e0e7ff">?</text>
+<text x="815" y="382" class="lb h">Корабельный плотник</text></g>
+<g><title>Длинные руки — звезда</title>
+<circle cx="830" cy="715" r="11" fill="#e0e7ff" stroke="#e0e7ff" stroke-width="3"/>
+<text x="830" y="750" class="lb">Длинные руки</text></g>
+<g><title>Твёрдая рука — звезда</title>
+<circle cx="775" cy="590" r="11" fill="#e0e7ff" stroke="#e0e7ff" stroke-width="3"/>
+<text x="775" y="625" class="lb">Твёрдая рука</text></g>
+<g><title>Монтажник — звезда</title>
+<circle cx="880" cy="480" r="11" fill="#e0e7ff" stroke="#e0e7ff" stroke-width="3"/>
+<text x="880" y="515" class="lb">Монтажник</text></g>
+<g><title>Знание инструмента — звезда</title>
+<circle cx="700" cy="470" r="11" fill="#e0e7ff" stroke="#e0e7ff" stroke-width="3"/>
+<text x="700" y="505" class="lb">Знание инструмента</text></g>
+<g><title>Палуба под ногами — звезда</title>
+<circle cx="720" cy="820" r="11" fill="#e0e7ff" stroke="#e0e7ff" stroke-width="3"/>
+<circle cx="720" cy="820" r="18" fill="none" stroke="#f2c14e" stroke-width="3"/>
+<text x="720" y="855" class="lb">Палуба под ногами</text></g>
+<g><title>Аварийный подъём — умение</title>
+<polygon points="1260,775 1275,790 1260,805 1245,790" fill="#1b1840" stroke="#e0e7ff" stroke-width="3"/>
+<text x="1260" y="797" class="q" fill="#e0e7ff">?</text>
+<text x="1260" y="829" class="lb h">Аварийный подъём</text></g>
+<g><title>Попутный ветер — умение</title>
+<polygon points="1115,685 1130,700 1115,715 1100,700" fill="#1b1840" stroke="#e0e7ff" stroke-width="3"/>
+<text x="1115" y="707" class="q" fill="#e0e7ff">?</text>
+<text x="1115" y="739" class="lb h">Попутный ветер</text></g>
+<g><title>Вертлюжная пушка — умение</title>
+<polygon points="1235,550 1250,565 1235,580 1220,565" fill="#1b1840" stroke="#e0e7ff" stroke-width="3"/>
+<text x="1235" y="572" class="q" fill="#e0e7ff">?</text>
+<text x="1235" y="604" class="lb h">Вертлюжная пушка</text></g>
+<g><title>Восходящий поток — умение</title>
+<polygon points="1060,505 1075,520 1060,535 1045,520" fill="#1b1840" stroke="#e0e7ff" stroke-width="3"/>
+<text x="1060" y="527" class="q" fill="#e0e7ff">?</text>
+<text x="1060" y="559" class="lb h">Восходящий поток</text></g>
+</svg>
+<ul class="stars"><li class="st">
+<div class="sh"><span class="sn">Длинные руки</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Ставишь и ломаешь блоки на 0,5 блока дальше.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Знание инструмента</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Инструмент копает быстрее, как слабая «Эффективность».</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Монтажник</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Ставишь и ломаешь блоки ещё на 0,5 блока дальше.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Палуба под ногами</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">+2% к скорости бега.</div>
+<div class="op">Начало созвездия: соединена с центральной «Искрой».</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Твёрдая рука</span> <span class="kd k-p">звезда</span><span class="pr">1 Искра</span></div>
+<div class="sw">Блоки ломаются на 5% быстрее.</div>
+</li>
+<li class="st">
+<div class="sh"><span class="sn">Абордажный крюк</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Стреляешь крюком в блок под прицелом (до 30/33/36/40 бл.) и подтягиваешься к нему по верёвке. Цепляется и за летящие корабли. Урона от падения нет.<br><span class="dim2">Абордаж, подъём на скалу, бегство. Верёвка держит до 3 с. · Сила: 40/45/50/55 · перезарядка 12/10/9/8 с</span></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Корабельный плотник</span> <span class="kd k-big">крупная звезда</span><span class="pr">2 Искры</span></div>
+<div class="sw">+1 блок дальности стройки и +10% к скорости ломания.</div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<ul><li>Слово ведущего: за свой корабль</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Аварийный подъём</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Корабль под тобой 6/7/8/10 с держится в воздухе: падение останавливается, он медленно поднимается.<br><span class="dim2">Когда горелки погасли или корабль подбит. Нужно стоять на корабле. · Сила: 70/80/90/100 · перезарядка 45/40/35/30 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Падать умеют все. Подняться — немногие.»</div>
+<ul><li>На корабле спуститься к кромке Пелены и подняться</li><li>Слово ведущего: за спасённый корабль</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Вертлюжная пушка</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Ставишь пушку на блок перед собой на 10/12/14/16 с: раз в секунду бьёт ближайшего врага в 16 бл. на 2/3/4/5. Пушек сразу: 1/1/1/2. Ломается от 10 урона.<br><span class="dim2">Оборона палубы и стен. На корабле едет вместе с ним. · Сила: 70/80/90/100 · перезарядка 24/22/20/18 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «На палубе нет лишнего — даже пушки.»</div>
+<ul><li>Побывать: Порт</li><li>Принести: порох ×16</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Восходящий поток</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Поток воздуха подбрасывает тебя на 8/9/10/10 бл., потом плавное падение без урона. Первый удар в воздухе: +3/4/5/6 урона и сбивает цель вниз.<br><span class="dim2">Взлететь на палубу или стену; удар сверху. · Сила: 40/45/50/55 · перезарядка 14/12/11/10 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Тёплый воздух поднимается, холодный падает в Пелену.»</div>
+<ul><li>Пустыня в полдень</li><li>Упасть с 30+ бл. без урона</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Попутный ветер</span> <span class="kd k-a">умение</span><span class="pr">1 Искра за уровень · 4 ур. · всего 4</span></div>
+<div class="sw">Корабль под тобой ловит попутный ветер на 5/6/8/10 с: разгоняется в сторону хода на 0,8/1/1,2/1,5 бл./с каждую секунду (до 25 бл./с).<br><span class="dim2">Догнать или уйти от погони. Нужно стоять на корабле (Aeronautics). · Сила: 80/90/100/110 · перезарядка 40/36/32/28 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт все следы:</b>
+<div class="rd">Загадка: «Парус ловит то, чего ты не видишь.»</div>
+<ul><li>Побывать: Порт</li><li>1000 бл. на корабле</li></ul></div>
+</li>
+<li class="st hid">
+<div class="sh"><span class="sn">Залп с неба</span> <span class="kd k-u">ульта</span><span class="pr">2 Искры за уровень · 3 ур. · всего 6</span></div>
+<div class="sw">Через 2 с с неба на полосу длиной 16/20/24 бл. там, куда смотришь (до 40 бл.), одна за другой падают бомбы: 6/8/10 взрывов, до 8/11/14 урона в 3 бл. от каждого.<br><span class="dim2">Ульта. Метки на земле видят все — 2 с, чтобы разбежаться. Блоки не ломает (настройка сервера). · Сила: 175/225/275 · перезарядка 100/85/70 с</span></div>
+<div class="op"><b>Под «?». Откроется, когда игрок найдёт 2 из 3 следов:</b>
+<div class="rd">Загадка: «Бомбы падают туда, где их ждут.»</div>
+<ul><li>Пережить налёт Левиафана</li><li>Принести: TNT ×4</li><li>Найти записку «Бомбардир»</li></ul></div>
+</li></ul>
+</details>
  </div>
 </section>
 
@@ -138,7 +1612,7 @@ figcaption{color:var(--dim);font-size:14px;margin-top:8px}
  <div class="wrap">
   <h2>Что будет дальше</h2>
   <div class="grid3">
-   <div class="card"><h3>При обновлении</h3>Старая прокачка переносится сама: что было вкачано в Путях и Умениях, останется изученным, а неистраченные очки превратятся в Искры. Клавиши K и Alt+5 уйдут.</div>
+   <div class="card"><h3>Старт</h3>Все начинают с нуля: 0 Искр, горит только центральная «Искра». Первые Искры даёшь ты. Например, по 2 в первый вечер, чтобы каждый сразу зажёг что-то своё и понял, как это работает.</div>
    <div class="card"><h3>Планетарий — общая стройка</h3>У Небесного порта появятся руины Планетария на своём островке. Игроки вместе сдают ресурсы, и купол восстанавливается в 4 этапа. Когда стройка закончится, зажжётся звезда, а каждый участник получит Искру.</div>
    <div class="card"><h3>Закалка — твоя идея</h3>Культивирование по стилю игры: кто чем сражается и занимается, у того растёт своя точка тела. Мелкие бонусы будут прибавляться сами. Прорывы на 3-й, 6-й и 9-й ступени и уникальный «сплав» будут через тебя.</div>
   </div>
