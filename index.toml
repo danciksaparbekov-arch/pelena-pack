@@ -600,6 +600,11 @@ hash = "b17436c3c8dc698164524e38f8aa6ad706bddf648118b2678ac3fa5467c92e4f"
 metafile = true
 
 [[files]]
+file = "mods/heizers-dam.pw.toml"
+hash = "ee57792866e123ed862e393865faa997d6a9b35491a54d1ce6db4d0f20a75479"
+metafile = true
+
+[[files]]
 file = "mods/icarus.pw.toml"
 hash = "5d03582020760a80c56c82fb3deff9e9682d47e8d747a9c4c520de690808a871"
 metafile = true
@@ -830,8 +835,8 @@ hash = "79a973641d9ad30bf26a153cd8450dafdbb18148695e0b800efeb13423483624"
 metafile = true
 
 [[files]]
-file = "mods/pelena_city-0.2.6.pw.toml"
-hash = "40a466f846a66d815da82ae81efcf333767b646e91d144fe728b006e1c8e09c4"
+file = "mods/pelena_city-0.3.0.pw.toml"
+hash = "2f2b8c46c8208af20ff02708ab35a529905560d4d8803500d0e4911629e48785"
 metafile = true
 
 [[files]]
@@ -860,8 +865,8 @@ hash = "e5949a6aa9cd08c58d9d15bfed70c6cbdfa062a49bc9689c3ff3595cb3643f37"
 metafile = true
 
 [[files]]
-file = "mods/pelena_gearlock-0.1.5.pw.toml"
-hash = "41ce5a7a11b8a8e9740cc05a1533f50c3d59462b96e184262d34184b22416e91"
+file = "mods/pelena_gearlock-0.2.1.pw.toml"
+hash = "9085e1aaeaef3095b620fb06cf979c5c208f3cd232ac595659d6cd579614a4ef"
 metafile = true
 
 [[files]]
@@ -887,6 +892,11 @@ metafile = true
 [[files]]
 file = "mods/pelena_menu-0.3.3.pw.toml"
 hash = "b15ade6f5d83a684ea4d1c4975881331420400d418d587e86d91c21f7f53529e"
+metafile = true
+
+[[files]]
+file = "mods/pelena_monsters-0.1.0.pw.toml"
+hash = "41fb0ea61c7da6533ad5a5782e8b8977ef192962c54ee63a278a490fb363a7de"
 metafile = true
 
 [[files]]

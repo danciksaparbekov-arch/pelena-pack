@@ -1,0 +1,8 @@
+name = "Heizer's Dungeons & Monstrosities"
+filename = "heizers_dam-1.21.1-0.91.497.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10415/316/heizers_dam-1.21.1-0.91.497.jar"
+hash-format = "sha512"
+hash = "d62df338848f2ff60877625c1bb7f11b09ab5ffd7c53665d74d6cef652638a0f256484e1bc63da825f7b95b705326a02216bf2ad06e3efa7123af0fa052fcb6e"
