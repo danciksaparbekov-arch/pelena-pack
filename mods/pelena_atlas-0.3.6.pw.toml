@@ -1,0 +1,8 @@
+name = "pelena_atlas-0.3.6.jar"
+filename = "pelena_atlas-0.3.6.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/4f6389e8-pelena_atlas-0.3.6.jar"
+hash-format = "sha512"
+hash = "4f6389e8ddc01d9477226637fa0e059845f3f8b6171eba9ac60bf0da41620b93c7a834514fd7e0976258442295c5e0751e538be8dee616b5b58622fed36c3f9c"

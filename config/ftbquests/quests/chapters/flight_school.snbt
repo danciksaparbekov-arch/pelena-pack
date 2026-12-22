@@ -1,0 +1,399 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "flight_school"
+	group: ""
+	icon: {
+		id: "aeronautics:aviators_goggles"
+	}
+	id: "1A1A2C65BDE76717"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create:schematic"
+			}
+			id: "641C589664EE715E"
+			rewards: [
+				{
+					count: 16
+					id: "00D9CF25DFA2B79E"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7CB15E44348F2F67"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"641C589664EE715E"
+			]
+			icon: {
+				id: "simulated:physics_assembler"
+			}
+			id: "6E606BE8CFBD672C"
+			rewards: [
+				{
+					id: "3406B3DEC39670E4"
+					item: {
+						count: 1
+						id: "create:super_glue"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "14A5B1BED8544FEB"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6E606BE8CFBD672C"
+			]
+			icon: {
+				id: "aeronautics:white_envelope"
+			}
+			id: "7562DB861E67448F"
+			rewards: [
+				{
+					count: 8
+					id: "1219B07A363AEF89"
+					item: {
+						count: 1
+						id: "minecraft:white_wool"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "214FDF00D9B060CC"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"6E606BE8CFBD672C"
+			]
+			icon: {
+				id: "simulated:steering_wheel"
+			}
+			id: "122AC1D697A3BCB1"
+			rewards: [
+				{
+					count: 6
+					id: "161A36B916D3B131"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "simulated:unpowered_steering"
+					criterion: ""
+					id: "1FB65C41AF058BDB"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"7562DB861E67448F"
+			]
+			icon: {
+				id: "simulated:altitude_sensor"
+			}
+			id: "7DA8962350F4A79A"
+			tasks: [
+				{
+					id: "4B20DABAD4A38126"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"122AC1D697A3BCB1"
+			]
+			icon: {
+				id: "minecraft:coal"
+			}
+			id: "0C8D9055A057D8EC"
+			rewards: [
+				{
+					count: 32
+					id: "5BA1A978BBC7158F"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "65E6C91B83404634"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"7DA8962350F4A79A"
+				"0C8D9055A057D8EC"
+			]
+			icon: {
+				id: "simulated:docking_connector"
+			}
+			id: "7DE7A697D18DFDA8"
+			rewards: [
+				{
+					count: 16
+					id: "4534AC738D8517EB"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7CBE57A153B25DB8"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7DE7A697D18DFDA8"
+			]
+			icon: {
+				id: "simulated:iron_handle"
+			}
+			id: "072F4CB80E3EEE5A"
+			rewards: [
+				{
+					count: 4
+					id: "2F895294EA84DA23"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "simulated:get_a_grip"
+					criterion: ""
+					id: "4D6492537591B691"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"7DE7A697D18DFDA8"
+			]
+			icon: {
+				id: "minecraft:player_head"
+			}
+			id: "7391259D382A46F5"
+			optional: true
+			tasks: [
+				{
+					id: "7F191056555C7D7A"
+					type: "checkmark"
+				}
+			]
+			x: 10.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"7DE7A697D18DFDA8"
+			]
+			icon: {
+				id: "createbigcannons:cannon_mount"
+			}
+			id: "43146B9096DFECE4"
+			optional: true
+			tasks: [
+				{
+					id: "63872879DDD3F2C1"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"072F4CB80E3EEE5A"
+			]
+			icon: {
+				id: "minecraft:lightning_rod"
+			}
+			id: "14BB7475944E64EE"
+			tasks: [
+				{
+					id: "6CD725EC087F86BF"
+					type: "checkmark"
+				}
+			]
+			x: 12.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"072F4CB80E3EEE5A"
+			]
+			icon: {
+				id: "minecraft:powder_snow_bucket"
+			}
+			id: "3F381A81C926E821"
+			tasks: [
+				{
+					id: "3EF95FD664F56368"
+					type: "checkmark"
+				}
+			]
+			x: 12.0d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "minecraft:sand"
+			}
+			id: "4EC9B5BE091CD0DB"
+			invisible: true
+			invisible_until_tasks: 1
+			tasks: [
+				{
+					id: "4D7A6EE7FE3E587E"
+					stage: "pelena_loc_desert"
+					team_stage: false
+					type: "gamestage"
+				}
+			]
+			x: 13.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"4EC9B5BE091CD0DB"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "pelena:dust_mask"
+			}
+			id: "00D934A81F667F39"
+			rewards: [
+				{
+					count: 4
+					id: "7CCCF1415A0E059E"
+					item: {
+						count: 1
+						id: "minecraft:string"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4593F99C7004B9BA"
+					item: {
+						count: 1
+						id: "pelena:dust_mask"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"14BB7475944E64EE"
+				"3F381A81C926E821"
+			]
+			icon: {
+				id: "minecraft:barrier"
+			}
+			id: "265EEAE08E5BDD4B"
+			tasks: [
+				{
+					id: "1EB366EEBB7E02B6"
+					type: "checkmark"
+				}
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"265EEAE08E5BDD4B"
+			]
+			icon: {
+				id: "aeronautics:propeller_bearing"
+			}
+			id: "2354B6D24B622312"
+			rewards: [
+				{
+					command: "/pelena reward {p} 1 Квест: Выпускник"
+					feedback_message: "Ведущему предложено: +1 Искра"
+					icon: {
+						id: "minecraft:nether_star"
+					}
+					id: "4F20F0818FC4C04E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "454D415B31F9FC1E"
+					type: "checkmark"
+				}
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+	]
+}

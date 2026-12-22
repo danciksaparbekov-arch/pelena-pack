@@ -14,55 +14,59 @@ hash = "6ab1648fe9b2dfb89c086a7e38227700ad63be15bbd2ae055ba326b629126a39"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/epoch1.snbt"
-hash = "498ede469fb5a302623b3b66d1f24ccf6e8d1ab4d9d06783093d6d71851aac7b"
+hash = "4d53fee68ebe4204c4d80e2218a96cf7655fe6fcf128118ea5db77d4fc46525c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/epoch2.snbt"
-hash = "83058ff97b3e6b780985ff94aab8d9de57dce0b8a2483a7ad0aa113ce7aa0904"
+hash = "30ccb647182d71301b81eb8e1a807c4c350f79904838c98e3d4b02e3982ebb56"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/epoch3.snbt"
-hash = "57397dd8aa3c58c6d69e36b8def8af70d96c70cef6c4ca399670309fb273f319"
+hash = "f2c06bbc94afb447be80d1d6973c013ec7ff11429d34fb645f254058b552b2f4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/epoch4.snbt"
-hash = "a6a513b415c1cbaf653c3ecc1dbd0457502fb10690587cc2bd3d4d6c2f28fb55"
+hash = "1382b96405d6670b3a8495925de874b174375c60e360fa59cf5258597236a7d3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/epoch5.snbt"
-hash = "2df8452707fdacbbfa083052de60a07605c15d8d117340cf992a94b7ae1e8c7d"
+hash = "9967b91779556115e3f66d9e8ddabf640bacc15c9760472d0067e4d3f8149a90"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/first_breath.snbt"
 hash = "9b1b093f6d96fc79d0d6cfc71aa181bc04d7388092c02b347d110748b746b61d"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/flight_school.snbt"
+hash = "a9b894474323ebf6353d961133b494cf19bd8a5dee3ec7439c00876e7dfa9f8c"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/gunner.snbt"
-hash = "60bc428bba5af01a40c971aa295b569373e38aa0ad48aaae2d6164eb2750b67e"
+hash = "dea13b3338822d8977c26672aaf4e1f1b3aeb936e89ee2c7868faacc3d78b9ad"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/old_iron.snbt"
-hash = "e5d75a3748485482c588f5f832617b0722b86c3c01e696ffa544c292e0fe88fc"
+hash = "b3ca89beadbcad2ca9320b4e68b7d946b8e0e836701bb32959d448d5e5acfb69"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/paths.snbt"
-hash = "80ca38163eede4f977dfa39186e289c02608e256c40ee9f89e50066cf72f1c12"
+hash = "f4cefeed5ebe6ee279828cdfdb5295c137f066bf567d71057af43482fce36f95"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/settlement.snbt"
-hash = "811084da5ae99c8d596604823dcab00e4c04464601134576b9aa36974fa3354d"
+hash = "960b022bee61b5b2baf65ad02b21529717cfbb02aafa4afab409ac6872b7dbfb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/shipwright.snbt"
-hash = "9c254a7876db9cd16683884e8ad5241bcde0836653a0810536754c29ea0ac37a"
+hash = "e5914b2c0e9c709df920d4fc33fdee7ff495b623749118eff069d82aacf598fa"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/sky_home.snbt"
-hash = "e88938b0c93bfa3fe9cf71f66826f48878255282f0bc2827eeda5ee2b64667d3"
+hash = "32de60f5fc0af0b6ebe01dea305edceef2d50791d200672561d388b5c8b332b8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/sorties.snbt"
-hash = "65b14700238ce3eda71058f1efb268abac8ff0d5cf4eb37a22312c89c1309cd7"
+hash = "ff35db132bd7323145285c8d372866f0483fd971cd51c898067e96e8a5819ccb"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -70,7 +74,7 @@ hash = "45acd81ba7b8bd07f147fa60cebadbfd6f41c20565c5d9956365a5b84a09b6c4"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "eb51da75d829657598f1ad738ad163ad677a6ddd37c2f8be3febe280c6bfe4b1"
+hash = "7eeea59d9b35ee67f078b149968bd68fd82f9e89bf4bd79ce04717b7467702a3"
 
 [[files]]
 file = "config/hbm.cfg"
@@ -79,6 +83,10 @@ hash = "371bd5dcd79110d51ae4ceef1bc0b41795d12d118fdbbab6a6196e1debf7f8e8"
 [[files]]
 file = "config/modernfix-mixins.properties"
 hash = "f3b7c8318c02f58bd3335ae6cb219707f28120b8e96b8400fa495f90b97db6bc"
+
+[[files]]
+file = "config/musketmod.txt"
+hash = "9c544360120243c4bf9c56c036436fb7aa271fb3c8eb43b966bd2ed90ca3c49b"
 
 [[files]]
 file = "config/obscuria/aquamirae-early.json"
@@ -359,6 +367,11 @@ metafile = true
 [[files]]
 file = "mods/create-droneworks-simulated.pw.toml"
 hash = "79b8405165f97e15d7890e654fb860865e3c3e39e1e186ddfc2513bc51d4975b"
+metafile = true
+
+[[files]]
+file = "mods/create-emi.pw.toml"
+hash = "80c1a003aada04bb14f9c8ccd0a8168113558011a2ead427af0a6f6cbf9edc2e"
 metafile = true
 
 [[files]]
@@ -752,6 +765,11 @@ hash = "26822d374bc85f8419fd475f6155e3a0ddd91d4560656f4835a426b0fd9ae726"
 metafile = true
 
 [[files]]
+file = "mods/musket-mod.pw.toml"
+hash = "e05aa5dfe155733052137e6dc0694e9dc65e54e1a32ec9b1a0c63caabe9e28ea"
+metafile = true
+
+[[files]]
 file = "mods/mutant-monsters.pw.toml"
 hash = "1d1cadb91394b58a26886382835fc6a449af0d3245bcf3560d6005e9830cebbf"
 metafile = true
@@ -787,8 +805,8 @@ hash = "701288f5e7c2dae9f7b3b0e6b4e67f913d777f8f195c8d0d81d05f5f0298f61d"
 metafile = true
 
 [[files]]
-file = "mods/pelena-0.24.3.pw.toml"
-hash = "5dd8233f4d4e9bb1967ea81286ed0153ec8c9def506aae4762e273e53bc732d4"
+file = "mods/pelena-0.24.4.pw.toml"
+hash = "e3c01cd55c7c44831bce4f13248254cb709c941ec4d44aaf401c954e175d4a0e"
 metafile = true
 
 [[files]]
@@ -802,8 +820,8 @@ hash = "ed90f629a2dc844edc3d7dc9c7acbc3da31170c21b78ef691b7e590d644f3ac4"
 metafile = true
 
 [[files]]
-file = "mods/pelena_atlas-0.3.5.pw.toml"
-hash = "813ff33e462ec2001d95efc0045a2625f791dca7419671fd50330716ea1144c7"
+file = "mods/pelena_atlas-0.3.6.pw.toml"
+hash = "dd648b55ae00945ee51947d2906a6aad0e4c05d26534c5e9423587c1d8d8f5cb"
 metafile = true
 
 [[files]]
@@ -812,8 +830,8 @@ hash = "79a973641d9ad30bf26a153cd8450dafdbb18148695e0b800efeb13423483624"
 metafile = true
 
 [[files]]
-file = "mods/pelena_city-0.2.4.pw.toml"
-hash = "dd7ffdb065bc0d4d9a45b6eeeca0c8a61bef5e85e3e1579d250edec6454f702d"
+file = "mods/pelena_city-0.2.6.pw.toml"
+hash = "40a466f846a66d815da82ae81efcf333767b646e91d144fe728b006e1c8e09c4"
 metafile = true
 
 [[files]]
@@ -837,13 +855,13 @@ hash = "435a044913b14771ce15545cef4018fbfa61b9f4ca6117991d1fbbf4b7af28ef"
 metafile = true
 
 [[files]]
-file = "mods/pelena_fuel-0.2.3.pw.toml"
-hash = "10ecc6c7a772ccd67a36d07bee35e67997463360979355d74dc91e8b2420bad1"
+file = "mods/pelena_fuel-0.2.5.pw.toml"
+hash = "e5949a6aa9cd08c58d9d15bfed70c6cbdfa062a49bc9689c3ff3595cb3643f37"
 metafile = true
 
 [[files]]
-file = "mods/pelena_gearlock-0.1.4.pw.toml"
-hash = "cc52ed48e776e74565ffd3a2b91a8c54b38a69b190be15271e2f37fed2750ec4"
+file = "mods/pelena_gearlock-0.1.5.pw.toml"
+hash = "41ce5a7a11b8a8e9740cc05a1533f50c3d59462b96e184262d34184b22416e91"
 metafile = true
 
 [[files]]

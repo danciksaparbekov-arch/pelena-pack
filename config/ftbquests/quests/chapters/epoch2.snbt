@@ -7,7 +7,7 @@
 		id: "aeronautics:propeller_bearing"
 	}
 	id: "0D7D0AB1E51BCBE4"
-	order_index: 8
+	order_index: 10
 	quest_links: [ ]
 	quests: [
 		{
@@ -97,6 +97,40 @@
 			]
 			x: 2.0d
 			y: 2.0d
+		}
+		{
+			dependencies: [
+				"38ABBF23FE9E5A80"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "musketmod:musket"
+			}
+			id: "3D0F4C2256EC73BA"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "28F7BD0D73E6C452"
+					item: {
+						count: 1
+						id: "musketmod:cartridge"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3B1AF4A119B1C0DB"
+					item: {
+						count: 1
+						id: "musketmod:musket"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -3.0d
 		}
 		{
 			dependencies: [

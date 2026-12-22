@@ -8,7 +8,14 @@
 	}
 	id: "513AB063378B32A9"
 	order_index: 1
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "596AB323C31960B9"
+			linked_quest: "641C589664EE715E"
+			x: 6.0d
+			y: -5.0d
+		}
+	]
 	quests: [
 		{
 			id: "0BAF539E53A9DFAD"
