@@ -1,0 +1,153 @@
+{
+  "first_bite": {
+    "x": 0,
+    "y": 0,
+    "definition": "first_bite",
+    "root": true
+  },
+  "steady_hand_1": {
+    "x": -120,
+    "y": -80,
+    "definition": "steady_hand_1"
+  },
+  "steady_hand_2": {
+    "x": -200,
+    "y": -80,
+    "definition": "steady_hand_2"
+  },
+  "steady_hand_3": {
+    "x": -280,
+    "y": -80,
+    "definition": "steady_hand_3"
+  },
+  "sensitive_strike": {
+    "x": -120,
+    "y": 0,
+    "definition": "sensitive_strike"
+  },
+  "ear_jerk": {
+    "x": -200,
+    "y": 0,
+    "definition": "ear_jerk"
+  },
+  "deadlock": {
+    "x": -280,
+    "y": 0,
+    "definition": "deadlock"
+  },
+  "double_catch": {
+    "x": -360,
+    "y": 0,
+    "definition": "double_catch"
+  },
+  "quick_reel_1": {
+    "x": -120,
+    "y": 80,
+    "definition": "quick_reel_1"
+  },
+  "quick_reel_2": {
+    "x": -200,
+    "y": 80,
+    "definition": "quick_reel_2"
+  },
+  "depth_habit_1": {
+    "x": 0,
+    "y": -100,
+    "definition": "depth_habit_1"
+  },
+  "depth_habit_2": {
+    "x": 0,
+    "y": -180,
+    "definition": "depth_habit_2"
+  },
+  "depth_habit_3": {
+    "x": 0,
+    "y": -260,
+    "definition": "depth_habit_3"
+  },
+  "wide_lungs_1": {
+    "x": -80,
+    "y": -100,
+    "definition": "wide_lungs_1"
+  },
+  "wide_lungs_2": {
+    "x": -80,
+    "y": -180,
+    "definition": "wide_lungs_2"
+  },
+  "quiet_ascent": {
+    "x": 80,
+    "y": -100,
+    "definition": "quiet_ascent"
+  },
+  "fisher_eye": {
+    "x": 80,
+    "y": -180,
+    "definition": "fisher_eye"
+  },
+  "own_in_deep": {
+    "x": 80,
+    "y": -260,
+    "definition": "own_in_deep"
+  },
+  "deep_cook": {
+    "x": -160,
+    "y": -180,
+    "definition": "deep_cook"
+  },
+  "bubble_master": {
+    "x": -160,
+    "y": -260,
+    "definition": "bubble_master"
+  },
+  "thrifty_1": {
+    "x": 120,
+    "y": -80,
+    "definition": "thrifty_1"
+  },
+  "thrifty_2": {
+    "x": 200,
+    "y": -80,
+    "definition": "thrifty_2"
+  },
+  "rare_eye_1": {
+    "x": 120,
+    "y": 0,
+    "definition": "rare_eye_1"
+  },
+  "rare_eye_2": {
+    "x": 200,
+    "y": 0,
+    "definition": "rare_eye_2"
+  },
+  "rare_eye_3": {
+    "x": 280,
+    "y": 0,
+    "definition": "rare_eye_3"
+  },
+  "legend_hunter": {
+    "x": 360,
+    "y": 0,
+    "definition": "legend_hunter"
+  },
+  "trouble_sense": {
+    "x": 120,
+    "y": 80,
+    "definition": "trouble_sense"
+  },
+  "know_habits": {
+    "x": 200,
+    "y": 80,
+    "definition": "know_habits"
+  },
+  "chest_man": {
+    "x": 280,
+    "y": 80,
+    "definition": "chest_man"
+  },
+  "thread_lord": {
+    "x": 0,
+    "y": 180,
+    "definition": "thread_lord"
+  }
+}

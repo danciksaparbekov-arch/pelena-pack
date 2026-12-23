@@ -1,0 +1,8 @@
+name = "pelena_walls-0.1.0.jar"
+filename = "pelena_walls-0.1.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/f218b284-pelena_walls-0.1.0.jar"
+hash-format = "sha512"
+hash = "f218b284ef69067dd0d50428a67c4bd031f9e4bf42dd7a9be7f5c7fa25ca4470c5d4f0827c8cc4a2291dd91743197e1ce3b3a9ae6844b22b8d004786d03533ae"

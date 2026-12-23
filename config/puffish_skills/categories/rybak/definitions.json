@@ -1,0 +1,512 @@
+{
+  "first_bite": {
+    "title": "Первая поклёвка",
+    "description": "Начало дерева. Бесплатно. На экране ловли появляются подсказки.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "pelena_angling:rod_willow"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "cost": 0
+  },
+  "steady_hand_1": {
+    "title": "Твёрдая рука I",
+    "description": "Натяг растёт на 6% медленнее.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "cost": 1
+  },
+  "steady_hand_2": {
+    "title": "Твёрдая рука II",
+    "description": "Ещё на 6% медленнее (всего −12%).",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "cost": 1
+  },
+  "steady_hand_3": {
+    "title": "Твёрдая рука III",
+    "description": "Ещё на 6% медленнее (всего −18%).",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "cost": 1
+  },
+  "sensitive_strike": {
+    "title": "Чуткая подсечка",
+    "description": "Окно подсечки шире на 0,3 с.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:clock"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "cost": 1
+  },
+  "ear_jerk": {
+    "title": "Слух на рывок",
+    "description": "Предупреждение о рывке раньше на 0,3 с.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:note_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "cost": 2
+  },
+  "deadlock": {
+    "title": "Мёртвая хватка",
+    "description": "Раз за бой леска на пределе держит ещё секунду.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:chain"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "cost": 2
+  },
+  "double_catch": {
+    "title": "Двойной улов",
+    "description": "8% — вторая такая же рыба (не легенда).",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:cod"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "cost": 3
+  },
+  "quick_reel_1": {
+    "title": "Быстрая катушка I",
+    "description": "Выводка растёт на 6% быстрее.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:fishing_rod"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "cost": 1
+  },
+  "quick_reel_2": {
+    "title": "Быстрая катушка II",
+    "description": "Ещё на 6% быстрее.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:fishing_rod"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "cost": 1
+  },
+  "depth_habit_1": {
+    "title": "Привычка к глубине I",
+    "description": "Давление глубины давит чуть слабее (+1 защиты).",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:heart_of_the_sea"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "cost": 1
+  },
+  "depth_habit_2": {
+    "title": "Привычка к глубине II",
+    "description": "Ещё +1 защиты.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:heart_of_the_sea"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "cost": 1
+  },
+  "depth_habit_3": {
+    "title": "Привычка к глубине III",
+    "description": "Ещё +1 защиты.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:heart_of_the_sea"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "cost": 2
+  },
+  "wide_lungs_1": {
+    "title": "Широкие лёгкие I",
+    "description": "Воздух в Разломе тратится на 10% медленнее.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "cost": 1
+  },
+  "wide_lungs_2": {
+    "title": "Широкие лёгкие II",
+    "description": "Ещё на 10% медленнее.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "cost": 1
+  },
+  "quiet_ascent": {
+    "title": "Тихий подъём",
+    "description": "Кессонная болезнь копится на 15% медленнее.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "cost": 2
+  },
+  "fisher_eye": {
+    "title": "Глаз рыбака",
+    "description": "Под водой видно на четверть дальше.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:spyglass"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "cost": 1
+  },
+  "own_in_deep": {
+    "title": "Свой в пучине",
+    "description": "В лунках клюёт на четверть чаще.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:sea_lantern"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "cost": 2
+  },
+  "deep_cook": {
+    "title": "Повар пучины",
+    "description": "Рыбные блюда действуют вдвое дольше.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:cooked_cod"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "cost": 1
+  },
+  "bubble_master": {
+    "title": "Пузырный мастер",
+    "description": "30% — второй плавательный пузырь при улове пузырника.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:pufferfish"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "cost": 2
+  },
+  "thrifty_1": {
+    "title": "Бережливая наживка I",
+    "description": "15% — наживка не тратится.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat_seeds"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "cost": 1
+  },
+  "thrifty_2": {
+    "title": "Бережливая наживка II",
+    "description": "Ещё 15%.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat_seeds"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "cost": 1
+  },
+  "rare_eye_1": {
+    "title": "Глаз на редкое I",
+    "description": "Редкая рыба клюёт чаще.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:ender_eye"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "cost": 1
+  },
+  "rare_eye_2": {
+    "title": "Глаз на редкое II",
+    "description": "Редкая рыба клюёт ещё чаще.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:ender_eye"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "cost": 1
+  },
+  "rare_eye_3": {
+    "title": "Глаз на редкое III",
+    "description": "Редкая рыба клюёт ещё чаще.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:ender_eye"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "cost": 2
+  },
+  "legend_hunter": {
+    "title": "Охотник за легендой",
+    "description": "Невезение на легенду копится вдвое быстрее.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "cost": 3
+  },
+  "trouble_sense": {
+    "title": "Чуйка на беду",
+    "description": "Тварь из тумана клюёт на 30% реже, предупреждение на секунду раньше.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:bell"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "cost": 1
+  },
+  "know_habits": {
+    "title": "Знаток повадок",
+    "description": "До подсечки видно повадку рыбы.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "cost": 1
+  },
+  "chest_man": {
+    "title": "Сундучник",
+    "description": "Ящики с утонувших кораблей вдвое чаще.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:chest"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "cost": 2
+  },
+  "thread_lord": {
+    "title": "Хозяин нити",
+    "description": "Раз в реальные сутки первая поклёвка — не ниже глубинной.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nautilus_shell"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "cost": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Рыбак",
+  "description": "Умения рыбака. Очки даёт только рыбалка: по одному за уровень.",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "pelena_angling:rod_willow"
+    }
+  },
+  "background": "pelena_angling:textures/gui/skills_bg.png",
+  "unlocked_by_default": true,
+  "starting_points": 0
+}

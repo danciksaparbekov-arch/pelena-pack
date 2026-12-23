@@ -114,8 +114,24 @@ file = "config/puffish_skills/categories/puti/skills.json"
 hash = "6c2f20a5a3fbc4b5d17639074f3c546432b6ecf126dfc0f9cf0d1d1181b88a45"
 
 [[files]]
+file = "config/puffish_skills/categories/rybak/category.json"
+hash = "5307129eb9a7922f98165da506f18770e217e9a6246e0b13181a583ba533edb5"
+
+[[files]]
+file = "config/puffish_skills/categories/rybak/connections.json"
+hash = "995ab913798e67d06ae7e0cb25edc82efac2038b97542db9c13b0168ddfdd2b8"
+
+[[files]]
+file = "config/puffish_skills/categories/rybak/definitions.json"
+hash = "8214bbc7a66172f67ea596396a0617d27ed33b77fa926e2334fc8df6273a14ee"
+
+[[files]]
+file = "config/puffish_skills/categories/rybak/skills.json"
+hash = "1d4a531fb65a92eb44cb29989f8d7a0acf5e59061cfdc4098d09d641b47091c8"
+
+[[files]]
 file = "config/puffish_skills/config.json"
-hash = "b10ac2d89b8fe0d62095536d20ecfe14fb340a4bc6b035e078d3b8bd2b36fee0"
+hash = "28388079229e404155d6a6bac0ff88cc5d8bc5c1517e0ba1afe28db563d8f699"
 
 [[files]]
 file = "config/soviet_era2_config.toml"
@@ -810,8 +826,18 @@ hash = "701288f5e7c2dae9f7b3b0e6b4e67f913d777f8f195c8d0d81d05f5f0298f61d"
 metafile = true
 
 [[files]]
-file = "mods/pelena-0.24.4.pw.toml"
-hash = "e3c01cd55c7c44831bce4f13248254cb709c941ec4d44aaf401c954e175d4a0e"
+file = "mods/pelena-0.24.5.pw.toml"
+hash = "a0d4bf11a25d4160b2280cd3dfbbb421965191f3fe536588f0fde98f397e70dd"
+metafile = true
+
+[[files]]
+file = "mods/pelena_achievements-0.1.0.pw.toml"
+hash = "e2e3a3b52c244668e1017c3d44896e08f138421a9eac43e0c187d326a3d3c915"
+metafile = true
+
+[[files]]
+file = "mods/pelena_angling-0.1.0.pw.toml"
+hash = "d10118cadebba56ee2db6a47a845282cda491de02ea2d218422a18d383c65bfb"
 metafile = true
 
 [[files]]
@@ -825,8 +851,8 @@ hash = "ed90f629a2dc844edc3d7dc9c7acbc3da31170c21b78ef691b7e590d644f3ac4"
 metafile = true
 
 [[files]]
-file = "mods/pelena_atlas-0.3.6.pw.toml"
-hash = "dd648b55ae00945ee51947d2906a6aad0e4c05d26534c5e9423587c1d8d8f5cb"
+file = "mods/pelena_atlas-0.3.7.pw.toml"
+hash = "364a8e5e4a12a1a65aa28d03e3558d1f6ee42f7abee1a616a3e169302ee472af"
 metafile = true
 
 [[files]]
@@ -835,8 +861,8 @@ hash = "79a973641d9ad30bf26a153cd8450dafdbb18148695e0b800efeb13423483624"
 metafile = true
 
 [[files]]
-file = "mods/pelena_city-0.3.0.pw.toml"
-hash = "2f2b8c46c8208af20ff02708ab35a529905560d4d8803500d0e4911629e48785"
+file = "mods/pelena_city-0.3.3.pw.toml"
+hash = "d1bc76d187be560bfd55ce19c4fe2c925a6a6545f5d39279d65739ac7f1c0cf0"
 metafile = true
 
 [[files]]
@@ -900,13 +926,28 @@ hash = "41fb0ea61c7da6533ad5a5782e8b8977ef192962c54ee63a278a490fb363a7de"
 metafile = true
 
 [[files]]
+file = "mods/pelena_obelisk-0.2.0.pw.toml"
+hash = "9f275a889aeed383c33e47101aca58310ca657f33872b760ac1eea88ed27e328"
+metafile = true
+
+[[files]]
 file = "mods/pelena_relics-0.1.4.pw.toml"
 hash = "e3ade105e7ddbdba80f709154809b879bcf0c1bf40b915a18cedc9b65f18319b"
 metafile = true
 
 [[files]]
-file = "mods/pelena_saga-0.1.5.pw.toml"
-hash = "11b84a0a12ee569927dc94fe673a9c0b796aeae5752b59d1dcf9e76bb82803a0"
+file = "mods/pelena_saga-0.1.6.pw.toml"
+hash = "bc67c1b5d6c69fe7c494b7dcdc50a95b9c006cfdd3332de1d751934d3166c600"
+metafile = true
+
+[[files]]
+file = "mods/pelena_voidhunt-0.2.0.pw.toml"
+hash = "a74d65725e5757c6d38918a7b0c8424e8c76df4a33b35ad2af0287e3fa7efa2d"
+metafile = true
+
+[[files]]
+file = "mods/pelena_walls-0.1.0.pw.toml"
+hash = "19e6581cd883bc4ef5bfb7867968f2ab46f2dfab3125f2a06fb5e3b7ed1dbaae"
 metafile = true
 
 [[files]]

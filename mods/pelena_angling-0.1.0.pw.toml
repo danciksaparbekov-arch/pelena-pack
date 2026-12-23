@@ -1,0 +1,8 @@
+name = "pelena_angling-0.1.0.jar"
+filename = "pelena_angling-0.1.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/61a5679a-pelena_angling-0.1.0.jar"
+hash-format = "sha512"
+hash = "61a5679aff5b77080950adb353f9d861c6cf8d8d409514b6982a4f51f89c73cbb834171affc6788f6ec88d38fc8f8b3ce29edc0af641b7317fc06c2a50e4e8c6"
