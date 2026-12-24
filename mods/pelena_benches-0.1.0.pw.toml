@@ -1,0 +1,8 @@
+name = "pelena_benches-0.1.0.jar"
+filename = "pelena_benches-0.1.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/9ff079fa-pelena_benches-0.1.0.jar"
+hash-format = "sha512"
+hash = "9ff079fad9ad3817b26002bf17006bfad08d2d73adf13fd68b212a31a15a4008d5bf0c4d34e1ae8635c9717d7426195b41c8feb6c942e9a33417abea83286adf"

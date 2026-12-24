@@ -856,6 +856,11 @@ hash = "364a8e5e4a12a1a65aa28d03e3558d1f6ee42f7abee1a616a3e169302ee472af"
 metafile = true
 
 [[files]]
+file = "mods/pelena_benches-0.1.0.pw.toml"
+hash = "5aca0cbe5321be30ada5802996f959f65139ff21ec7ed2b0461ec6ce8389587b"
+metafile = true
+
+[[files]]
 file = "mods/pelena_bosses-0.2.1.pw.toml"
 hash = "79a973641d9ad30bf26a153cd8450dafdbb18148695e0b800efeb13423483624"
 metafile = true
@@ -941,8 +946,13 @@ hash = "bc67c1b5d6c69fe7c494b7dcdc50a95b9c006cfdd3332de1d751934d3166c600"
 metafile = true
 
 [[files]]
-file = "mods/pelena_voidhunt-0.2.0.pw.toml"
-hash = "a74d65725e5757c6d38918a7b0c8424e8c76df4a33b35ad2af0287e3fa7efa2d"
+file = "mods/pelena_secretary-0.1.0.pw.toml"
+hash = "e47d90cbf916cac039d6981be69f7d8e39c13b12068624519e4091cd96975697"
+metafile = true
+
+[[files]]
+file = "mods/pelena_voidhunt-0.2.2.pw.toml"
+hash = "85a11a425919b09b02818a6bf4c3e700502da6182b0f82f405e8b536c79d6dc3"
 metafile = true
 
 [[files]]
