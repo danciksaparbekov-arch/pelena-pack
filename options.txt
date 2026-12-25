@@ -6,3 +6,9 @@ graphicsMode:0
 entityShadows:false
 biomeBlendRadius:1
 renderClouds:"fast"
+key_key.ars_nouveau.previous_slot:key.keyboard.unknown
+key_key.hbm.toggleMagnet:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.unknown
+key_key.pelena_rift.ability:key.keyboard.z
+key_gui.xaero_enlarge_map:key.keyboard.unknown
+key_key.pelena_angling.book:key.keyboard.u:ALT

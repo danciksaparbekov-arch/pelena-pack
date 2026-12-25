@@ -1,0 +1,8 @@
+name = "pelena_obelisk-0.2.3.jar"
+filename = "pelena_obelisk-0.2.3.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/43daf9cf-pelena_obelisk-0.2.3.jar"
+hash-format = "sha512"
+hash = "43daf9cffa4f7f57eda9c99c4f6b2a35628bfa66c7a7375ba0f1236a3234a7a54729e684eacf0ee3abda6158a7fcf1981c22883fd4440c2883bbd9907232a4da"

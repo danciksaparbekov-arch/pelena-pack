@@ -1,0 +1,8 @@
+name = "pelena_rift_fauna-0.1.10.jar"
+filename = "pelena_rift_fauna-0.1.10.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/6cf3efc3-pelena_rift_fauna-0.1.10.jar"
+hash-format = "sha512"
+hash = "6cf3efc3406d546629d5b8a963e896ebef35e3cb894a21a47d0dbf08416e874634403ded8e1f5708c18212119e227929b8e29270ad61c722662553f2d8886eea"
