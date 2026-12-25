@@ -1,0 +1,8 @@
+name = "pelena_warhead-0.1.2.jar"
+filename = "pelena_warhead-0.1.2.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/8691584e-pelena_warhead-0.1.2.jar"
+hash-format = "sha512"
+hash = "8691584e54e8b52eda8e1c20108fbea825ce97036ce14675019f572bbb9771acd77037dcb49503d2bb47d83eba1f27ea3bdc57b54d910e41c41afda25eb111de"

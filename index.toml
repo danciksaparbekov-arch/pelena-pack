@@ -826,8 +826,8 @@ hash = "701288f5e7c2dae9f7b3b0e6b4e67f913d777f8f195c8d0d81d05f5f0298f61d"
 metafile = true
 
 [[files]]
-file = "mods/pelena-0.24.6.pw.toml"
-hash = "58d708ccc8a554c13113056929405c2169500255a0d8ecf7c6847d344720674e"
+file = "mods/pelena-0.24.7.pw.toml"
+hash = "3473fb4f4987adddfb0d9fa6691f767281f4fed8ab58714d2518516b69ad720c"
 metafile = true
 
 [[files]]
@@ -851,8 +851,8 @@ hash = "ed90f629a2dc844edc3d7dc9c7acbc3da31170c21b78ef691b7e590d644f3ac4"
 metafile = true
 
 [[files]]
-file = "mods/pelena_atlas-0.5.3.pw.toml"
-hash = "bf4cdb65718bfa2e457da12f4fb85b75a32fef0a3a1935b42e89afe87e96c04f"
+file = "mods/pelena_atlas-0.5.4.pw.toml"
+hash = "1cfba355a86ba42197f45c9001bc6fb9fed88f45aa627fa594691cba45366883"
 metafile = true
 
 [[files]]
@@ -866,8 +866,13 @@ hash = "79a973641d9ad30bf26a153cd8450dafdbb18148695e0b800efeb13423483624"
 metafile = true
 
 [[files]]
-file = "mods/pelena_city-0.3.3.pw.toml"
-hash = "d1bc76d187be560bfd55ce19c4fe2c925a6a6545f5d39279d65739ac7f1c0cf0"
+file = "mods/pelena_casino-0.2.0.pw.toml"
+hash = "75418fcb6b5628b7bacc4e52d151bbe98afaecff0160c1c484efa3a2991fc669"
+metafile = true
+
+[[files]]
+file = "mods/pelena_city-0.3.4.pw.toml"
+hash = "067abd31654173a3c782c9ef2e5d45142ad5aace14df40953a6aebd52303bafd"
 metafile = true
 
 [[files]]
@@ -886,8 +891,8 @@ hash = "f7e1bafa13ac0fcb461a562938243941f2ac046406886b52eb0771150d839523"
 metafile = true
 
 [[files]]
-file = "mods/pelena_faith-0.2.4.pw.toml"
-hash = "5914ffde60b16e04c4e167d9817a3484798cd4e2df49179c7f474c3c916d26e1"
+file = "mods/pelena_faith-0.3.3.pw.toml"
+hash = "a64ea82fac11220ab276edc32824b2f6c84eae7d96b95a74fecbdb6cf1f29ffe"
 metafile = true
 
 [[files]]
@@ -896,8 +901,8 @@ hash = "435a044913b14771ce15545cef4018fbfa61b9f4ca6117991d1fbbf4b7af28ef"
 metafile = true
 
 [[files]]
-file = "mods/pelena_fuel-0.2.5.pw.toml"
-hash = "e5949a6aa9cd08c58d9d15bfed70c6cbdfa062a49bc9689c3ff3595cb3643f37"
+file = "mods/pelena_fuel-0.2.6.pw.toml"
+hash = "f1f416eac645daf9912011c213bbe6de4d046e09a81f97951ec68948312e039e"
 metafile = true
 
 [[files]]
@@ -906,8 +911,8 @@ hash = "9085e1aaeaef3095b620fb06cf979c5c208f3cd232ac595659d6cd579614a4ef"
 metafile = true
 
 [[files]]
-file = "mods/pelena_gunnery-0.4.6.pw.toml"
-hash = "cd73b34a5f91c632080e034c34365877ca2cb322e2547e4e382b7fd490c41004"
+file = "mods/pelena_gunnery-0.4.7.pw.toml"
+hash = "5f18b0b13ff49057a1a5159382a7d2563a5de541a34b8374cc558dfb54da2e9c"
 metafile = true
 
 [[files]]
@@ -946,8 +951,8 @@ hash = "e3ade105e7ddbdba80f709154809b879bcf0c1bf40b915a18cedc9b65f18319b"
 metafile = true
 
 [[files]]
-file = "mods/pelena_rift-0.6.2.pw.toml"
-hash = "009a8969f51244947236a47115bdbdea2d561c90ab2da49e4f31642bbeaddcea"
+file = "mods/pelena_rift-0.7.2.pw.toml"
+hash = "64341575402a28f3fbd0089c28ce37bcfe9a273fa3aa00c126cb517b343c61a4"
 metafile = true
 
 [[files]]
@@ -976,8 +981,8 @@ hash = "19e6581cd883bc4ef5bfb7867968f2ab46f2dfab3125f2a06fb5e3b7ed1dbaae"
 metafile = true
 
 [[files]]
-file = "mods/pelena_warhead-0.1.1.pw.toml"
-hash = "65fd3decb109029e13a8319d7e69c7405df18f2a0c6873ffe6ea510a2254a1c0"
+file = "mods/pelena_warhead-0.1.2.pw.toml"
+hash = "92a6c8ca3fba00ab5b154fe872f0f2fc4e496bc9b0c28e3da3c5a53615db6693"
 metafile = true
 
 [[files]]
@@ -986,8 +991,8 @@ hash = "6b453f048ae1986b414963c2b8edda457e2898700694bc02ef3ec6685af57833"
 metafile = true
 
 [[files]]
-file = "mods/pelena_world-0.1.4.pw.toml"
-hash = "7f88d046bc7e4f432e91a4f3446e7763108f828843e8d5bd76b5b5974f94117b"
+file = "mods/pelena_world-0.1.5.pw.toml"
+hash = "cc42fa1bcf425cf32a38653e8992292433959ac958de0e9b6fdb7baf5313d145"
 metafile = true
 
 [[files]]

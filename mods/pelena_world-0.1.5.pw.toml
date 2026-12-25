@@ -1,0 +1,8 @@
+name = "pelena_world-0.1.5.jar"
+filename = "pelena_world-0.1.5.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/9a00d7c3-pelena_world-0.1.5.jar"
+hash-format = "sha512"
+hash = "9a00d7c3dd80f69c14c56c3ad91350f32f5958b7eb6c92e5dee9ff11bb1237b59d3e85349a110b95e0ad05aa495c16015a6767be43866f1aa5f5a5dda9f4f875"
