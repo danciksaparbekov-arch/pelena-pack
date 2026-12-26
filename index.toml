@@ -936,8 +936,8 @@ hash = "16d90fec5cdb59faac8e24711409d60125fd53c1f7ad1fbc4da1ff4fac14c547"
 metafile = true
 
 [[files]]
-file = "mods/pelena_monsters-0.1.0.pw.toml"
-hash = "41fb0ea61c7da6533ad5a5782e8b8977ef192962c54ee63a278a490fb363a7de"
+file = "mods/pelena_monsters-0.2.0.pw.toml"
+hash = "391a67f80a4e5aff18b45f5cc7f1e8de300f02334e313724a625d371731bcb09"
 metafile = true
 
 [[files]]
