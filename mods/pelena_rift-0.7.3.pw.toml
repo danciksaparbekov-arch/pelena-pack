@@ -1,0 +1,8 @@
+name = "pelena_rift-0.7.3.jar"
+filename = "pelena_rift-0.7.3.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/e102954e-pelena_rift-0.7.3.jar"
+hash-format = "sha512"
+hash = "e102954e8a305c5954a19a77f8e41b26a58b5abef54fd31788095e8736eaa58f1517d880351fbf6689f7ac714e02f3a462580c56e6de150218d1b7c45e44dfa6"

@@ -1,8 +1,0 @@
-name = "pelena-0.25.0.jar"
-filename = "pelena-0.25.0.jar"
-side = "both"
-
-[download]
-url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/8ffe14a4-pelena-0.25.0.jar"
-hash-format = "sha512"
-hash = "8ffe14a469a487c729cbc5f8ff9fdfb189a3f88ad4d7e8f93ec871b5e021e22f3e951c8776c038635ff238d5d0adfb92356382790a13f51985aa3fceaf8dd3e3"

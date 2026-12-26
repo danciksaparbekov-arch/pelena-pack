@@ -1,0 +1,8 @@
+name = "pelena_depths-0.1.3.jar"
+filename = "pelena_depths-0.1.3.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/e6181148-pelena_depths-0.1.3.jar"
+hash-format = "sha512"
+hash = "e618114884970b9c9a948a1f87c027e6e04a3afa2a4f90e1c3309e811d9affe05e38208bc3be006354668e1d9890efa99da74c3712d112aa589da538da6a4e96"

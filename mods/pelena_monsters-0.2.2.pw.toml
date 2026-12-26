@@ -1,0 +1,8 @@
+name = "pelena_monsters-0.2.2.jar"
+filename = "pelena_monsters-0.2.2.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/359a7c68-pelena_monsters-0.2.2.jar"
+hash-format = "sha512"
+hash = "359a7c6812ebf3311201918dd5b282470fbf175be9daa34ed460f72260af54d3f8cef82c8398353f03a9fd028b5dd3b3bdbe4d74dd8a21d22deca76a47ad3865"

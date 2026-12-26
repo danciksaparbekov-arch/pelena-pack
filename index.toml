@@ -74,7 +74,7 @@ hash = "45acd81ba7b8bd07f147fa60cebadbfd6f41c20565c5d9956365a5b84a09b6c4"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "f817f138f084b1c8569c0a01d893a5d55ba6093b6ee98f0073a4cafe25889af1"
+hash = "36f8e08ce860787b29183def748613037c0066e86ff642e685c559ae92bff8a4"
 
 [[files]]
 file = "config/hbm.cfg"
@@ -826,8 +826,8 @@ hash = "701288f5e7c2dae9f7b3b0e6b4e67f913d777f8f195c8d0d81d05f5f0298f61d"
 metafile = true
 
 [[files]]
-file = "mods/pelena-0.25.0.pw.toml"
-hash = "c97900a1ca3b9d7d6e2ae009747a614c3c6b7c849087d30f7f0627e511725678"
+file = "mods/pelena-0.26.0.pw.toml"
+hash = "31acf6769a3e95e42218ccba4cfdead8dcd8f2c06a9efc5fcd501abb0575968b"
 metafile = true
 
 [[files]]
@@ -861,8 +861,8 @@ hash = "5aca0cbe5321be30ada5802996f959f65139ff21ec7ed2b0461ec6ce8389587b"
 metafile = true
 
 [[files]]
-file = "mods/pelena_bosses-0.2.1.pw.toml"
-hash = "79a973641d9ad30bf26a153cd8450dafdbb18148695e0b800efeb13423483624"
+file = "mods/pelena_bosses-0.2.2.pw.toml"
+hash = "e7b17d00c6ba5685728e81d155ac76f93c5325f3cd4fb2a6f87be36075f55d5b"
 metafile = true
 
 [[files]]
@@ -881,8 +881,8 @@ hash = "900fe52bc5e269cbd20ff20e02d3ddc09a603904a6d4bed7728e140a93bd51f2"
 metafile = true
 
 [[files]]
-file = "mods/pelena_depths-0.1.2.pw.toml"
-hash = "cfc8fdc6794bbfe673ed9cb3e8922d41732de62fdc97f33688619f9ddd8e4650"
+file = "mods/pelena_depths-0.1.3.pw.toml"
+hash = "0a4f64487ea4e03673eebb552e80b25d7791d6d05f82a883e0c98d9f9d32dc59"
 metafile = true
 
 [[files]]
@@ -891,8 +891,8 @@ hash = "f7e1bafa13ac0fcb461a562938243941f2ac046406886b52eb0771150d839523"
 metafile = true
 
 [[files]]
-file = "mods/pelena_faith-0.3.3.pw.toml"
-hash = "a64ea82fac11220ab276edc32824b2f6c84eae7d96b95a74fecbdb6cf1f29ffe"
+file = "mods/pelena_faith-0.3.4.pw.toml"
+hash = "555876fde96d2aee052d1bef95eac6d02f2cd7a1db573f2e739ff8e252ded792"
 metafile = true
 
 [[files]]
@@ -911,8 +911,8 @@ hash = "9085e1aaeaef3095b620fb06cf979c5c208f3cd232ac595659d6cd579614a4ef"
 metafile = true
 
 [[files]]
-file = "mods/pelena_gunnery-0.5.0.pw.toml"
-hash = "14551c790e39927982174c8f4d263f8459ff6a4fa7bc1b3779a31944bf0899f6"
+file = "mods/pelena_gunnery-0.5.1.pw.toml"
+hash = "a61e1c99e700502eb50fab97e462f7c73e6cb38799b4d1b6145ca415fe3ae057"
 metafile = true
 
 [[files]]
@@ -926,8 +926,8 @@ hash = "eb48dcff8e13ed6b0c248434140ebc626b6f19b8736cd4f0c5e59197d309744b"
 metafile = true
 
 [[files]]
-file = "mods/pelena_mapgen-0.22.2.pw.toml"
-hash = "ed5372b0601e3ea1c3d593c7ab3fa7b0e3f2fefa82210955ea1077c1764b31b5"
+file = "mods/pelena_mapgen-0.23.0.pw.toml"
+hash = "28e0bf32ecb7399e966a5a652a7e29e6079035352816d400e38827a951db9199"
 metafile = true
 
 [[files]]
@@ -936,8 +936,8 @@ hash = "16d90fec5cdb59faac8e24711409d60125fd53c1f7ad1fbc4da1ff4fac14c547"
 metafile = true
 
 [[files]]
-file = "mods/pelena_monsters-0.2.1.pw.toml"
-hash = "6df74632d2eb5573c4cd3b039f35d718bf38a92087d5e5d8eba6aa7dfa554c0d"
+file = "mods/pelena_monsters-0.2.2.pw.toml"
+hash = "4136a371cb146fbf27fa7655acb61c3456ae18eb12513d2d5ab6fb2421f71559"
 metafile = true
 
 [[files]]
@@ -951,8 +951,8 @@ hash = "e3ade105e7ddbdba80f709154809b879bcf0c1bf40b915a18cedc9b65f18319b"
 metafile = true
 
 [[files]]
-file = "mods/pelena_rift-0.7.2.pw.toml"
-hash = "64341575402a28f3fbd0089c28ce37bcfe9a273fa3aa00c126cb517b343c61a4"
+file = "mods/pelena_rift-0.7.3.pw.toml"
+hash = "cd0ebf16047517573617e84f5877061d6e1f2f63954942e4b8778c5a48c5b87d"
 metafile = true
 
 [[files]]
@@ -971,8 +971,8 @@ hash = "e47d90cbf916cac039d6981be69f7d8e39c13b12068624519e4091cd96975697"
 metafile = true
 
 [[files]]
-file = "mods/pelena_voidhunt-0.2.5.pw.toml"
-hash = "9e15a47557c02580768b3c4d375809fe4099ff85de8bfc3c007f138ec1f5f5b5"
+file = "mods/pelena_voidhunt-0.2.6.pw.toml"
+hash = "a3bf1e4957c11c8ca2f2c7df8f2869545dd05252a193135ad356a4523450c0ad"
 metafile = true
 
 [[files]]
@@ -986,8 +986,8 @@ hash = "92a6c8ca3fba00ab5b154fe872f0f2fc4e496bc9b0c28e3da3c5a53615db6693"
 metafile = true
 
 [[files]]
-file = "mods/pelena_wildbosses-0.2.1.pw.toml"
-hash = "6b453f048ae1986b414963c2b8edda457e2898700694bc02ef3ec6685af57833"
+file = "mods/pelena_wildbosses-0.2.2.pw.toml"
+hash = "88320a0c705232b34604a6229173d4f9898b2d40e6705641134e22dfc3a64672"
 metafile = true
 
 [[files]]

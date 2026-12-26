@@ -1,0 +1,8 @@
+name = "pelena_bosses-0.2.2.jar"
+filename = "pelena_bosses-0.2.2.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/896f4aa0-pelena_bosses-0.2.2.jar"
+hash-format = "sha512"
+hash = "896f4aa0100c14d02c86a58f826b36cb1c589c41a07c6f078e4ab20ef17dbdbc3973e476e22e55c32981986009b56b3543cd3af3998abce213985a35e361d28c"
