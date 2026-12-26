@@ -38,7 +38,7 @@ hash = "9b1b093f6d96fc79d0d6cfc71aa181bc04d7388092c02b347d110748b746b61d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/flight_school.snbt"
-hash = "a9b894474323ebf6353d961133b494cf19bd8a5dee3ec7439c00876e7dfa9f8c"
+hash = "ac090892a7f8d5b0d63885539d0193acbbaa11a21044ba4a8cb022b86f04a13c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/gunner.snbt"
@@ -62,7 +62,7 @@ hash = "e5914b2c0e9c709df920d4fc33fdee7ff495b623749118eff069d82aacf598fa"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/sky_home.snbt"
-hash = "32de60f5fc0af0b6ebe01dea305edceef2d50791d200672561d388b5c8b332b8"
+hash = "cc36a3cb8443a9ed87ba0c9cb431b7bc8c0bb766d95e4deb44366bbbafb10e31"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/sorties.snbt"
@@ -74,7 +74,7 @@ hash = "45acd81ba7b8bd07f147fa60cebadbfd6f41c20565c5d9956365a5b84a09b6c4"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "7eeea59d9b35ee67f078b149968bd68fd82f9e89bf4bd79ce04717b7467702a3"
+hash = "f817f138f084b1c8569c0a01d893a5d55ba6093b6ee98f0073a4cafe25889af1"
 
 [[files]]
 file = "config/hbm.cfg"
@@ -826,8 +826,8 @@ hash = "701288f5e7c2dae9f7b3b0e6b4e67f913d777f8f195c8d0d81d05f5f0298f61d"
 metafile = true
 
 [[files]]
-file = "mods/pelena-0.24.7.pw.toml"
-hash = "3473fb4f4987adddfb0d9fa6691f767281f4fed8ab58714d2518516b69ad720c"
+file = "mods/pelena-0.25.0.pw.toml"
+hash = "c97900a1ca3b9d7d6e2ae009747a614c3c6b7c849087d30f7f0627e511725678"
 metafile = true
 
 [[files]]
@@ -866,8 +866,8 @@ hash = "79a973641d9ad30bf26a153cd8450dafdbb18148695e0b800efeb13423483624"
 metafile = true
 
 [[files]]
-file = "mods/pelena_casino-0.2.0.pw.toml"
-hash = "75418fcb6b5628b7bacc4e52d151bbe98afaecff0160c1c484efa3a2991fc669"
+file = "mods/pelena_casino-0.2.1.pw.toml"
+hash = "02a0459ca76cae75f63ac999e3571fb212cd820847ff2d56f960e94239f3c2db"
 metafile = true
 
 [[files]]
@@ -911,8 +911,8 @@ hash = "9085e1aaeaef3095b620fb06cf979c5c208f3cd232ac595659d6cd579614a4ef"
 metafile = true
 
 [[files]]
-file = "mods/pelena_gunnery-0.4.7.pw.toml"
-hash = "5f18b0b13ff49057a1a5159382a7d2563a5de541a34b8374cc558dfb54da2e9c"
+file = "mods/pelena_gunnery-0.5.0.pw.toml"
+hash = "14551c790e39927982174c8f4d263f8459ff6a4fa7bc1b3779a31944bf0899f6"
 metafile = true
 
 [[files]]
@@ -1356,7 +1356,7 @@ hash = "e326d04e612a62ebcd8d19f26ea0b343615d2b097cac946f6b8afbc5d1549ea1"
 
 [[files]]
 file = "schematics/pelena_starter_ship.nbt"
-hash = "dbe0364874dde2d909a8a17b09c632e965bcfa628fa257dc0a19508676daf1c1"
+hash = "e158c17ff8784e0b2e3af5837592df6b37821ebd6551e1f4ed1ac3571903958c"
 
 [[files]]
 file = "tacz/tg2_techguns.pw.toml"

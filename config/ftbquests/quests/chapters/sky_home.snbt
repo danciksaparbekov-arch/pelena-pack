@@ -344,10 +344,12 @@
 			id: "3CD221F6DE5EFE8A"
 			tasks: [
 				{
-					advancement: "simulated:unpowered_steering"
-					criterion: ""
 					id: "7D3BF70391977B95"
-					type: "advancement"
+					item: {
+						count: 1
+						id: "simulated:steering_wheel"
+					}
+					type: "item"
 				}
 			]
 			x: 12.0d

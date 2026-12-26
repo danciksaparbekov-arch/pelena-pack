@@ -111,10 +111,8 @@
 			]
 			tasks: [
 				{
-					advancement: "simulated:unpowered_steering"
-					criterion: ""
 					id: "1FB65C41AF058BDB"
-					type: "advancement"
+					type: "checkmark"
 				}
 			]
 			x: 4.0d
