@@ -871,8 +871,8 @@ hash = "75418fcb6b5628b7bacc4e52d151bbe98afaecff0160c1c484efa3a2991fc669"
 metafile = true
 
 [[files]]
-file = "mods/pelena_city-0.3.4.pw.toml"
-hash = "067abd31654173a3c782c9ef2e5d45142ad5aace14df40953a6aebd52303bafd"
+file = "mods/pelena_city-0.3.5.pw.toml"
+hash = "cef60a20f0f240fe65f000f283b8807075d7516188e839eef3be897da3fbc583"
 metafile = true
 
 [[files]]
