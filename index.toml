@@ -74,7 +74,7 @@ hash = "45acd81ba7b8bd07f147fa60cebadbfd6f41c20565c5d9956365a5b84a09b6c4"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "36f8e08ce860787b29183def748613037c0066e86ff642e685c559ae92bff8a4"
+hash = "8d585e4e6d96618fcfca63b4b75dde46e5355f58feda507c80fff92695752210"
 
 [[files]]
 file = "config/hbm.cfg"
@@ -920,8 +920,8 @@ hash = "9085e1aaeaef3095b620fb06cf979c5c208f3cd232ac595659d6cd579614a4ef"
 metafile = true
 
 [[files]]
-file = "mods/pelena_gunnery-0.5.1.pw.toml"
-hash = "a61e1c99e700502eb50fab97e462f7c73e6cb38799b4d1b6145ca415fe3ae057"
+file = "mods/pelena_gunnery-0.5.2.pw.toml"
+hash = "55c2d7b5914b1b7f2cd4f887fb12d6868c73d42612b15e54626734990c837cd8"
 metafile = true
 
 [[files]]
