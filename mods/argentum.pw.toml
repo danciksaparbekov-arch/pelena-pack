@@ -1,0 +1,8 @@
+name = "Argentum"
+filename = "argentum-1.0.19.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10512/143/argentum-1.0.19.jar"
+hash-format = "sha512"
+hash = "e9127e2c00fdc2dea32d9897f0f76b6a3ed25eaa909b48d97e78fcb68e2839f369be86ad9a2c922a0d04ec5214ae4953502539dfb4face04c01336c86a6018f1"

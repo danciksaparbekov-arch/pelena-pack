@@ -134,6 +134,10 @@ file = "config/puffish_skills/config.json"
 hash = "28388079229e404155d6a6bac0ff88cc5d8bc5c1517e0ba1afe28db563d8f699"
 
 [[files]]
+file = "config/silicium.properties"
+hash = "c4de6d0a7a13283a9a6f47f4b20111ea5322a172fbed8d7211a7f9448be4afb0"
+
+[[files]]
 file = "config/soviet_era2_config.toml"
 hash = "0dd64cdad901c6c2fd8f24baa3a0d15bc9996d38a2c2a26e3c4cec9830103b68"
 
@@ -208,6 +212,11 @@ metafile = true
 [[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "581b620d35bb51765a3bfc65ec243a3a6d1a51ee4f6e6e207f28d9440c6dacab"
+metafile = true
+
+[[files]]
+file = "mods/argentum.pw.toml"
+hash = "4ef81de45a3efbe1bb43b59bd4527701dc0e2a98a8d21b628b1ce500aa131151"
 metafile = true
 
 [[files]]
@@ -826,8 +835,8 @@ hash = "701288f5e7c2dae9f7b3b0e6b4e67f913d777f8f195c8d0d81d05f5f0298f61d"
 metafile = true
 
 [[files]]
-file = "mods/pelena-0.26.0.pw.toml"
-hash = "31acf6769a3e95e42218ccba4cfdead8dcd8f2c06a9efc5fcd501abb0575968b"
+file = "mods/pelena-0.26.1.pw.toml"
+hash = "efa7a5366d15764c0fe18c284e0077c2365b391aacdd89ae6cd23a7611013a48"
 metafile = true
 
 [[files]]
@@ -921,8 +930,8 @@ hash = "4a16b9f178b7a7dddb2d7a05fc92b55d22c160deccd9773d271bc085e7abab23"
 metafile = true
 
 [[files]]
-file = "mods/pelena_leviathan-0.2.6.pw.toml"
-hash = "eb48dcff8e13ed6b0c248434140ebc626b6f19b8736cd4f0c5e59197d309744b"
+file = "mods/pelena_leviathan-0.2.7.pw.toml"
+hash = "0cff3cd05ac44cfa1861ba7a082a3f566a0748f774c1d1755120313504b90371"
 metafile = true
 
 [[files]]
@@ -1093,6 +1102,11 @@ metafile = true
 [[files]]
 file = "mods/shield-api.pw.toml"
 hash = "dc050dfab3ae2a25fd45a99b8d3a60d92beecd4ea122f8e15ee709a46fc2000a"
+metafile = true
+
+[[files]]
+file = "mods/silicium.pw.toml"
+hash = "3dc9e3d9d78771d2de3a63e441188e79ec06efd3a91abfa7e0884ef523fd601d"
 metafile = true
 
 [[files]]

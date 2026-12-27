@@ -1,0 +1,8 @@
+name = "Silicium"
+filename = "silicium-1.3.9.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10513/31/silicium-1.3.9.jar"
+hash-format = "sha512"
+hash = "25938fa084a2ce0753e963d6581e1e3451167b0f3b2029e1a64c20bd79dc831aa842642ad012d2916d49c0a473bfb24280639f38e51abc749b48e4f6d0fd571d"
