@@ -74,7 +74,7 @@ hash = "45acd81ba7b8bd07f147fa60cebadbfd6f41c20565c5d9956365a5b84a09b6c4"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "8d585e4e6d96618fcfca63b4b75dde46e5355f58feda507c80fff92695752210"
+hash = "395ca5a800afc2ccd5ff8637e092469a44959f3cc4e20bfa4696d10e7249fb1c"
 
 [[files]]
 file = "config/hbm.cfg"
@@ -672,11 +672,6 @@ metafile = true
 [[files]]
 file = "mods/ironsspellbooks-ui.pw.toml"
 hash = "0569a5b7c076b04453ed0a4252221f7dac27a8aa5185a0c9093bfc573235b617"
-metafile = true
-
-[[files]]
-file = "mods/jade.pw.toml"
-hash = "8327f4a1d1bd5d602ba6e3f69c56aa71517dd67af57e6a0f0b8f211e73746f76"
 metafile = true
 
 [[files]]
