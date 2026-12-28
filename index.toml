@@ -880,8 +880,8 @@ hash = "02a0459ca76cae75f63ac999e3571fb212cd820847ff2d56f960e94239f3c2db"
 metafile = true
 
 [[files]]
-file = "mods/pelena_city-0.3.5.pw.toml"
-hash = "cef60a20f0f240fe65f000f283b8807075d7516188e839eef3be897da3fbc583"
+file = "mods/pelena_city-0.3.6.pw.toml"
+hash = "8c01055131ccbc88a3158c3b0075b20c27f882e1eb48f7821cb8cc279edf761b"
 metafile = true
 
 [[files]]
@@ -900,8 +900,8 @@ hash = "f7e1bafa13ac0fcb461a562938243941f2ac046406886b52eb0771150d839523"
 metafile = true
 
 [[files]]
-file = "mods/pelena_faith-0.3.4.pw.toml"
-hash = "555876fde96d2aee052d1bef95eac6d02f2cd7a1db573f2e739ff8e252ded792"
+file = "mods/pelena_faith-0.3.5.pw.toml"
+hash = "8b08e0d43e3e18da8055fa0096288f18ce5125444df460c423c51d87c15254cf"
 metafile = true
 
 [[files]]
