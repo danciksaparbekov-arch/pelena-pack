@@ -74,7 +74,7 @@ hash = "45acd81ba7b8bd07f147fa60cebadbfd6f41c20565c5d9956365a5b84a09b6c4"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "395ca5a800afc2ccd5ff8637e092469a44959f3cc4e20bfa4696d10e7249fb1c"
+hash = "bcaf680e037e639d50dd5a8692605d9b8b2b2834b56d81335b5f79b874bbcf90"
 
 [[files]]
 file = "config/hbm.cfg"
@@ -91,6 +91,10 @@ hash = "9c544360120243c4bf9c56c036436fb7aa271fb3c8eb43b966bd2ed90ca3c49b"
 [[files]]
 file = "config/obscuria/aquamirae-early.json"
 hash = "95a6ce1a5c2bfdfc3c2842a171b34ddbbd69536c54521edce3086db3b4b4134c"
+
+[[files]]
+file = "config/pelena_menu.json"
+hash = "12421c8492b3e25da8bf5ef4592eb6f8129f0f50526233e99bbc9c875f942155"
 
 [[files]]
 file = "config/psychedelicraft_client.json"
@@ -830,8 +834,8 @@ hash = "701288f5e7c2dae9f7b3b0e6b4e67f913d777f8f195c8d0d81d05f5f0298f61d"
 metafile = true
 
 [[files]]
-file = "mods/pelena-0.26.2.pw.toml"
-hash = "8e8cbfd3ac80b42cd490da491d0230e0827d707accb4b3dad5bb56b0bb75612a"
+file = "mods/pelena-0.26.3.pw.toml"
+hash = "207d492896e630af3b0fa06cab1e9847fc7c27d9cb35db8ac85673e05b5b7d10"
 metafile = true
 
 [[files]]
@@ -865,8 +869,8 @@ hash = "5aca0cbe5321be30ada5802996f959f65139ff21ec7ed2b0461ec6ce8389587b"
 metafile = true
 
 [[files]]
-file = "mods/pelena_bosses-0.2.2.pw.toml"
-hash = "e7b17d00c6ba5685728e81d155ac76f93c5325f3cd4fb2a6f87be36075f55d5b"
+file = "mods/pelena_bosses-0.2.3.pw.toml"
+hash = "2f374a30746db7497e45fbb68eb890bb62d48f163106ea7930feb9cdfc2982e2"
 metafile = true
 
 [[files]]
@@ -915,8 +919,8 @@ hash = "9085e1aaeaef3095b620fb06cf979c5c208f3cd232ac595659d6cd579614a4ef"
 metafile = true
 
 [[files]]
-file = "mods/pelena_gunnery-0.5.2.pw.toml"
-hash = "55c2d7b5914b1b7f2cd4f887fb12d6868c73d42612b15e54626734990c837cd8"
+file = "mods/pelena_gunnery-0.5.3.pw.toml"
+hash = "a609ac859d2a396223af34853a4ea45658a5aebde2a2d00be6e367d4f15064be"
 metafile = true
 
 [[files]]
@@ -935,8 +939,8 @@ hash = "28e0bf32ecb7399e966a5a652a7e29e6079035352816d400e38827a951db9199"
 metafile = true
 
 [[files]]
-file = "mods/pelena_menu-0.3.4.pw.toml"
-hash = "16d90fec5cdb59faac8e24711409d60125fd53c1f7ad1fbc4da1ff4fac14c547"
+file = "mods/pelena_menu-0.4.0.pw.toml"
+hash = "51d7b04017ed01b056fc24b6563bcfb915d25219d50043fe9ff7822c6ed3e40f"
 metafile = true
 
 [[files]]
@@ -1375,7 +1379,7 @@ hash = "e326d04e612a62ebcd8d19f26ea0b343615d2b097cac946f6b8afbc5d1549ea1"
 
 [[files]]
 file = "schematics/pelena_starter_ship.nbt"
-hash = "e158c17ff8784e0b2e3af5837592df6b37821ebd6551e1f4ed1ac3571903958c"
+hash = "a60f1b53f510bdd66253c194d88a230a7cc80ae3ffc45382f094d1b706befc15"
 
 [[files]]
 file = "tacz/tg2_techguns.pw.toml"
