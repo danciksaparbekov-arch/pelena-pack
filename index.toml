@@ -310,6 +310,11 @@ hash = "73738235a5043571dbe4e37c2e6a452c3b0aed29415c31ba2e89f678b9a8920f"
 metafile = true
 
 [[files]]
+file = "mods/controlling.pw.toml"
+hash = "3500d9386f602660226b29f6d0835629278ee2c523ff82b8dd300cb3b3cac40e"
+metafile = true
+
+[[files]]
 file = "mods/copycats.pw.toml"
 hash = "37ca2ff77795d13015167c6a8a34eccb32da344e524070ad3b4907faf70aa7fc"
 metafile = true
@@ -542,11 +547,6 @@ metafile = true
 [[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "3810305094d0f64858f8886ab35b28d5497c645cabdb5de18e2a0d50f0c1f33d"
-metafile = true
-
-[[files]]
-file = "mods/figura.pw.toml"
-hash = "51fbc50b03da4ad79c4e25f333f9cd1c819050dc96de23989a9d1e2b8014cc05"
 metafile = true
 
 [[files]]
@@ -830,8 +830,8 @@ hash = "701288f5e7c2dae9f7b3b0e6b4e67f913d777f8f195c8d0d81d05f5f0298f61d"
 metafile = true
 
 [[files]]
-file = "mods/pelena-0.26.1.pw.toml"
-hash = "efa7a5366d15764c0fe18c284e0077c2365b391aacdd89ae6cd23a7611013a48"
+file = "mods/pelena-0.26.2.pw.toml"
+hash = "8e8cbfd3ac80b42cd490da491d0230e0827d707accb4b3dad5bb56b0bb75612a"
 metafile = true
 
 [[files]]
@@ -905,8 +905,8 @@ hash = "435a044913b14771ce15545cef4018fbfa61b9f4ca6117991d1fbbf4b7af28ef"
 metafile = true
 
 [[files]]
-file = "mods/pelena_fuel-0.2.6.pw.toml"
-hash = "f1f416eac645daf9912011c213bbe6de4d046e09a81f97951ec68948312e039e"
+file = "mods/pelena_fuel-0.2.7.pw.toml"
+hash = "a614d7cbdec90d46e72b1d49c9047f54c9c61226ff9e365236a14547ddf472d0"
 metafile = true
 
 [[files]]
@@ -962,6 +962,11 @@ metafile = true
 [[files]]
 file = "mods/pelena_rift_fauna-0.1.10.pw.toml"
 hash = "e09f0291148fe7fac1127716565c903b163981328f6f366f03755e1fea91a7a2"
+metafile = true
+
+[[files]]
+file = "mods/pelena_ru-0.1.0.pw.toml"
+hash = "b2ec55cc3f8d8b5180f73d2cb8d9d5a4b05f39e75345d13d0e1d8463bf193924"
 metafile = true
 
 [[files]]
@@ -1087,6 +1092,11 @@ metafile = true
 [[files]]
 file = "mods/sablecompat.pw.toml"
 hash = "deee3afc4491924169dcb5e26c602d1301adcd5b04cb1de8e2fccea5115ab840"
+metafile = true
+
+[[files]]
+file = "mods/searchables.pw.toml"
+hash = "f8efe4bd95c14733fc778fd5ab18b57a849af49e330515fce72461a99bd5070c"
 metafile = true
 
 [[files]]
