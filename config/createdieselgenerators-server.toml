@@ -1,0 +1,4 @@
+# Наши настройки Diesel Generators; остальное мод допишет сам. При выпуске положить в pack/overrides/config.
+["Server Configs"."Diesel Engines"]
+	# Турбонаддув удваивает мощность — пусть удваивает и расход (в моде — без изменений, 1.0)
+	"Turbocharged Diesel Engine Burn Rate Multiplier" = 2.0

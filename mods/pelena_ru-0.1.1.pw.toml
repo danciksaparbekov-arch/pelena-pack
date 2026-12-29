@@ -1,0 +1,8 @@
+name = "pelena_ru-0.1.1.jar"
+filename = "pelena_ru-0.1.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/70948b67-pelena_ru-0.1.1.jar"
+hash-format = "sha512"
+hash = "70948b67c1365cb3b0bc195c30ac6882242d8eb2b5095f381a1eee1e0a82bd584367446c083a1c730c5de8db54e207563e62418aef647894dbeced880d9e59d6"

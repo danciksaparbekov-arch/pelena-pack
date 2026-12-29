@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/createdieselgenerators-server.toml"
+hash = "8bdc92ff80715b0a230f0b1850ca1ba71be28a643035b5b42d8665a883406981"
+
+[[files]]
 file = "config/ctov-common.toml"
 hash = "c1d165d3127909e6c38637cd52e7481d53b627162e3e282a175b26f4ab650e47"
 
@@ -94,7 +98,7 @@ hash = "95a6ce1a5c2bfdfc3c2842a171b34ddbbd69536c54521edce3086db3b4b4134c"
 
 [[files]]
 file = "config/pelena_menu.json"
-hash = "79c3c02592b2ae94e18650f90240a609f2405379dbaa6c212056edc11113d1a7"
+hash = "d248e8b2f4cb2f9940c87f3c9c1252c1f029e3ab02cc6d5a1a65d6d67f19efa2"
 
 [[files]]
 file = "config/psychedelicraft_client.json"
@@ -391,6 +395,11 @@ metafile = true
 [[files]]
 file = "mods/create-deco.pw.toml"
 hash = "1787c6296928b97d0e9bcafd6e52c0c72fe0b8d3ed9cab900bb150f0193c88db"
+metafile = true
+
+[[files]]
+file = "mods/create-diesel-generators.pw.toml"
+hash = "d56424b2ca1258851d09884a4986cdc6feaf3a361bb44fb4e731154a3b5c1507"
 metafile = true
 
 [[files]]
@@ -914,13 +923,13 @@ hash = "539f8e2d677192ce00cf1db3b9dd3bee8beff98144e92af02ecbbbcbd91d4d24"
 metafile = true
 
 [[files]]
-file = "mods/pelena_gearlock-0.2.1.pw.toml"
-hash = "9085e1aaeaef3095b620fb06cf979c5c208f3cd232ac595659d6cd579614a4ef"
+file = "mods/pelena_gearlock-0.2.2.pw.toml"
+hash = "22146063cadae9145eae276ad1f45e825c5e32bb78b69a6a97d11de9122d0c34"
 metafile = true
 
 [[files]]
-file = "mods/pelena_gunnery-0.8.3.pw.toml"
-hash = "c3d1a8bdc2fb6796892794b59e646f7c97dfa4d60d74b27cbf6c002caee8db76"
+file = "mods/pelena_gunnery-0.8.4.pw.toml"
+hash = "68c3bf002399ee4002937b077cf31b21158fad11a5bb49a9c09e9da5d399fe33"
 metafile = true
 
 [[files]]
@@ -974,8 +983,8 @@ hash = "e09f0291148fe7fac1127716565c903b163981328f6f366f03755e1fea91a7a2"
 metafile = true
 
 [[files]]
-file = "mods/pelena_ru-0.1.0.pw.toml"
-hash = "b2ec55cc3f8d8b5180f73d2cb8d9d5a4b05f39e75345d13d0e1d8463bf193924"
+file = "mods/pelena_ru-0.1.1.pw.toml"
+hash = "770977a3ccc6192d7a8d08cfcd3d622184780e65621b1331d3d47ee6745e2062"
 metafile = true
 
 [[files]]
