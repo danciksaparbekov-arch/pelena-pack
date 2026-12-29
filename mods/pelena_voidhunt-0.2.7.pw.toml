@@ -1,0 +1,8 @@
+name = "pelena_voidhunt-0.2.7.jar"
+filename = "pelena_voidhunt-0.2.7.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/5b4a8e28-pelena_voidhunt-0.2.7.jar"
+hash-format = "sha512"
+hash = "5b4a8e28a9aade30c4b6032088a7adf546c252b9e31d19264cb8c26b72b898121944132ed826eaa856a4d681abbfaa20ee35c83b670a44410ab352c39b4a4716"

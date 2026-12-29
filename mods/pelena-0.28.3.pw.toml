@@ -1,0 +1,8 @@
+name = "pelena-0.28.3.jar"
+filename = "pelena-0.28.3.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/2107886a-pelena-0.28.3.jar"
+hash-format = "sha512"
+hash = "2107886acbd8f665b48ff7d6258499220f9e62f49970ac00b463a67c7f1df93a579d49a9e0745268d4f76d4cad2be34f2b25564bc8026f5f355bebd481984dbb"

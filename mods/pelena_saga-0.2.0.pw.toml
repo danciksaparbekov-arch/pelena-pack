@@ -1,8 +1,0 @@
-name = "pelena_saga-0.2.0.jar"
-filename = "pelena_saga-0.2.0.jar"
-side = "both"
-
-[download]
-url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/c40c6cc0-pelena_saga-0.2.0.jar"
-hash-format = "sha512"
-hash = "c40c6cc0db670c4ce541da322d0083cfbd04cf898cdf6bf46fd393cfc7dfe6d99ebc6e21c87704b7718fcd3622b32e75b0c14ed12c1067b45fad89022ec198d6"

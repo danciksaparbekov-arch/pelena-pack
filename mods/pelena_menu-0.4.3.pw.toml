@@ -1,8 +1,0 @@
-name = "pelena_menu-0.4.3.jar"
-filename = "pelena_menu-0.4.3.jar"
-side = "both"
-
-[download]
-url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/702a08da-pelena_menu-0.4.3.jar"
-hash-format = "sha512"
-hash = "702a08da016f6cc4c0a7dedcf7c7cd77d3b99196a6c51eca85fca1e44438f350d7bb8d54f3e68ab92c20296d1e15304bbc6e997c3279e8e2229d956c50303b90"

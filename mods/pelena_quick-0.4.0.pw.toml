@@ -1,0 +1,8 @@
+name = "pelena_quick-0.4.0.jar"
+filename = "pelena_quick-0.4.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/a2f11339-pelena_quick-0.4.0.jar"
+hash-format = "sha512"
+hash = "a2f1133987c521ce0ff85627c4986cad425e43aa8d0136bc15d3eb669424782b0eb4c7848d78d70ff5b04afe9abce1f8541e6e65486ab76095f24565c5a9e36a"

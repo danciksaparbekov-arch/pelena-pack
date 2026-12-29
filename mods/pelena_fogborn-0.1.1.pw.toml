@@ -1,0 +1,8 @@
+name = "pelena_fogborn-0.1.1.jar"
+filename = "pelena_fogborn-0.1.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/6db33652-pelena_fogborn-0.1.1.jar"
+hash-format = "sha512"
+hash = "6db3365227772145437e1d277c89fbff132e1a0967ac03bec226afed70c063539040db95cb5230831e2e8cf6f3d2cbca7b1cffb62e40e46f770cdcd730866fe5"

@@ -1,0 +1,8 @@
+name = "pelena_citygen-0.1.7.jar"
+filename = "pelena_citygen-0.1.7.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/b13f518b-pelena_citygen-0.1.7.jar"
+hash-format = "sha512"
+hash = "b13f518bba43f73ae438a72fd564a56ae2fd02887433b9936c34b7f40688c202d6497910e3817c78f17914ab887efac4e726773698d2fba3be21e2eaf4aa1342"

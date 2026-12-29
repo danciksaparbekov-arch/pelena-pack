@@ -98,7 +98,7 @@ hash = "95a6ce1a5c2bfdfc3c2842a171b34ddbbd69536c54521edce3086db3b4b4134c"
 
 [[files]]
 file = "config/pelena_menu.json"
-hash = "c913ee73eb671b2aa1c6eb6575cca41a884a1132f0cfb2bf791991f6e0772fda"
+hash = "8bfe91b5a6da5e976959c99bd37dfe7106061df5fd1868abee782146d0ddf15e"
 
 [[files]]
 file = "config/psychedelicraft_client.json"
@@ -843,8 +843,8 @@ hash = "701288f5e7c2dae9f7b3b0e6b4e67f913d777f8f195c8d0d81d05f5f0298f61d"
 metafile = true
 
 [[files]]
-file = "mods/pelena-0.28.2.pw.toml"
-hash = "b61f81bbc124be76d62d5a1a0fc377661c0ad654083740f15f35bd3b1a98f37b"
+file = "mods/pelena-0.28.3.pw.toml"
+hash = "923445ac2a445b37f81285ed2ce0b623f595aa877bb87d3202e6f73212aa9239"
 metafile = true
 
 [[files]]
@@ -868,8 +868,8 @@ hash = "ed90f629a2dc844edc3d7dc9c7acbc3da31170c21b78ef691b7e590d644f3ac4"
 metafile = true
 
 [[files]]
-file = "mods/pelena_atlas-0.5.5.pw.toml"
-hash = "0425c1fcc758cc63e554eb717d17c68503819e0b052e3e65a5147a1e3b633921"
+file = "mods/pelena_atlas-0.5.6.pw.toml"
+hash = "77ce5d6c99dae9248b6a6616f62637cd3426b8318eef0dab022fc91f6aa47caa"
 metafile = true
 
 [[files]]
@@ -888,13 +888,13 @@ hash = "e22e2d91f2d6669648f052d345c32af70221d42d9917bad7b85c3c2b88e1c157"
 metafile = true
 
 [[files]]
-file = "mods/pelena_city-0.5.0.pw.toml"
-hash = "7057656601171e839d1135095a03549cb364cefede400c093e67928c5b0f07e2"
+file = "mods/pelena_city-0.5.2.pw.toml"
+hash = "87e8b35a3329eabb68b257bd461d463621bddd0a23a69218245b535d56189e67"
 metafile = true
 
 [[files]]
-file = "mods/pelena_citygen-0.1.6.pw.toml"
-hash = "900fe52bc5e269cbd20ff20e02d3ddc09a603904a6d4bed7728e140a93bd51f2"
+file = "mods/pelena_citygen-0.1.7.pw.toml"
+hash = "1f583e6702f82cb83a0a32f1e9380235d0adadfcfb7adb07d8321489179aa6d4"
 metafile = true
 
 [[files]]
@@ -913,6 +913,11 @@ hash = "851dffb45686547f7c97d1fe8312bb255237b4c79dc71e37c8cd3ef2ea186c5b"
 metafile = true
 
 [[files]]
+file = "mods/pelena_fogborn-0.1.1.pw.toml"
+hash = "1bc919c8a690b6878d4f631e7152490d0db90e6a3aef6956a5bedbbc53cff8d7"
+metafile = true
+
+[[files]]
 file = "mods/pelena_fogmagic-0.1.3.pw.toml"
 hash = "435a044913b14771ce15545cef4018fbfa61b9f4ca6117991d1fbbf4b7af28ef"
 metafile = true
@@ -928,8 +933,8 @@ hash = "22146063cadae9145eae276ad1f45e825c5e32bb78b69a6a97d11de9122d0c34"
 metafile = true
 
 [[files]]
-file = "mods/pelena_gunnery-0.8.5.pw.toml"
-hash = "1c319a161a646f07d6aaa7fd3bc5e2645e05b5c50096611f124e50533a296397"
+file = "mods/pelena_gunnery-0.8.6.pw.toml"
+hash = "2b39b433827a537485f3993446a99cec3147f89878542c132f05f9bdb13249db"
 metafile = true
 
 [[files]]
@@ -948,8 +953,8 @@ hash = "28e0bf32ecb7399e966a5a652a7e29e6079035352816d400e38827a951db9199"
 metafile = true
 
 [[files]]
-file = "mods/pelena_menu-0.4.3.pw.toml"
-hash = "20883fffcc6c7d677eba2637f56c15a7fbfa343f7aa890a24d698aa436182aff"
+file = "mods/pelena_menu-0.4.5.pw.toml"
+hash = "a0ee9b20699ce14499fb02107ae0be6ff922812ab681aae89f98df7d073a2038"
 metafile = true
 
 [[files]]
@@ -963,8 +968,13 @@ hash = "3aff16e979207716caeb8bce18b26adc9c3269b76a710c9fa3500929caa20718"
 metafile = true
 
 [[files]]
-file = "mods/pelena_relics-0.2.0.pw.toml"
-hash = "2683d04dc8d60399618fce9c7b95559adbc8594dbd61a4f14e623d1515df8457"
+file = "mods/pelena_quick-0.4.0.pw.toml"
+hash = "0751d5d4bd3eea011bdee6ac7c2daa242f8503c84fd29df746d5d63190fc0feb"
+metafile = true
+
+[[files]]
+file = "mods/pelena_relics-0.2.1.pw.toml"
+hash = "6bbf8677ac60886088c820fdc9b0aa9d05b6dc84fe4e326a71b408c52adb0e6d"
 metafile = true
 
 [[files]]
@@ -988,8 +998,8 @@ hash = "770977a3ccc6192d7a8d08cfcd3d622184780e65621b1331d3d47ee6745e2062"
 metafile = true
 
 [[files]]
-file = "mods/pelena_saga-0.2.0.pw.toml"
-hash = "359364857b3411f0557127523802e9a444ac994bd40ba28118f1aecef176ec91"
+file = "mods/pelena_saga-0.3.0.pw.toml"
+hash = "3e84e35698412fc5d30a7b623f3ad911e63385882d0ad1a4dfedecb154d3d30e"
 metafile = true
 
 [[files]]
@@ -1003,8 +1013,8 @@ hash = "544ebd224ceb5c522e510d10a8089cefa8bea8f6ab26dec5f702dbaf55402f90"
 metafile = true
 
 [[files]]
-file = "mods/pelena_voidhunt-0.2.6.pw.toml"
-hash = "a3bf1e4957c11c8ca2f2c7df8f2869545dd05252a193135ad356a4523450c0ad"
+file = "mods/pelena_voidhunt-0.2.7.pw.toml"
+hash = "509469296c758ee635c7b3a02d18e5cc19c0d302f510a9b4568fcf12ec515c62"
 metafile = true
 
 [[files]]
