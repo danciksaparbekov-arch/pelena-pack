@@ -1,11 +1,11 @@
 name = "Пелена"
-version = "0.15.6+202612281751"
+version = "0.16.0+202612290051"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "3b8bffcd27fc0e026125230f7816021a8c89c8103b7a066666819f8a5d421fac"
+hash = "26f2c6281d5de1c3e3a4d64597f5ad8b2b07770fea214825929433b07e2dff2b"
 
 [versions]
 minecraft = "1.21.1"
