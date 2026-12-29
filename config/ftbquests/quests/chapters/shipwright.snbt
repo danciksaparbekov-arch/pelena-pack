@@ -333,5 +333,22 @@
 			x: 12.0d
 			y: 0.0d
 		}
+		{
+			dependencies: [
+				"5390CC85F2C07EB1"
+			]
+			icon: {
+				id: "pelena_fuel:storm_anchor_1"
+			}
+			id: "63D2E9476873A6B7"
+			tasks: [
+				{
+					id: "6D3D41578B2BFB40"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
 	]
 }

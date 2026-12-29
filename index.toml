@@ -38,7 +38,7 @@ hash = "9b1b093f6d96fc79d0d6cfc71aa181bc04d7388092c02b347d110748b746b61d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/flight_school.snbt"
-hash = "ac090892a7f8d5b0d63885539d0193acbbaa11a21044ba4a8cb022b86f04a13c"
+hash = "1c24c0b3f2bef6a7139cb97c40db7c18995ff02fbae844083938843303f39c87"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/gunner.snbt"
@@ -58,7 +58,7 @@ hash = "960b022bee61b5b2baf65ad02b21529717cfbb02aafa4afab409ac6872b7dbfb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/shipwright.snbt"
-hash = "e5914b2c0e9c709df920d4fc33fdee7ff495b623749118eff069d82aacf598fa"
+hash = "a55f3f5a1bfbfc115ee8b357f982a7419d3013e847d5750c8f8a84e4fb9806f2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/sky_home.snbt"
@@ -74,7 +74,7 @@ hash = "45acd81ba7b8bd07f147fa60cebadbfd6f41c20565c5d9956365a5b84a09b6c4"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "bcaf680e037e639d50dd5a8692605d9b8b2b2834b56d81335b5f79b874bbcf90"
+hash = "993f8c7aefebae9d02da7ffb8a6b55053b4925d5e936d48be9125c3ceb89b19b"
 
 [[files]]
 file = "config/hbm.cfg"
@@ -94,7 +94,7 @@ hash = "95a6ce1a5c2bfdfc3c2842a171b34ddbbd69536c54521edce3086db3b4b4134c"
 
 [[files]]
 file = "config/pelena_menu.json"
-hash = "34f56be16dc424efe1e1975d1052d8d92b16ce3fe1755e8f05b234c4d97bee12"
+hash = "477673bc0cfd613e3d5b1ea2a7346c7123f6446694d55924b250bd70b45f2c9f"
 
 [[files]]
 file = "config/psychedelicraft_client.json"
@@ -909,8 +909,8 @@ hash = "435a044913b14771ce15545cef4018fbfa61b9f4ca6117991d1fbbf4b7af28ef"
 metafile = true
 
 [[files]]
-file = "mods/pelena_fuel-0.2.12.pw.toml"
-hash = "621a3eafad39947de9a41b8803b6d83b973cbcf8a9dfa23de84d90351ba901fa"
+file = "mods/pelena_fuel-0.2.13.pw.toml"
+hash = "539f8e2d677192ce00cf1db3b9dd3bee8beff98144e92af02ecbbbcbd91d4d24"
 metafile = true
 
 [[files]]
@@ -919,8 +919,8 @@ hash = "9085e1aaeaef3095b620fb06cf979c5c208f3cd232ac595659d6cd579614a4ef"
 metafile = true
 
 [[files]]
-file = "mods/pelena_gunnery-0.7.3.pw.toml"
-hash = "16ffc9473b10dd7b7ba9f4aead934456e5cd90bcc7cfacc1ff8ff2cff8fb1b4e"
+file = "mods/pelena_gunnery-0.7.4.pw.toml"
+hash = "d35fae443c135ba67da0feb45e1d59aa8afe65e67578c2f371dac2dcfb37c6b6"
 metafile = true
 
 [[files]]

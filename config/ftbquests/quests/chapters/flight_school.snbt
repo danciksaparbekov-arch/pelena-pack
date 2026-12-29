@@ -123,7 +123,24 @@
 				"7562DB861E67448F"
 			]
 			icon: {
-				id: "simulated:altitude_sensor"
+				id: "aeronautics:brown_envelope"
+			}
+			id: "5C1D7E40A93B26F8"
+			tasks: [
+				{
+					id: "2E7A41C95D0B8F63"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"7562DB861E67448F"
+			]
+			icon: {
+				id: "pelena_fuel:altitude_lever"
 			}
 			id: "7DA8962350F4A79A"
 			tasks: [
@@ -392,6 +409,109 @@
 			]
 			x: 16.0d
 			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7562DB861E67448F"
+			]
+			icon: {
+				id: "simulated:contraption_diagram"
+			}
+			id: "5093499DF4ABE4BF"
+			tasks: [
+				{
+					id: "71FB8FFB64F83E0F"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"122AC1D697A3BCB1"
+			]
+			icon: {
+				id: "create:large_cogwheel"
+			}
+			id: "431D460BF4F77033"
+			tasks: [
+				{
+					id: "58479A50DA764EBE"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"431D460BF4F77033"
+			]
+			icon: {
+				id: "create:gearshift"
+			}
+			id: "1048794340B6F4A3"
+			tasks: [
+				{
+					id: "79AF7D8532ABA2D1"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"122AC1D697A3BCB1"
+			]
+			icon: {
+				id: "create:mechanical_bearing"
+			}
+			id: "4678C058A5BD67C2"
+			tasks: [
+				{
+					id: "1D2D0E420C120958"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"6E606BE8CFBD672C"
+			]
+			icon: {
+				id: "simulated:honey_glue"
+			}
+			id: "3CEFE615273D9AC0"
+			tasks: [
+				{
+					id: "65845F672D72653F"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"7DA8962350F4A79A"
+				"0C8D9055A057D8EC"
+			]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "2AF78E6DBE76E5B1"
+			tasks: [
+				{
+					id: "45864841F1182DF3"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: -2.0d
 		}
 	]
 }
