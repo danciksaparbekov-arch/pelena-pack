@@ -1,0 +1,8 @@
+name = "pelena_wildbosses-0.3.0.jar"
+filename = "pelena_wildbosses-0.3.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/377db160-pelena_wildbosses-0.3.0.jar"
+hash-format = "sha512"
+hash = "377db160ad7957c3a3d401bf65d06a3cf89c27fb4ed2f20b4c61a132a82d0e270247cdd4cfc954ae746b574fab212b21efc624ff07619f0fc9a673e35f889dd8"

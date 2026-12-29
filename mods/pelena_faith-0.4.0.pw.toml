@@ -1,0 +1,8 @@
+name = "pelena_faith-0.4.0.jar"
+filename = "pelena_faith-0.4.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/1d59b5b8-pelena_faith-0.4.0.jar"
+hash-format = "sha512"
+hash = "1d59b5b8cee65f18561aa990aca33f904339bcd1a8db720cb60e37d9c25debcef957183b7f4c7a58b243fabd0f11c731ef86b84c138581552e657052bbbc9fb3"

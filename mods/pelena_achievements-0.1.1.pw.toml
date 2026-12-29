@@ -1,8 +1,0 @@
-name = "pelena_achievements-0.1.1.jar"
-filename = "pelena_achievements-0.1.1.jar"
-side = "both"
-
-[download]
-url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/aee4c637-pelena_achievements-0.1.1.jar"
-hash-format = "sha512"
-hash = "aee4c6372905537894703f743e228d7447bdf57b2e2e5eb2b7f28c43fd3c91336890e131ed1ba8fe4548fc727aee8e359b5dbe84ecded468b58a307a292bb41b"

@@ -1,0 +1,8 @@
+name = "pelena_casino-0.3.0.jar"
+filename = "pelena_casino-0.3.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/33f2bb08-pelena_casino-0.3.0.jar"
+hash-format = "sha512"
+hash = "33f2bb08e5112e1e438a4feda718abd28bca447329020aab240cc376acef2e93a85d05f52c49037107cd8938777088cfc4d08a4541fc30b4c84b2b22066e7dec"
