@@ -1,0 +1,8 @@
+name = "pelena_research-0.1.0.jar"
+filename = "pelena_research-0.1.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/08135531-pelena_research-0.1.0.jar"
+hash-format = "sha512"
+hash = "0813553191d60f8358f160d757cc4f1288243312ca3f1c5f152cb20ed8331ca91a354e925c4e187b53599236e0519564082c1abb32d47214b7b805dc36ff66ef"

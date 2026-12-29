@@ -1,8 +1,0 @@
-name = "pelena_city-0.4.0.jar"
-filename = "pelena_city-0.4.0.jar"
-side = "both"
-
-[download]
-url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/379ca147-pelena_city-0.4.0.jar"
-hash-format = "sha512"
-hash = "379ca147158e0361a22dfc347d890017f8a275ee7793f11e3089d41c4febd4e05201071064e11d952a465c2e493330f91704a1e9cb0c1b2f819dc59978021cf9"

@@ -94,7 +94,7 @@ hash = "95a6ce1a5c2bfdfc3c2842a171b34ddbbd69536c54521edce3086db3b4b4134c"
 
 [[files]]
 file = "config/pelena_menu.json"
-hash = "528bfdd783dab7791fd9b66270705fa4f38d6b13c5624ec62e3d7ae8bec93fcc"
+hash = "79c3c02592b2ae94e18650f90240a609f2405379dbaa6c212056edc11113d1a7"
 
 [[files]]
 file = "config/psychedelicraft_client.json"
@@ -834,8 +834,8 @@ hash = "701288f5e7c2dae9f7b3b0e6b4e67f913d777f8f195c8d0d81d05f5f0298f61d"
 metafile = true
 
 [[files]]
-file = "mods/pelena-0.27.0.pw.toml"
-hash = "700e37f2226e4ae9743805e0b80bd60de79b422f5589c12e361d779bf0b98995"
+file = "mods/pelena-0.28.2.pw.toml"
+hash = "b61f81bbc124be76d62d5a1a0fc377661c0ad654083740f15f35bd3b1a98f37b"
 metafile = true
 
 [[files]]
@@ -869,8 +869,8 @@ hash = "5aca0cbe5321be30ada5802996f959f65139ff21ec7ed2b0461ec6ce8389587b"
 metafile = true
 
 [[files]]
-file = "mods/pelena_bosses-0.3.0.pw.toml"
-hash = "5889ed8dd011df0dd243a516422a3e61013f59335966bb6867002baa101bb97d"
+file = "mods/pelena_bosses-0.3.1.pw.toml"
+hash = "f84117caad74f48644e5368b9ab365287ab02659e9ebc2c44e8110ddee60f616"
 metafile = true
 
 [[files]]
@@ -879,8 +879,8 @@ hash = "e22e2d91f2d6669648f052d345c32af70221d42d9917bad7b85c3c2b88e1c157"
 metafile = true
 
 [[files]]
-file = "mods/pelena_city-0.4.0.pw.toml"
-hash = "e371c9ac33dca121bd4214a5ff184390dc200db5b8fd1425e90b704b55848183"
+file = "mods/pelena_city-0.5.0.pw.toml"
+hash = "7057656601171e839d1135095a03549cb364cefede400c093e67928c5b0f07e2"
 metafile = true
 
 [[files]]
@@ -919,8 +919,8 @@ hash = "9085e1aaeaef3095b620fb06cf979c5c208f3cd232ac595659d6cd579614a4ef"
 metafile = true
 
 [[files]]
-file = "mods/pelena_gunnery-0.8.2.pw.toml"
-hash = "b3310c3bcc38f051b0da7daa193d0fcc0714acf44110efd2e21d7f52d4f7fa37"
+file = "mods/pelena_gunnery-0.8.3.pw.toml"
+hash = "c3d1a8bdc2fb6796892794b59e646f7c97dfa4d60d74b27cbf6c002caee8db76"
 metafile = true
 
 [[files]]
@@ -956,6 +956,11 @@ metafile = true
 [[files]]
 file = "mods/pelena_relics-0.2.0.pw.toml"
 hash = "2683d04dc8d60399618fce9c7b95559adbc8594dbd61a4f14e623d1515df8457"
+metafile = true
+
+[[files]]
+file = "mods/pelena_research-0.1.0.pw.toml"
+hash = "9559511d20c5b291707994c996aa03d4f6759dd311644ba095a2e7bd1b28c055"
 metafile = true
 
 [[files]]
