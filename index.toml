@@ -107,7 +107,7 @@ hash = "95a6ce1a5c2bfdfc3c2842a171b34ddbbd69536c54521edce3086db3b4b4134c"
 
 [[files]]
 file = "config/pelena_menu.json"
-hash = "2c989345c46ff74c6a03dab4b70acb9758ba7aae878be7d44559779bae61caf9"
+hash = "d9f7c1eb4975c88558bb97de97977f891a975be9346c7f7e7d4a697f793daeaa"
 
 [[files]]
 file = "config/psychedelicraft_client.json"
@@ -157,6 +157,10 @@ hash = "c4de6d0a7a13283a9a6f47f4b20111ea5322a172fbed8d7211a7f9448be4afb0"
 [[files]]
 file = "config/soviet_era2_config.toml"
 hash = "0dd64cdad901c6c2fd8f24baa3a0d15bc9996d38a2c2a26e3c4cec9830103b68"
+
+[[files]]
+file = "config/tornadophysics-common.toml"
+hash = "fbaffbce7b6200935d4e177f5647560662527f9f090bdc9e8e1d177a2f17933e"
 
 [[files]]
 file = "config/walkers.json5"
@@ -902,8 +906,8 @@ hash = "e22e2d91f2d6669648f052d345c32af70221d42d9917bad7b85c3c2b88e1c157"
 metafile = true
 
 [[files]]
-file = "mods/pelena_city-0.5.10.pw.toml"
-hash = "773516d6a2cfe46f2a421aa377f07d903a45642f3b8eccf12881554891fa473f"
+file = "mods/pelena_city-0.5.11.pw.toml"
+hash = "9286b76f4dfb858d504ce085773187391ef52787b1af28975f89f10931345a99"
 metafile = true
 
 [[files]]
@@ -937,8 +941,8 @@ hash = "435a044913b14771ce15545cef4018fbfa61b9f4ca6117991d1fbbf4b7af28ef"
 metafile = true
 
 [[files]]
-file = "mods/pelena_fuel-0.2.17.pw.toml"
-hash = "7696dbc15ec26ef82c3736d4bc937ad3c78fc141d6da25acf222b626eec09cbc"
+file = "mods/pelena_fuel-0.2.18.pw.toml"
+hash = "327423f844913e4cb269c67cd280d4bff44b4c5f0dbdca4aee44d29c15f52da6"
 metafile = true
 
 [[files]]
@@ -947,8 +951,8 @@ hash = "22146063cadae9145eae276ad1f45e825c5e32bb78b69a6a97d11de9122d0c34"
 metafile = true
 
 [[files]]
-file = "mods/pelena_gunnery-0.13.3.pw.toml"
-hash = "8060616322e35e07258f362af4bda00adcda70c763bcaa487e20ed2d7efa765d"
+file = "mods/pelena_gunnery-0.14.0.pw.toml"
+hash = "25af8ec27b965486681a895e922e7c61451c041ab0e179ce309a40d32528cad1"
 metafile = true
 
 [[files]]

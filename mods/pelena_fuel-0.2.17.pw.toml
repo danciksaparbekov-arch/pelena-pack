@@ -1,8 +1,0 @@
-name = "pelena_fuel-0.2.17.jar"
-filename = "pelena_fuel-0.2.17.jar"
-side = "both"
-
-[download]
-url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/1bb1b220-pelena_fuel-0.2.17.jar"
-hash-format = "sha512"
-hash = "1bb1b220fb3096cb88fe4cc32c7d25b788925e2eeaf338e9857412f7e4a2e5db86a1dcff4181b5ff20f566ce4de6463d59bed46b1331ab6048ed9472efbb4ec3"
