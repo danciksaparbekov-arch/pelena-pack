@@ -1,12 +1,21 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/bobby.conf"
+hash = "924e5ec7a6676db7c299c6fad509679358ee6fccd1264b4e6f2cb8128c276211"
+
+[[files]]
 file = "config/createdieselgenerators-server.toml"
 hash = "8bdc92ff80715b0a230f0b1850ca1ba71be28a643035b5b42d8665a883406981"
 
 [[files]]
 file = "config/ctov-common.toml"
 hash = "c1d165d3127909e6c38637cd52e7481d53b627162e3e282a175b26f4ab650e47"
+
+[[files]]
+file = "config/curios-client.toml"
+hash = "c240eedd885e100cb47ea7797a6982126c90143ee0d85f89446ee6153e06da64"
+preserve = true
 
 [[files]]
 file = "config/fate_phantasms-common.toml"
@@ -98,7 +107,7 @@ hash = "95a6ce1a5c2bfdfc3c2842a171b34ddbbd69536c54521edce3086db3b4b4134c"
 
 [[files]]
 file = "config/pelena_menu.json"
-hash = "23089bcb14d6d7d7c39e82a5276fe7865befcc33a8b40caa4748585c5a00afa0"
+hash = "2c989345c46ff74c6a03dab4b70acb9758ba7aae878be7d44559779bae61caf9"
 
 [[files]]
 file = "config/psychedelicraft_client.json"
@@ -270,6 +279,11 @@ metafile = true
 [[files]]
 file = "mods/blockui-1.0.212-1.21.1-snapshot.pw.toml"
 hash = "206575673acf1421ee05b6b87310b1d173f7dc33af8746ade15e4f2b1da83542"
+metafile = true
+
+[[files]]
+file = "mods/bobby-reneoforged.pw.toml"
+hash = "3c2156ad542d7496a95b096eb17e107fde0d562dd4823f8871545ac109b86da9"
 metafile = true
 
 [[files]]
@@ -843,8 +857,8 @@ hash = "701288f5e7c2dae9f7b3b0e6b4e67f913d777f8f195c8d0d81d05f5f0298f61d"
 metafile = true
 
 [[files]]
-file = "mods/pelena-0.28.6.pw.toml"
-hash = "5cb324f23ded07e106f409bc895ce0c923af72c41e6a32e458b0fd56f59f1604"
+file = "mods/pelena-0.29.0.pw.toml"
+hash = "9da941be635f6b463da741d931b3970e03166569524a029a4b8fee68cf49377b"
 metafile = true
 
 [[files]]
@@ -888,8 +902,8 @@ hash = "e22e2d91f2d6669648f052d345c32af70221d42d9917bad7b85c3c2b88e1c157"
 metafile = true
 
 [[files]]
-file = "mods/pelena_city-0.5.9.pw.toml"
-hash = "46aec75a5ed90523e80c0e8775eae055b3c09498381f445eeba1ecb1c16855a1"
+file = "mods/pelena_city-0.5.10.pw.toml"
+hash = "773516d6a2cfe46f2a421aa377f07d903a45642f3b8eccf12881554891fa473f"
 metafile = true
 
 [[files]]
@@ -923,8 +937,8 @@ hash = "435a044913b14771ce15545cef4018fbfa61b9f4ca6117991d1fbbf4b7af28ef"
 metafile = true
 
 [[files]]
-file = "mods/pelena_fuel-0.2.14.pw.toml"
-hash = "261e637607207e13d05b42d475ba0bd3833b3bb6fedc1f5df22f09877fa48601"
+file = "mods/pelena_fuel-0.2.17.pw.toml"
+hash = "7696dbc15ec26ef82c3736d4bc937ad3c78fc141d6da25acf222b626eec09cbc"
 metafile = true
 
 [[files]]
@@ -933,8 +947,8 @@ hash = "22146063cadae9145eae276ad1f45e825c5e32bb78b69a6a97d11de9122d0c34"
 metafile = true
 
 [[files]]
-file = "mods/pelena_gunnery-0.13.2.pw.toml"
-hash = "df6437db2343222f7a1075cf831fa5b747a9f6f19a69a48c0844f32058d0e5ae"
+file = "mods/pelena_gunnery-0.13.3.pw.toml"
+hash = "8060616322e35e07258f362af4bda00adcda70c763bcaa487e20ed2d7efa765d"
 metafile = true
 
 [[files]]
@@ -953,8 +967,8 @@ hash = "28e0bf32ecb7399e966a5a652a7e29e6079035352816d400e38827a951db9199"
 metafile = true
 
 [[files]]
-file = "mods/pelena_menu-0.4.5.pw.toml"
-hash = "a0ee9b20699ce14499fb02107ae0be6ff922812ab681aae89f98df7d073a2038"
+file = "mods/pelena_menu-0.4.6.pw.toml"
+hash = "4f39240d4a385512aef11f1f06e76db8b2514c9d88c27885074643e28f6dfb62"
 metafile = true
 
 [[files]]
@@ -973,8 +987,8 @@ hash = "0751d5d4bd3eea011bdee6ac7c2daa242f8503c84fd29df746d5d63190fc0feb"
 metafile = true
 
 [[files]]
-file = "mods/pelena_relics-0.2.1.pw.toml"
-hash = "6bbf8677ac60886088c820fdc9b0aa9d05b6dc84fe4e326a71b408c52adb0e6d"
+file = "mods/pelena_relics-0.2.2.pw.toml"
+hash = "7cba44b106fedd39bac9004b5f535111646435a4486c606b786a3fe889872836"
 metafile = true
 
 [[files]]
