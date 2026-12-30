@@ -98,7 +98,7 @@ hash = "95a6ce1a5c2bfdfc3c2842a171b34ddbbd69536c54521edce3086db3b4b4134c"
 
 [[files]]
 file = "config/pelena_menu.json"
-hash = "8bfe91b5a6da5e976959c99bd37dfe7106061df5fd1868abee782146d0ddf15e"
+hash = "6b18c85500b2ada30f15bc8df1110db97e8f9f1612f37e358844f67416de9dbc"
 
 [[files]]
 file = "config/psychedelicraft_client.json"
@@ -888,8 +888,8 @@ hash = "e22e2d91f2d6669648f052d345c32af70221d42d9917bad7b85c3c2b88e1c157"
 metafile = true
 
 [[files]]
-file = "mods/pelena_city-0.5.2.pw.toml"
-hash = "87e8b35a3329eabb68b257bd461d463621bddd0a23a69218245b535d56189e67"
+file = "mods/pelena_city-0.5.3.pw.toml"
+hash = "3e9a0b46f13f12e2388d05680229c5f2e5fe911f612a94c616b4471b097bb64f"
 metafile = true
 
 [[files]]
@@ -913,8 +913,8 @@ hash = "851dffb45686547f7c97d1fe8312bb255237b4c79dc71e37c8cd3ef2ea186c5b"
 metafile = true
 
 [[files]]
-file = "mods/pelena_fogborn-0.1.1.pw.toml"
-hash = "1bc919c8a690b6878d4f631e7152490d0db90e6a3aef6956a5bedbbc53cff8d7"
+file = "mods/pelena_fogborn-0.1.2.pw.toml"
+hash = "dddd5061aa710bd4fa3801def254c9847d8d4ca0406cc316de9f94c0a73dbdd4"
 metafile = true
 
 [[files]]
@@ -933,8 +933,8 @@ hash = "22146063cadae9145eae276ad1f45e825c5e32bb78b69a6a97d11de9122d0c34"
 metafile = true
 
 [[files]]
-file = "mods/pelena_gunnery-0.8.6.pw.toml"
-hash = "2b39b433827a537485f3993446a99cec3147f89878542c132f05f9bdb13249db"
+file = "mods/pelena_gunnery-0.10.1.pw.toml"
+hash = "8e70143ffa7cd68f4f37c90a46503e73d3c1f959db5615864c80082104917bc5"
 metafile = true
 
 [[files]]
