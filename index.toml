@@ -98,7 +98,7 @@ hash = "95a6ce1a5c2bfdfc3c2842a171b34ddbbd69536c54521edce3086db3b4b4134c"
 
 [[files]]
 file = "config/pelena_menu.json"
-hash = "7a4bcb4027abc8dcc4d754fce35b98ef84d62dbca1d8442c86f29700f618745b"
+hash = "23089bcb14d6d7d7c39e82a5276fe7865befcc33a8b40caa4748585c5a00afa0"
 
 [[files]]
 file = "config/psychedelicraft_client.json"
@@ -888,8 +888,8 @@ hash = "e22e2d91f2d6669648f052d345c32af70221d42d9917bad7b85c3c2b88e1c157"
 metafile = true
 
 [[files]]
-file = "mods/pelena_city-0.5.7.pw.toml"
-hash = "21fdd91d1ce0c9b4d33a9ae05027d843786b1573bbaf9d36c08f4206ab0d168c"
+file = "mods/pelena_city-0.5.9.pw.toml"
+hash = "46aec75a5ed90523e80c0e8775eae055b3c09498381f445eeba1ecb1c16855a1"
 metafile = true
 
 [[files]]
@@ -933,8 +933,8 @@ hash = "22146063cadae9145eae276ad1f45e825c5e32bb78b69a6a97d11de9122d0c34"
 metafile = true
 
 [[files]]
-file = "mods/pelena_gunnery-0.13.0.pw.toml"
-hash = "31913ca5e7cb5384241212168eab9907813627744cba257a66381c7d6d0595e7"
+file = "mods/pelena_gunnery-0.13.2.pw.toml"
+hash = "df6437db2343222f7a1075cf831fa5b747a9f6f19a69a48c0844f32058d0e5ae"
 metafile = true
 
 [[files]]
@@ -983,8 +983,8 @@ hash = "9559511d20c5b291707994c996aa03d4f6759dd311644ba095a2e7bd1b28c055"
 metafile = true
 
 [[files]]
-file = "mods/pelena_rift-0.8.0.pw.toml"
-hash = "0dea440cb3adbd558d29fcf8aa4f52cfb84cb664c9a524120b8ac53e56b369ae"
+file = "mods/pelena_rift-0.9.0.pw.toml"
+hash = "4968624473104ffcc07ce84194a79b735dcfad2bff24ad0820304cc2935a0891"
 metafile = true
 
 [[files]]
@@ -1010,6 +1010,11 @@ metafile = true
 [[files]]
 file = "mods/pelena_sheriff-0.2.0.pw.toml"
 hash = "544ebd224ceb5c522e510d10a8089cefa8bea8f6ab26dec5f702dbaf55402f90"
+metafile = true
+
+[[files]]
+file = "mods/pelena_tutorial-0.2.0.pw.toml"
+hash = "58c581d90f4425cc95f045fa2ca5118c81d13c9dd55f37c614f91a94f64d67c5"
 metafile = true
 
 [[files]]
