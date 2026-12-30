@@ -98,7 +98,7 @@ hash = "95a6ce1a5c2bfdfc3c2842a171b34ddbbd69536c54521edce3086db3b4b4134c"
 
 [[files]]
 file = "config/pelena_menu.json"
-hash = "dbaa81e866a202c4ddb828fce89cfa00291f47714a16aa7b1b069b97c64b2437"
+hash = "7a4bcb4027abc8dcc4d754fce35b98ef84d62dbca1d8442c86f29700f618745b"
 
 [[files]]
 file = "config/psychedelicraft_client.json"
@@ -843,13 +843,13 @@ hash = "701288f5e7c2dae9f7b3b0e6b4e67f913d777f8f195c8d0d81d05f5f0298f61d"
 metafile = true
 
 [[files]]
-file = "mods/pelena-0.28.3.pw.toml"
-hash = "923445ac2a445b37f81285ed2ce0b623f595aa877bb87d3202e6f73212aa9239"
+file = "mods/pelena-0.28.6.pw.toml"
+hash = "5cb324f23ded07e106f409bc895ce0c923af72c41e6a32e458b0fd56f59f1604"
 metafile = true
 
 [[files]]
-file = "mods/pelena_achievements-0.1.2.pw.toml"
-hash = "1603b7dc277bffc8287831ce61ad8bdf044ed2e5cba463e937f69dbeb18534ce"
+file = "mods/pelena_achievements-0.1.3.pw.toml"
+hash = "7eab513b75908791dd63fc01ea879d6291db9cb50a9353c6e88dae735ad524ab"
 metafile = true
 
 [[files]]
@@ -888,8 +888,8 @@ hash = "e22e2d91f2d6669648f052d345c32af70221d42d9917bad7b85c3c2b88e1c157"
 metafile = true
 
 [[files]]
-file = "mods/pelena_city-0.5.3.pw.toml"
-hash = "3e9a0b46f13f12e2388d05680229c5f2e5fe911f612a94c616b4471b097bb64f"
+file = "mods/pelena_city-0.5.7.pw.toml"
+hash = "21fdd91d1ce0c9b4d33a9ae05027d843786b1573bbaf9d36c08f4206ab0d168c"
 metafile = true
 
 [[files]]
@@ -923,8 +923,8 @@ hash = "435a044913b14771ce15545cef4018fbfa61b9f4ca6117991d1fbbf4b7af28ef"
 metafile = true
 
 [[files]]
-file = "mods/pelena_fuel-0.2.13.pw.toml"
-hash = "539f8e2d677192ce00cf1db3b9dd3bee8beff98144e92af02ecbbbcbd91d4d24"
+file = "mods/pelena_fuel-0.2.14.pw.toml"
+hash = "261e637607207e13d05b42d475ba0bd3833b3bb6fedc1f5df22f09877fa48601"
 metafile = true
 
 [[files]]
@@ -933,8 +933,8 @@ hash = "22146063cadae9145eae276ad1f45e825c5e32bb78b69a6a97d11de9122d0c34"
 metafile = true
 
 [[files]]
-file = "mods/pelena_gunnery-0.12.0.pw.toml"
-hash = "d70eeb6299e4c494aca49aaa7efa30b6c4fbd24b1fcbba6e8726757c7fe69b28"
+file = "mods/pelena_gunnery-0.13.0.pw.toml"
+hash = "31913ca5e7cb5384241212168eab9907813627744cba257a66381c7d6d0595e7"
 metafile = true
 
 [[files]]
