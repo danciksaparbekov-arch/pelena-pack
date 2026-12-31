@@ -1,0 +1,8 @@
+name = "pelena_gearlock-0.2.4.jar"
+filename = "pelena_gearlock-0.2.4.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/fea92a20-pelena_gearlock-0.2.4.jar"
+hash-format = "sha512"
+hash = "fea92a208106bb0e3643ef9f1fc7cb4bb0dd0e02a8a65dbecc51a924567b9c241cd62b6c6ee644e0079165a76c026b28e32a314331427ca116909aae16aa6f18"

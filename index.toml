@@ -115,7 +115,7 @@ hash = "95a6ce1a5c2bfdfc3c2842a171b34ddbbd69536c54521edce3086db3b4b4134c"
 
 [[files]]
 file = "config/pelena_menu.json"
-hash = "5dc1b55a629d4875d9c60130609a3c2d4f429ab4c035387c6c03b2bc729ddde2"
+hash = "9b2047a01aa6394dd20be21e5f119245830595ec9561474dfb2bb92fe62b71bc"
 
 [[files]]
 file = "config/psychedelicraft_client.json"
@@ -964,8 +964,8 @@ hash = "327423f844913e4cb269c67cd280d4bff44b4c5f0dbdca4aee44d29c15f52da6"
 metafile = true
 
 [[files]]
-file = "mods/pelena_gearlock-0.2.3.pw.toml"
-hash = "779c1bd01ed514f0fdc9593f511b76499a2ff0ddeca87f70bfae2a67456e1f62"
+file = "mods/pelena_gearlock-0.2.4.pw.toml"
+hash = "f0291c65d74e1a9a30d9135356f9a3c4ab50882aa0c37365ab1967a124a16e6b"
 metafile = true
 
 [[files]]
