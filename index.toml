@@ -1,6 +1,14 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/almostunified/unification/materials.json"
+hash = "a6cb0007e175172a5c86d051efdd4949d2b353576baca562a450e0d55bda658b"
+
+[[files]]
+file = "config/arcon-server.toml"
+hash = "86182724d899ba2e17978120aef4a4048439c2f0ff2d21ed2e016856bb9705c0"
+
+[[files]]
 file = "config/bobby.conf"
 hash = "924e5ec7a6676db7c299c6fad509679358ee6fccd1264b4e6f2cb8128c276211"
 
@@ -107,7 +115,7 @@ hash = "95a6ce1a5c2bfdfc3c2842a171b34ddbbd69536c54521edce3086db3b4b4134c"
 
 [[files]]
 file = "config/pelena_menu.json"
-hash = "5e0c70ac824b99a123de62408ae2f94cd22f96341a4c6ac7de92ca21091313b9"
+hash = "5dc1b55a629d4875d9c60130609a3c2d4f429ab4c035387c6c03b2bc729ddde2"
 
 [[files]]
 file = "config/psychedelicraft_client.json"
@@ -378,6 +386,11 @@ metafile = true
 [[files]]
 file = "mods/create-aeronautics.pw.toml"
 hash = "f9978a095abbaa770f742d0f13b508dc1f9e29d95e209d4bad01baf80d79f49c"
+metafile = true
+
+[[files]]
+file = "mods/create-armored-constructs.pw.toml"
+hash = "f80dd5a37dcf2a9bb8b3981b7018e15faa2bbd705faca8471e1788003cb32367"
 metafile = true
 
 [[files]]
@@ -861,8 +874,8 @@ hash = "701288f5e7c2dae9f7b3b0e6b4e67f913d777f8f195c8d0d81d05f5f0298f61d"
 metafile = true
 
 [[files]]
-file = "mods/pelena-0.29.0.pw.toml"
-hash = "9da941be635f6b463da741d931b3970e03166569524a029a4b8fee68cf49377b"
+file = "mods/pelena-0.29.1.pw.toml"
+hash = "bc27ca0014bf55bbb59f2c5df4bfae87e31fba2b8dfbfe0454d5e270878f385b"
 metafile = true
 
 [[files]]
@@ -951,13 +964,13 @@ hash = "327423f844913e4cb269c67cd280d4bff44b4c5f0dbdca4aee44d29c15f52da6"
 metafile = true
 
 [[files]]
-file = "mods/pelena_gearlock-0.2.2.pw.toml"
-hash = "22146063cadae9145eae276ad1f45e825c5e32bb78b69a6a97d11de9122d0c34"
+file = "mods/pelena_gearlock-0.2.3.pw.toml"
+hash = "779c1bd01ed514f0fdc9593f511b76499a2ff0ddeca87f70bfae2a67456e1f62"
 metafile = true
 
 [[files]]
-file = "mods/pelena_gunnery-0.14.1.pw.toml"
-hash = "ebc324fdcc93de21d9baaa3949306d67aa657cd5f24f94178e0cbd93af74257d"
+file = "mods/pelena_gunnery-0.14.2.pw.toml"
+hash = "5a4dcf9bf61785e96199ab5133ed459cc16e22dffb23146372216f9ced8a1012"
 metafile = true
 
 [[files]]
@@ -1427,7 +1440,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "7606eb14a190e1bcabcf2d284428551d441aa585e2844437e65ef0f210a4a539"
+hash = "cbea9344dc885e4fb0676be8d04c0dfecae0be8ff335027cf2eb393951f6297a"
 preserve = true
 
 [[files]]

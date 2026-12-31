@@ -12,3 +12,4 @@ key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.unknown
 key_key.pelena_rift.ability:key.keyboard.z
 key_gui.xaero_enlarge_map:key.keyboard.unknown
 key_key.pelena_angling.book:key.keyboard.u:ALT
+key_key.arcon.rotate_platform:key.keyboard.f4

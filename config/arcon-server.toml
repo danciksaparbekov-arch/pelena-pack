@@ -1,0 +1,7 @@
+# «Пелена»: три части мода выключены (сопротивление воздуха у брони, подрыв боезапаса, руды в мире); остальное мод допишет сам.
+[armorAerodynamics]
+	enabled = false
+[ammoCookoff]
+	enabled = false
+[compatibility.oreGeneration]
+	enabled = false
