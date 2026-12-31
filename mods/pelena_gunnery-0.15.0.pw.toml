@@ -1,0 +1,8 @@
+name = "pelena_gunnery-0.15.0.jar"
+filename = "pelena_gunnery-0.15.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/a8415326-pelena_gunnery-0.15.0.jar"
+hash-format = "sha512"
+hash = "a84153260fa80cb1d34c789dd0ffaf0e9302de483d23ceec929a568b9e2ad042bcc0205459352908af1ba01685fe8c9c8960f0db8a36a8557860d630c1680942"

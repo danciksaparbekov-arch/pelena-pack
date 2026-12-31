@@ -115,7 +115,7 @@ hash = "95a6ce1a5c2bfdfc3c2842a171b34ddbbd69536c54521edce3086db3b4b4134c"
 
 [[files]]
 file = "config/pelena_menu.json"
-hash = "9b2047a01aa6394dd20be21e5f119245830595ec9561474dfb2bb92fe62b71bc"
+hash = "ddac4c39af5c0b5dd3a06f044e1175681d9abc89db8bcb6963ed84417e14a4bf"
 
 [[files]]
 file = "config/psychedelicraft_client.json"
@@ -969,8 +969,8 @@ hash = "f0291c65d74e1a9a30d9135356f9a3c4ab50882aa0c37365ab1967a124a16e6b"
 metafile = true
 
 [[files]]
-file = "mods/pelena_gunnery-0.14.2.pw.toml"
-hash = "5a4dcf9bf61785e96199ab5133ed459cc16e22dffb23146372216f9ced8a1012"
+file = "mods/pelena_gunnery-0.15.0.pw.toml"
+hash = "aafc8f918f20c716f63fce226e69ec6d0322982a12a3f84b8ce8bcc4f4748867"
 metafile = true
 
 [[files]]
