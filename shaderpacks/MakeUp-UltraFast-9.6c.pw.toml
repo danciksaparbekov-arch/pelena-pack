@@ -1,0 +1,8 @@
+name = "MakeUp-UltraFast-9.6c.zip"
+filename = "MakeUp-UltraFast-9.6c.zip"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/a494d1c2-MakeUp-UltraFast-9.6c.zip"
+hash-format = "sha512"
+hash = "a494d1c205aea1408fec0f9e0d29af36074bc675e12d7410f8063d1e711de0dc6e23bd2239fc488ad9d5ce42fc9b60bf2edde81a4c0ddcb078df6768339a51ba"

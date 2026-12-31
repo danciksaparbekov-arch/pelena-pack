@@ -1,8 +1,0 @@
-name = "pelena_tutorial-0.2.0.jar"
-filename = "pelena_tutorial-0.2.0.jar"
-side = "both"
-
-[download]
-url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/d122fbd8-pelena_tutorial-0.2.0.jar"
-hash-format = "sha512"
-hash = "d122fbd841f2c289ab94df5d3fea51ae85a8a5aafb20479b7c495411cd03fdaa41257bbfa31970e5d93addac044c29acb136077fe2ea99041eeb20049caaf862"

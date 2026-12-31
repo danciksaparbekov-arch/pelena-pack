@@ -102,6 +102,11 @@ file = "config/hbm.cfg"
 hash = "371bd5dcd79110d51ae4ceef1bc0b41795d12d118fdbbab6a6196e1debf7f8e8"
 
 [[files]]
+file = "config/iris.properties"
+hash = "38e5eef6938762da865c837a7bb2de9b6abfaea47beddde6f4a2fed28ba7a4a4"
+preserve = true
+
+[[files]]
 file = "config/modernfix-mixins.properties"
 hash = "f3b7c8318c02f58bd3335ae6cb219707f28120b8e96b8400fa495f90b97db6bc"
 
@@ -115,7 +120,7 @@ hash = "95a6ce1a5c2bfdfc3c2842a171b34ddbbd69536c54521edce3086db3b4b4134c"
 
 [[files]]
 file = "config/pelena_menu.json"
-hash = "033a049e52792a458ad415e7e7fe9993c456f31859b221711c6fb50e83e3daa2"
+hash = "0a6fdb03bba2c3cb286b8c74aebf33359f6d17b50a9c2673672135cdb8a2a860"
 
 [[files]]
 file = "config/psychedelicraft_client.json"
@@ -186,6 +191,11 @@ metafile = true
 [[files]]
 file = "mods/aeromancy-additions.pw.toml"
 hash = "a623de5c3c983bf776cf628112b0e3469479fc5e770c004fff7bac944d1809ad"
+metafile = true
+
+[[files]]
+file = "mods/aeronautics-hot-air-fix.pw.toml"
+hash = "1e16afc6bb9faa701944075e7fefe3524e2c8fe67113772770ebf973132de361"
 metafile = true
 
 [[files]]
@@ -336,6 +346,11 @@ metafile = true
 [[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "2b065deb47f3aa4cf9103e8879e5039598e70f7b70614b924e6aba96cc2a9c4d"
+metafile = true
+
+[[files]]
+file = "mods/colorwheel.pw.toml"
+hash = "85d8fc5b9b303a0b88f3dae0745452cff0d665eccb70e18c35f39503a8a7fe91"
 metafile = true
 
 [[files]]
@@ -689,6 +704,16 @@ hash = "0aed376cb347f4c36814c5574d7ebbb88dc10ba5a4b056e3f952c243787cb8f2"
 metafile = true
 
 [[files]]
+file = "mods/iris-veil-compat.pw.toml"
+hash = "a83927bb626386f8fd0490698710264fc87a3ba6bdbc854741f0a2438c98e771"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "e4a5e961ae23758eaa7e8fdf7b3319bb03a4bc0a272063814f94ef59c12a1a48"
+metafile = true
+
+[[files]]
 file = "mods/irons-jewelry.pw.toml"
 hash = "c32d70fb77517ff511a1066daf1194b64ef1c33e790839b638c7f3d7dafd4967"
 metafile = true
@@ -729,8 +754,8 @@ hash = "67b30bbf75346d4dbc12a1eed1eeb726e21b4a9bd330ca3355f3e9ec296b1c3e"
 metafile = true
 
 [[files]]
-file = "mods/kidnap-0.3.0-neoforge.pw.toml"
-hash = "93fdf49aeb9738dadcc3ea5c28548bd733760035b143a49a7c970a055e19711d"
+file = "mods/kidnap-0.3.1-neoforge.pw.toml"
+hash = "8b3b082852ca37d5c5677667dc3b0af4151892ecc7b9edad01273605286e97e1"
 metafile = true
 
 [[files]]
@@ -874,13 +899,13 @@ hash = "701288f5e7c2dae9f7b3b0e6b4e67f913d777f8f195c8d0d81d05f5f0298f61d"
 metafile = true
 
 [[files]]
-file = "mods/pelena-0.30.0.pw.toml"
-hash = "0e059b5ec596e580185f14acd69273f1ed6e0ddb87feaf4d0b3c2283a4447730"
+file = "mods/pelena-0.30.1.pw.toml"
+hash = "552b951d0a38e17caadec251e03a1f23e2e0925a49673125c9ba551416e740f6"
 metafile = true
 
 [[files]]
-file = "mods/pelena_achievements-0.1.3.pw.toml"
-hash = "7eab513b75908791dd63fc01ea879d6291db9cb50a9353c6e88dae735ad524ab"
+file = "mods/pelena_achievements-0.1.4.pw.toml"
+hash = "ff39cd0bd5bde44de35731af81721dcd7bae59a402e12a2f1a1f53558bd557df"
 metafile = true
 
 [[files]]
@@ -924,8 +949,8 @@ hash = "2efbc31bce80d50ede92abb318d0d73fdc855f3b299d71230df8f70fef757a3d"
 metafile = true
 
 [[files]]
-file = "mods/pelena_city-0.5.11.pw.toml"
-hash = "9286b76f4dfb858d504ce085773187391ef52787b1af28975f89f10931345a99"
+file = "mods/pelena_city-0.5.12.pw.toml"
+hash = "b94082b687c659c467729e7b0c657267b0c3f3f80f151cc515d0c77c0b251409"
 metafile = true
 
 [[files]]
@@ -989,8 +1014,8 @@ hash = "28e0bf32ecb7399e966a5a652a7e29e6079035352816d400e38827a951db9199"
 metafile = true
 
 [[files]]
-file = "mods/pelena_menu-0.4.6.pw.toml"
-hash = "4f39240d4a385512aef11f1f06e76db8b2514c9d88c27885074643e28f6dfb62"
+file = "mods/pelena_menu-0.4.7.pw.toml"
+hash = "47f95e92325233d10ada1d7592dad14fbdd5520202f7cece6b03650c92d96a45"
 metafile = true
 
 [[files]]
@@ -1034,8 +1059,8 @@ hash = "770977a3ccc6192d7a8d08cfcd3d622184780e65621b1331d3d47ee6745e2062"
 metafile = true
 
 [[files]]
-file = "mods/pelena_saga-0.3.0.pw.toml"
-hash = "3e84e35698412fc5d30a7b623f3ad911e63385882d0ad1a4dfedecb154d3d30e"
+file = "mods/pelena_saga-0.3.1.pw.toml"
+hash = "37d252cc2d961be63be4472a1715a6ac97c77fb12289d4ee1426ffe172be1451"
 metafile = true
 
 [[files]]
@@ -1044,13 +1069,13 @@ hash = "17584a5f79adf7c0b46af106c5dc6879c041b276f129f91ace1b0083bdec2da4"
 metafile = true
 
 [[files]]
-file = "mods/pelena_sheriff-0.2.0.pw.toml"
-hash = "544ebd224ceb5c522e510d10a8089cefa8bea8f6ab26dec5f702dbaf55402f90"
+file = "mods/pelena_sheriff-0.2.2.pw.toml"
+hash = "98e927855ff63af8f1dd1e67c83e7139f77910a284bd170a68578916f09c3dcb"
 metafile = true
 
 [[files]]
-file = "mods/pelena_tutorial-0.2.0.pw.toml"
-hash = "58c581d90f4425cc95f045fa2ca5118c81d13c9dd55f37c614f91a94f64d67c5"
+file = "mods/pelena_tutorial-0.2.1.pw.toml"
+hash = "1fa3b7aeda2e26ade302b51e02f7626802ec00d3a58d7000d9820b75bd952866"
 metafile = true
 
 [[files]]
@@ -1440,7 +1465,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "cbea9344dc885e4fb0676be8d04c0dfecae0be8ff335027cf2eb393951f6297a"
+hash = "2148c7fcab6d1513bb71c120612fdc4d9f379ec57f90a8a27aafaaa259911182"
 preserve = true
 
 [[files]]
@@ -1450,6 +1475,11 @@ hash = "e326d04e612a62ebcd8d19f26ea0b343615d2b097cac946f6b8afbc5d1549ea1"
 [[files]]
 file = "schematics/pelena_starter_ship.nbt"
 hash = "aaead93fb260aacea5970eabcecd5dc738dae7ea11954330e6742eef3ddd0faf"
+
+[[files]]
+file = "shaderpacks/MakeUp-UltraFast-9.6c.pw.toml"
+hash = "ff24352aae1534ff4f829d08adf3b4daa29e7494accd01a2ee63cb47edda2742"
+metafile = true
 
 [[files]]
 file = "tacz/tg2_techguns.pw.toml"

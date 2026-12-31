@@ -1,0 +1,8 @@
+name = "Aeronautics Hot Air Fix"
+filename = "aeronauticshotairfix-1.1.1.jar"
+side = "client"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/249cac90-aeronauticshotairfix-1.1.1.jar"
+hash-format = "sha512"
+hash = "249cac906da0194948c6c3713f97a40ee83307b2e4de2922e63d7aa19923dea690dfe5744b7be8785e92b85abdfcfff9756f66e2a234f7c417f781c0bd43708d"

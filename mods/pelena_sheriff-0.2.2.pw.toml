@@ -1,0 +1,8 @@
+name = "pelena_sheriff-0.2.2.jar"
+filename = "pelena_sheriff-0.2.2.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/5772140b-pelena_sheriff-0.2.2.jar"
+hash-format = "sha512"
+hash = "5772140bfb70ea2f0ced689cfd3e1e796c659ad211b56ea84956586bcf1ff33a5184a3fd758f9590b26bd4062afe256a6c8bafc0930341ad1336f782d4155727"
