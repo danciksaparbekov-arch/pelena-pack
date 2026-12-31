@@ -708,5 +708,77 @@
 			x: 18.0d
 			y: 0.0d
 		}
+		{
+			dependencies: [
+				"388D1413242DA325"
+			]
+			icon: {
+				id: "pelena:battering_ram"
+			}
+			id: "2A51E0C47B3D9611"
+			optional: true
+			tasks: [
+				{
+					id: "31F7A92C5E08D411"
+					type: "checkmark"
+				}
+			]
+			x: 20.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"388D1413242DA325"
+			]
+			icon: {
+				id: "minecraft:red_banner"
+			}
+			id: "2A51E0C47B3D9612"
+			optional: true
+			tasks: [
+				{
+					id: "31F7A92C5E08D412"
+					type: "checkmark"
+				}
+			]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"68FC2688166BC028"
+			]
+			icon: {
+				id: "minecraft:shield"
+			}
+			id: "2A51E0C47B3D9613"
+			optional: true
+			tasks: [
+				{
+					id: "31F7A92C5E08D413"
+					type: "checkmark"
+				}
+			]
+			x: 20.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"2A51E0C47B3D9612"
+			]
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "2A51E0C47B3D9614"
+			optional: true
+			tasks: [
+				{
+					id: "31F7A92C5E08D414"
+					type: "checkmark"
+				}
+			]
+			x: 22.0d
+			y: 0.0d
+		}
 	]
 }
