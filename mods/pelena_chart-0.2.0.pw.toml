@@ -1,0 +1,8 @@
+name = "pelena_chart-0.2.0.jar"
+filename = "pelena_chart-0.2.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/858ca582-pelena_chart-0.2.0.jar"
+hash-format = "sha512"
+hash = "858ca5820f7afbb67e849d44779f8ae1a266d0ce8f43e8151f028898dfc67fb11aac437de959c466d4990d70daf25bc4d65a6cf3f3844e831081f88578a5a678"
