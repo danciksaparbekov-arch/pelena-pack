@@ -1,8 +1,0 @@
-name = "pelena_events-0.3.0.jar"
-filename = "pelena_events-0.3.0.jar"
-side = "both"
-
-[download]
-url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/40540366-pelena_events-0.3.0.jar"
-hash-format = "sha512"
-hash = "405403669d9d5f8f495953b0ce440b54bcddef3f6e7a36e07dd1916f64552484c6839d90a41560e66f4d6aa3487c321ac43449b2cc7f26a1f23df9260ecc0c45"
