@@ -1,0 +1,8 @@
+name = "Pelena-Voilok-0.1.0.zip"
+filename = "Pelena-Voilok-0.1.0.zip"
+side = "both"
+
+[download]
+url = "https://github.com/danciksaparbekov-arch/pelena-pack/releases/download/files/8ecf75c0-Pelena-Voilok-0.1.0.zip"
+hash-format = "sha512"
+hash = "8ecf75c062ed058699180783a4fa1dc4c5ec6bc5000bf81545e9611ab2a26b46a4826a0cffc62e69d1dffba04b240518630b7ff0984a0d1a4efb375ca27494ca"

@@ -13,6 +13,10 @@ file = "config/bobby.conf"
 hash = "924e5ec7a6676db7c299c6fad509679358ee6fccd1264b4e6f2cb8128c276211"
 
 [[files]]
+file = "config/colorwheel-client.toml"
+hash = "889fc627d8b0e2dcf715950f5bdfebca08b4d3f202630bebaee13021f7ab0d95"
+
+[[files]]
 file = "config/createdieselgenerators-server.toml"
 hash = "8bdc92ff80715b0a230f0b1850ca1ba71be28a643035b5b42d8665a883406981"
 
@@ -120,7 +124,7 @@ hash = "95a6ce1a5c2bfdfc3c2842a171b34ddbbd69536c54521edce3086db3b4b4134c"
 
 [[files]]
 file = "config/pelena_menu.json"
-hash = "264af01bcfd5f9f912c8dec5c64796ef1b5615a13143e41fcb7c6bab7b84587d"
+hash = "70c521539c67267eee9516fd533357e1da54c3c16a000fecab65ed1e199b4ca9"
 
 [[files]]
 file = "config/psychedelicraft_client.json"
@@ -1014,8 +1018,8 @@ hash = "28e0bf32ecb7399e966a5a652a7e29e6079035352816d400e38827a951db9199"
 metafile = true
 
 [[files]]
-file = "mods/pelena_menu-0.4.7.pw.toml"
-hash = "47f95e92325233d10ada1d7592dad14fbdd5520202f7cece6b03650c92d96a45"
+file = "mods/pelena_menu-0.4.8.pw.toml"
+hash = "3400919678172d01f608179f2f873fbbe50c857d5f61db05f2d97e60c46c27b2"
 metafile = true
 
 [[files]]
@@ -1479,6 +1483,11 @@ hash = "aaead93fb260aacea5970eabcecd5dc738dae7ea11954330e6742eef3ddd0faf"
 [[files]]
 file = "shaderpacks/MakeUp-UltraFast-9.6c.pw.toml"
 hash = "ff24352aae1534ff4f829d08adf3b4daa29e7494accd01a2ee63cb47edda2742"
+metafile = true
+
+[[files]]
+file = "shaderpacks/Pelena-Voilok-0.1.0.pw.toml"
+hash = "1f107f8d11fb49ab02074fe3ad1008c286e586601028b739b8f0de3ad80df878"
 metafile = true
 
 [[files]]
