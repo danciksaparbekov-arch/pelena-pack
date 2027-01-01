@@ -120,7 +120,7 @@ hash = "95a6ce1a5c2bfdfc3c2842a171b34ddbbd69536c54521edce3086db3b4b4134c"
 
 [[files]]
 file = "config/pelena_menu.json"
-hash = "17ca44483927d6009b41e38c232e2628bcf7a4fc5f1d5bfd67f9e06b426ecf61"
+hash = "628e31399064bb28e0fa22c766173a3680e6db76ec94fb34a5b2064ce4adad53"
 
 [[files]]
 file = "config/psychedelicraft_client.json"
@@ -899,8 +899,8 @@ hash = "701288f5e7c2dae9f7b3b0e6b4e67f913d777f8f195c8d0d81d05f5f0298f61d"
 metafile = true
 
 [[files]]
-file = "mods/pelena-0.30.2.pw.toml"
-hash = "595cbada65c6e162c2b10d19bf5178af6cef1966ffe3f67cbbf6cceedd20cc8e"
+file = "mods/pelena-0.30.3.pw.toml"
+hash = "67a18fcf002af938df5abb34443bbcf7a453c134cfa3412f5451a3de632c99f7"
 metafile = true
 
 [[files]]
@@ -964,8 +964,8 @@ hash = "0a4f64487ea4e03673eebb552e80b25d7791d6d05f82a883e0c98d9f9d32dc59"
 metafile = true
 
 [[files]]
-file = "mods/pelena_events-0.2.0.pw.toml"
-hash = "c5865e2b57311d07f516cd2cd8a176a2462a6e15c93db8270a3c944a3c36ef95"
+file = "mods/pelena_events-0.3.0.pw.toml"
+hash = "f6d37518e897601e36451f93a098210746ac94a41eaf9bab42523fd5ea587449"
 metafile = true
 
 [[files]]
